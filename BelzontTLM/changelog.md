@@ -1,6 +1,10 @@
-# v1.1.0 r2 (23-AUG-26)
+# v1.1.0 r3 (09-SEP-26)
 
-- Possible fix for issues related to Line Viewer, including line icon/shields generator. Please report at forums if the problem persists.
+- Fixed PT-BR Encyclopedia title texts in wrong language.
+
+## FROM v1.1.0 r2 (23-AUG-26)
+
+- Fixed issues related to Line Viewer, including line icon/shields generator. Please report at forums if the problem persists.
 
 ## FROM v1.1.0 (22-AUG-26)
 

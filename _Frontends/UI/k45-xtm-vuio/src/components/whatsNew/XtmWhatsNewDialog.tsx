@@ -55,7 +55,7 @@ export function XtmWhatsNewDialog({
             <div className="xtm-whatsNewDialog_anchor">
                 <Panel
                     className="xtm-whatsNewDialog_panel"
-                    contentClassName="xtm-whatsNewDialog_content"
+                    contentClassName="xtm-whatsNewDialog_content"                    
                     header={
                         <PanelTitleBar
                             className="xtm-whatsNewDialog_titleBar"
@@ -66,27 +66,28 @@ export function XtmWhatsNewDialog({
                     }
                 >
                     <div className="xtm-whatsNewDialog_content">
-                        <Scrollable
-                            className="xtm-whatsNewDialog_scrollable"
-                            {...VANILLA_SCROLLABLE_RESERVE_PROPS}
-                        >
-                            <div className="xtm-whatsNewDialog_scrollRow">
-                                {thumbnailUrl ? (
-                                    <img
-                                        className="xtm-whatsNewDialog_thumbnail"
-                                        src={thumbnailUrl}
-                                        alt=""
-                                    />
-                                ) : null}
-                                <div className="xtm-whatsNewDialog_body">
+
+                        <div className="xtm-whatsNewDialog_scrollRow">
+                            {thumbnailUrl ? (
+                                <img
+                                    className="xtm-whatsNewDialog_thumbnail"
+                                    src={thumbnailUrl}
+                                    alt=""
+                                />
+                            ) : null}
+                            <div className="xtm-whatsNewDialog_body">
+                                <Scrollable
+                                    className="xtm-whatsNewDialog_scrollable"
+                                    {...VANILLA_SCROLLABLE_RESERVE_PROPS}
+                                >
                                     <FormattedParagraphs
                                         renderer={renderer}
                                         text={changelogMarkdown}
                                         onLinkSelect={openWhatsNewLink}
                                     />
-                                </div>
+                                </Scrollable>
                             </div>
-                        </Scrollable>
+                        </div>
                         <div className="xtm-whatsNewDialog_footer">
                             <div className="xtm-whatsNewDialog_checkboxRow">
                                 <Checkbox
