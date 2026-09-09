@@ -1,4 +1,4 @@
-import { VanillaComponentResolver, ContextMenuButton, ContextMenuExpansion, replaceArgs } from "@klyte45/vuio-commons";
+import { VanillaComponentResolver, ContextMenuButton, ContextMenuExpansion, replaceArgs, WhatsNewHost } from "@klyte45/vuio-commons";
 import { XtmLineViewer } from "components/LineViewer";
 import { photo, selectedInfo, ValueBinding } from "cs2/bindings";
 import { FocusDisabled } from "cs2/input";
@@ -31,7 +31,7 @@ import { bindValue, useValue } from "cs2/api";
 import { PalettesEditorDialog } from "#components/mainWindow/palettes/PalettesEditorDialog";
 import { XtmTransportationOverviewRegister } from "#components/mainWindow/XtmTransportationOverviewRegister";
 import { XtmGlossaryPanelRegister } from "#components/glossary/XtmGlossaryPanelRegister";
-import { XtmWhatsNewHost } from "#components/whatsNew/XtmWhatsNewHost";
+import "#styles/whatsNew.scss";
 import "#styles/ticketPriceManaged.scss";
 import "#styles/palettes.scss";
 import { requestXtmLineMapRefresh, setXtmMapEnabled } from "#utility/xtmLineMapRefresh";
@@ -85,6 +85,11 @@ const register: ModRegistrar = (moduleRegistry) => {
         XtmWhatsNewShell,
     );
     moduleRegistry.extend(
+        "game-ui/menu/components/menu-ui.tsx",
+        "MenuUI",
+        XtmWhatsNewShell,
+    );
+    moduleRegistry.extend(
         "game-ui/game/components/transportation-overview-panel/transportation-overview-panel.tsx",
         "TransportationOverviewPanel",
         XtmTransportationOverviewRegister,
@@ -107,7 +112,7 @@ const XtmWhatsNewShell = (Component: any): any => {
     return (props: any) => (
         <>
             <Component {...props} />
-            <XtmWhatsNewHost />
+            <WhatsNewHost acronym="xtm" />
         </>
     );
 };
