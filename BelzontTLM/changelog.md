@@ -1,6 +1,7 @@
-# v1.1.0 r3 (09-SEP-26)
+# v1.1.0 r4 (09-SEP-26)
 
 - Fixed PT-BR Encyclopedia title texts in wrong language.
+- Fixed some language with broken i18n.
 
 ## FROM v1.1.0 r2 (23-AUG-26)
 
