@@ -1,4 +1,8 @@
-# v1.1.0 r4 (09-SEP-26)
+# v1.1.0r5 (17-SEP-26)
+
+- Improving translations quality in all languages
+
+## FROM v1.1.0 r4 (09-SEP-26)
 
 - Fixed PT-BR Encyclopedia title texts in wrong language.
 - Fixed some language with broken i18n.
