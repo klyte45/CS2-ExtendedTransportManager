@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.groups.fareTime.preview]
 ---
-Expanda **Horario de tarifas** debajo del campo de tarifa predeterminada. La primera fila muestra el valor predeterminado; Las filas restantes muestran cada rango de excepción y tarifa inclusivos, ordenados por hora de inicio. Zero aparece como **Gratis**.
+Expande **Tabla de tarifas** debajo del campo de tarifa por defecto. La primera fila muestra la tarifa por defecto; las demás filas muestran cada rango de excepción inclusivo y su tarifa, ordenados por hora de inicio. El cero aparece como **Gratis**.
 
-Durante un rango de excepción, esa tarifa reemplaza la predeterminada. Durante cada hora no listada, se aplica el valor predeterminado.
+Durante un rango de excepción, esa tarifa sustituye a la por defecto. En todas las horas no listadas se aplica la por defecto.
 
-El desplegable resume las excepciones configuradas; no es un horario completo de 24 horas. Recuerde que una hora de finalización incluye toda la hora hasta el minuto 59.
+El desplegable resume las excepciones configuradas; no es un horario completo de 24 horas. Recuerda que una hora de fin incluye toda la hora hasta el minuto 59.
 
-XTM reevalúa la tarifa efectiva cuando el juego ingresa a una nueva hora y aplica un valor modificado a cada línea de miembro.
+XTM reevalúa la tarifa efectiva cuando el juego entra en una hora nueva y aplica el valor cambiado a cada línea miembro.
 
-![Horario de tarifas ampliado con excepciones ordenadas y predeterminadas](coui://xtm.k45/UI/images/xtm-fare-group-fare-schedule.jpg)
+![Tabla de tarifas expandida con por defecto y excepciones ordenadas](coui://xtm.k45/UI/images/xtm-fare-group-fare-schedule.jpg)

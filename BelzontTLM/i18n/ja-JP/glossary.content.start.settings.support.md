@@ -1,16 +1,16 @@
 ---
 key: K45::XTM.vuio[glossary.content.start.settings.support]
 ---
-## 助けを求める
+## ヘルプを得る
 
-XTM オプション ページには、インストールされている MOD バージョンが表示され、フォーラム、ソース リポジトリ、翻訳フォルダー、およびログ フォルダーへのショートカットが提供されます。
+XTMオプション画面にはインストール済みMODバージョンと、フォーラム・ソースリポジトリ・翻訳フォルダー・ログフォルダーへのショートカットがあります。
 
-プレーヤーのサポートとディスカッションにはフォーラムを使用してください: [XTM フォーラム トピック](https://forum.paradoxplaza.com/forum/threads/xtm-extended-transport-manager.1651555/)
+プレイヤー向けサポートと議論はフォーラムへ: [XTM forum topic](https://forum.paradoxplaza.com/forum/threads/xtm-extended-transport-manager.1651555/)
 
-ソース コードと技術的な問題の追跡には GitHub リポジトリを使用します: [klyte45/CS2-ExtendedTransportManager](https://github.com/klyte45/CS2-ExtendedTransportManager)
+ソースと技術的な課題追跡はGitHubリポジトリへ: [klyte45/CS2-ExtendedTransportManager](https://github.com/klyte45/CS2-ExtendedTransportManager)
 
-## 含めるもの
+## 含める情報
 
-助けを求める前に、表示された XTM バージョンと問題の再現に必要な手順を記録してください。エラーの場合は、デバッグ ログを一時的に有効にし、問題を一度再現して、**ログ フォルダーに移動** を使用して XTM ログを見つけます。
+助けを求める前に、表示中のXTMバージョンと再現手順を控えてください。エラーの場合は一時的にDebugを有効にし、一度再現してから**ログフォルダーへ移動**でXTMログを探します。
 
-ゲームのバージョン、XTM バージョン、関連する MOD リスト、影響を受ける保存コンテキスト、スクリーンショット、ログ ファイルが含まれます。その後、ログを通常に戻します。
+ゲームバージョン、XTMバージョン、関連MOD一覧、影響するセーブ状況、スクリーンショット、ログファイルを添えてください。その後ログレベルをNormalに戻してください。

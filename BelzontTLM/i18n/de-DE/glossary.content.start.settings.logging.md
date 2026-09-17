@@ -11,7 +11,7 @@ Jeder XTM-Protokolleintrag enthält die XTM-Kennung, die vollständige Mod-Versi
 
 ## Stack-Traces und Fehler-Popups
 
-Stack-Trace- und Fehler-Popup-Steuerelemente sind verfügbar, wenn Debug, Trace oder Verbose-Protokollierung ausgewählt ist. Stack-Traces fügen protokollierten Ausnahmen Details zur Codeposition hinzu. Fehler-Popups ermöglichen die Anzeige von Fehlern des XTM-Loggers in der Benutzeroberfläche des Spiels.
+Stack-Trace- und Fehler-Popup-Steuerelemente sind verfügbar, wenn Debug-, Trace- oder Verbose-Protokollierung ausgewählt ist. Stack-Traces fügen protokollierten Ausnahmen Details zur Codeposition hinzu. Fehler-Popups ermöglichen die Anzeige von Fehlern des XTM-Loggers in der Benutzeroberfläche des Spiels.
 
 Durch die Rückkehr zur normalen Protokollierung werden beide Effekte deaktiviert.
 
@@ -19,6 +19,6 @@ Durch die Rückkehr zur normalen Protokollierung werden beide Effekte deaktivier
 
 ## Ein Problem melden
 
-Notieren Sie die Mod-Version, wählen Sie „Debuggen“, reproduzieren Sie das Problem einmal und verwenden Sie **Zum Protokollordner gehen**. Senden Sie das XTM-Protokoll zusammen mit den Schritten, die das Problem ausgelöst haben, und den relevanten Spiel- und Mod-Versionen.
+Notieren Sie die Mod-Version, wählen Sie Debug, reproduzieren Sie das Problem einmal und verwenden Sie **Zum Protokollordner gehen**. Senden Sie das XTM-Protokoll zusammen mit den Schritten, die das Problem ausgelöst haben, und den relevanten Spiel- und Mod-Versionen.
 
-Verwenden Sie Trace nur, wenn Debug nicht ausreicht. Vermeiden Sie es, Verbose aktiviert zu lassen. Setzen Sie die Protokollierung nach der Erfassung des Berichts wieder auf „Normal“.
+Verwenden Sie Trace nur, wenn Debug nicht ausreicht. Vermeiden Sie es, Verbose aktiviert zu lassen. Setzen Sie die Protokollierung nach der Erfassung des Berichts wieder auf Normal.

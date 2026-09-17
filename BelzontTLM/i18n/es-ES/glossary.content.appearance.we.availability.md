@@ -1,10 +1,10 @@
 ---
 key: K45::XTM.vuio[glossary.content.appearance.we.availability]
 ---
-Las persianas de destino XTM requieren **Write Everywhere** (`BelzontWE`). Cuando ese mod está presente y XTM puede colocar sus ganchos de integración, hay persianas disponibles para cada línea de transporte.
+Las persianas de destino de XTM requieren **Write Everywhere** (`BelzontWE`). Cuando ese mod está presente y XTM puede conectar sus ganchos de integración, las persianas están disponibles en todas las líneas de transporte.
 
-Seleccione una ruta y abra **Datos de línea**. El botón Escribir en todas partes abre la ventana arrastrable **Escribir en todas partes - Persianas personalizadas**. El botón no se muestra para las selecciones de parada o vehículo.
+Selecciona una ruta y abre **Datos de línea**. El botón Write Everywhere abre la ventana arrastrable **Write Everywhere - Persianas personalizadas**. El botón no se muestra al seleccionar una parada o un vehículo.
 
-Sin Write Everywhere, el botón y la edición ciega al destino no están disponibles. También se omite toda esta categoría de enciclopedia **Write Everywhere**.
+Sin Write Everywhere, el botón y la edición de persianas de destino no están disponibles. También se omite toda esta categoría de la Enciclopedia **Write Everywhere**.
 
-![Datos de línea con el botón Escribir en todas partes](coui://xtm.k45/UI/images/xtm-we-sip-entry.jpg)
+![Datos de línea con el botón Write Everywhere](coui://xtm.k45/UI/images/xtm-we-sip-entry.jpg)

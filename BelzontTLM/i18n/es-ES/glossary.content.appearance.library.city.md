@@ -1,10 +1,10 @@
 ---
 key: K45::XTM.vuio[glossary.content.appearance.library.city]
 ---
-Las paletas de la ciudad pertenecen a la ciudad actual o al mundo del editor y se almacenan en su archivo guardado. Solo se pueden asignar paletas de ciudades a tipos de transporte para colorear automáticamente.
+Las paletas de la ciudad pertenecen a la ciudad actual o al mundo del editor y se guardan en su partida. Solo las paletas de ciudad pueden asignarse a tipos de transporte para el coloreado automático.
 
-La lista está ordenada por nombre. Seleccione una paleta para inspeccionarla o editarla. Una nueva paleta comienza con un color blanco. Las paletas importadas reciben su propia identidad, por lo que se permiten nombres duplicados.
+La lista está ordenada por nombre. Selecciona una paleta para inspeccionarla o editarla. Una paleta nueva empieza con un color blanco. Las paletas importadas reciben su propia identidad, así que se permiten nombres duplicados.
 
-La eliminación de una paleta de ciudad no se puede deshacer. Si fue asignado a un tipo de transporte, elija otra paleta o deshabilite explícitamente el coloreado automático para ese tipo.
+Eliminar una paleta de ciudad no se puede deshacer. Si estaba asignada a un tipo de transporte, elige otra paleta o desactiva explícitamente el coloreado automático para ese tipo.
 
-![Lista de paleta de ciudades, editor y asignaciones de transporte](coui://xtm.k45/UI/images/xtm-palettes-overview.jpg)
+![Lista de paletas de ciudad, editor y asignaciones de transporte](coui://xtm.k45/UI/images/xtm-palettes-overview.jpg)

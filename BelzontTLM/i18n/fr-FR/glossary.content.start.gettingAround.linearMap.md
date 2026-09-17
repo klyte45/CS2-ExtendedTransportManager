@@ -1,24 +1,24 @@
 ---
 key: K45::XTM.vuio[glossary.content.start.gettingAround.linearMap]
 ---
-Sélectionnez un itinéraire de transport et recherchez son visualiseur de ligne dans le **Panneau d'informations sélectionné**. Utilisez le bouton XTM à gauche de la barre d'outils du visualiseur pour basculer entre le croquis d'itinéraire du jeu et la carte linéaire XTM.
+Sélectionnez un itinéraire de transport et trouvez son visualiseur de ligne dans le **panneau d'informations de sélection**. Utilisez le bouton XTM à gauche de la barre d'outils du visualiseur pour basculer entre le croquis d'itinéraire du jeu et la carte linéaire XTM.
 
-## Contrôles de carte
+## Commandes de carte
 
-La carte peut afficher les distances, les limites des districts, les véhicules, les lignes de connexion, l'encombrement des quais, l'occupation des segments, un fond blanc et une vue demi-trajet raccourcie pour les itinéraires symétriques.
+La carte peut afficher les distances, les limites des districts, les véhicules, les lignes connectées, l'affluence des quais, l'occupation des segments, un fond blanc et une vue demi-trajet raccourcie pour les itinéraires symétriques.
 
-![Carte linéaire XTM avec la barre d'outils et les superpositions de distance, de quartier, de connexion, de surpeuplement et d'occupation activées](coui://xtm.k45/UI/images/xtm-linear-map-overlays.jpg)
+![Carte linéaire XTM avec la barre d'outils et les superpositions distance, district, connexion, affluence et occupation activées](coui://xtm.k45/UI/images/xtm-linear-map-overlays.jpg)
 
-L'occupation du segment peut être masquée ou affichée pour l'heure en cours, la moyenne quotidienne ou l'une des six périodes de quatre heures. Sélectionnez la valeur d'occupation d'un segment pour ouvrir son graphique historique.
+L'occupation des segments peut être masquée ou affichée pour l'heure actuelle, la moyenne quotidienne ou l'une des six périodes de quatre heures. Sélectionnez la valeur d'occupation d'un segment pour ouvrir son graphique historique.
 
-![Détail d'occupation du segment ouvert depuis la carte linéaire, avec son chronogramme et sa moyenne journalière](coui://xtm.k45/UI/images/xtm-linear-map-segment-detail.jpg)
+![Détail d'occupation de segment ouvert depuis la carte linéaire, avec son graphique temporel et sa moyenne quotidienne](coui://xtm.k45/UI/images/xtm-linear-map-segment-detail.jpg)
 
 ## Naviguer depuis la carte
 
-Sélectionnez un arrêt pour le concentrer et ouvrez Stop Data. Lorsque les véhicules sont affichés, sélectionnez-en un pour le mettre au point et ouvrez les données du véhicule. Sélectionnez un bouclier de ligne de connexion pour vous déplacer vers cet itinéraire. Sélectionnez le bouclier de l'itinéraire principal pour revenir à l'itinéraire.
+Sélectionnez un arrêt pour le centrer et ouvrir Informations sur l'arrêt. Lorsque les véhicules sont affichés, sélectionnez-en un pour le centrer et ouvrir Informations sur le véhicule. Sélectionnez un écusson de ligne connectée pour passer à cet itinéraire. Sélectionnez l'écusson de l'itinéraire principal pour revenir à l'itinéraire.
 
 ## Valeurs par défaut et limites
 
-Le mode carte XTM est activé. Distances, quartiers, lignes de correspondance, encombrement des quais, occupation du segment de l'heure actuelle et démarrage en mode demi-trajet symétrique activé ; les véhicules et le fond blanc démarrent désactivés.
+Le mode carte XTM démarre activé. Distances, districts, lignes connectées, affluence des quais, occupation des segments de l'heure actuelle et mode demi-trajet symétrique démarrent activés ; les véhicules et le fond blanc démarrent désactivés.
 
-Les véhicules et les lignes de correspondance s'excluent mutuellement. Le mode demi-trajet est utilisé uniquement pour un itinéraire symétrique détecté tandis que les véhicules sont masqués.
+Véhicules et lignes connectées s'excluent mutuellement. Le mode demi-trajet n'est utilisé que pour un itinéraire symétrique détecté tant que les véhicules sont masqués.

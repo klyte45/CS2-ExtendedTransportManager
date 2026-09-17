@@ -1,10 +1,10 @@
 ---
 key: K45::XTM.vuio[glossary.content.map.stops.outside]
 ---
-XTM rozpoznaje połączenie zewnętrzne, gdy obiekt zatrzymujący powiązany z trasą zawiera element połączenia zewnętrznego gry.
+XTM rozpoznaje połączenie zewnętrzne, gdy jednostka przystanku powiązana z trasą ma komponent połączenia zewnętrznego gry.
 
-Po włączeniu opcji **Granice dzielnic** XTM rysuje separatory dzielnic wokół przystanku połączenia zewnętrznego. Jeśli dla tego przystanku nie ma rozwiązanej dzielnicy, jego granica jest oznaczona złotem jako **Colossal Nation: {nazwa przystanku}**. W przeciwnym razie sam znacznik zatrzymania jest rysowany jak zwykły przystanek.
+Po włączeniu **Granic dzielnic** XTM rysuje separatory dzielnic wokół przystanku połączenia zewnętrznego. Jeśli ten przystanek nie ma przypisanej dzielnicy, etykieta jego granicy jest wyświetlana złotym kolorem jako **Colossal Nation: {stop name}**. Sam znacznik przystanku jest poza tym rysowany jak zwykły przystanek.
 
-Status połączenia zewnętrznego nie zmienia kolejności trasy ani nie powoduje automatycznego przekształcenia przystanku w pętlę. W trybie symetrycznego półprzejazdu połączenie zewnętrzne jest widoczne tylko wtedy, gdy należy do wyświetlanej połowy trasy.
+Status połączenia zewnętrznego nie zmienia kolejności trasy ani nie czyni automatycznie przystanku końcowym. W trybie symetrycznej połowy kursu połączenie zewnętrzne jest widoczne tylko wtedy, gdy należy do wyświetlanej połowy trasy.
 
-![Przystanek połączenia zewnętrznego w trybie pełnej pętli z nakładką dzielnicy i złotą etykietą Colossal Nation](coui://xtm.k45/UI/images/xtm-stops-outside-connections.jpg)
+![Przystanek połączenia zewnętrznego w trybie pełnej pętli z nakładką dzielnic i złotą etykietą Colossal Nation](coui://xtm.k45/UI/images/xtm-stops-outside-connections.jpg)

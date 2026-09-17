@@ -1,10 +1,10 @@
 ---
 key: K45::XTM.vuio[glossary.content.map.advanced.lap]
 ---
-**El tiempo esperado de ida y vuelta** en **Estadísticas avanzadas** estima cuántos minutos de juego necesita un vehículo para completar la ruta una vez.
+**Tiempo estimado de ida y vuelta** en **Estadísticas avanzadas** estima cuántos minutos de juego necesita un vehículo para completar la ruta una vez.
 
-XTM agrega la duración de la búsqueda de ruta de cada segmento de ruta que tiene datos de ruta, escala ese total con un factor de estimación fijo y agrega una pequeña asignación fija por parada. El resultado se convierte en minutos de juego utilizando la duración del día de la ciudad.
+XTM suma la duración de pathfinding de cada segmento de ruta que tiene datos de camino, escala ese total con un factor de estimación fijo y añade un pequeño margen fijo por parada. El resultado se convierte a minutos de juego usando la duración del día de la ciudad.
 
-Esta es una estimación de planificación a partir de datos de ruta, no una medición de las vueltas reales del vehículo. Los segmentos sin datos de ruta se omiten, por lo que las rutas incompletas pueden subestimar el resultado. Empareje el valor con el recuento de vehículos al razonar sobre los avances; el panel no calcula el avance por usted.
+Es una estimación de planificación a partir de datos de camino, no una medición de vueltas reales de vehículos. Los segmentos sin datos de camino se omiten, así que las rutas incompletas pueden infraestimar el resultado. Combínalo con el número de vehículos al razonar sobre intervalos; el panel no calcula el intervalo por ti.
 
-![Estadísticas avanzadas de datos de línea con tiempo de ida y vuelta esperado visible](coui://xtm.k45/UI/images/xtm-sip-advanced-line-data.jpg)
+![Estadísticas avanzadas de Datos de línea con el tiempo estimado de ida y vuelta visible](coui://xtm.k45/UI/images/xtm-sip-advanced-line-data.jpg)

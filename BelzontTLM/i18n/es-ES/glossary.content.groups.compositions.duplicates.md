@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.groups.compositions.duplicates]
 ---
-Dos composiciones no pueden contener exactamente el mismo par primario y secundario. Las opciones que reproducirían otro par están deshabilitadas y los pares repetidos también se eliminan durante la validación del backend.
+Dos composiciones no pueden contener exactamente el mismo par principal-secundario. Las opciones que reproducirían otro par están desactivadas, y los pares repetidos también se eliminan en la validación del backend.
 
-El mismo primario puede aparecer con diferentes carros y un carro puede emparejarse con diferentes vehículos primarios.
+El mismo vehículo principal puede aparecer con distintos vagones, y un vagón puede emparejarse con distintos vehículos principales.
 
-Sin un recolector de vagones, el límite es igual al número de vehículos principales. Con uno, equivale a los vehículos principales multiplicados por cada vagón más la opción sin vagón. El encabezado muestra el recuento y el límite actuales; **Agregar composición** se desactiva en el límite.
+Sin selector de vagón, el límite es el número de vehículos principales. Con él, es vehículos principales × (cada vagón + la opción sin vagón). El encabezado muestra el recuento y el límite actuales; **Añadir composición** se desactiva al llegar al límite.
 
-Las filas vacías cuentan durante la edición, pero se omiten cuando se guardan. Clasifique las tarjetas de modelo por nombre, capacidad o longitud total; Al seleccionar el tipo activo se invierte.
+Las filas vacías cuentan mientras editas, pero se omiten al guardar. Ordena las tarjetas de modelo por nombre, capacidad o longitud total; al seleccionar de nuevo el criterio activo se invierte el orden.
 
-![Recuento de composiciones, clasificación y prevención de duplicados](coui://xtm.k45/UI/images/xtm-model-group-compositions.jpg)
+![Recuento de composiciones, ordenación y prevención de duplicados](coui://xtm.k45/UI/images/xtm-model-group-compositions.jpg)

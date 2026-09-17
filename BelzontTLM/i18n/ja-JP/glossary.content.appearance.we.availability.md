@@ -1,10 +1,10 @@
 ---
 key: K45::XTM.vuio[glossary.content.appearance.we.availability]
 ---
-XTM 宛先ブラインドには **Write Everywhere** (`BelzontWE`) が必要です。その MOD が存在し、XTM がその統合フックを接続できる場合、ブラインドはすべてのトランスポート ラインで使用できます。
+XTMの行き先方向幕には**Write Everywhere**（`BelzontWE`）が必要です。そのMODがあり、XTMが連携フックを接続できる場合、すべての交通路線で方向幕を使えます。
 
-ルートを選択し、**Line Data** を開きます。 [Write Everywhere] ボタンをクリックすると、ドラッグ可能な **Write Everywhere - カスタム ブラインド** ウィンドウが開きます。停止または車両の選択にはボタンは表示されません。
+路線を選び、**路線データ**を開きます。Write Everywhereボタンで、ドラッグ可能な**Write Everywhere - カスタム方向幕**ウィンドウが開きます。停留所や車両を選んでいるときはボタンは出ません。
 
-Write Everywhere を使用しない場合、ボタンと宛先ブラインド編集は使用できません。この **Write Everywhere** Encyclopedia カテゴリ全体も省略されています。
+Write Everywhereがない場合、ボタンと行き先方向幕の編集は使えません。百科事典の**Write Everywhere**カテゴリ全体も表示されません。
 
-![どこでも書き込みボタンを使用した行データ](coui://xtm.k45/UI/images/xtm-we-sip-entry.jpg)
+![路線データとWrite Everywhereボタン](coui://xtm.k45/UI/images/xtm-we-sip-entry.jpg)

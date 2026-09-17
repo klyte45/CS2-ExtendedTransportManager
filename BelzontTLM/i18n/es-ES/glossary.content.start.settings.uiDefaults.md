@@ -1,20 +1,20 @@
 ---
 key: K45::XTM.vuio[glossary.content.start.settings.uiDefaults]
 ---
-## Descripción general del transporte
+## Vista general del transporte
 
-**Usar listado de líneas XTM de forma predeterminada** está habilitado de forma predeterminada. Cuando está habilitado, la descripción general del transporte se abre en modo XTM. Cuando está deshabilitado, se abre con la mesa de juego original.
+**Usar el listado de líneas XTM de forma predeterminada** está activado por defecto. Cuando está activado, la Vista general del transporte se abre en modo XTM. Cuando está desactivado, se abre con la tabla original del juego.
 
-El botón XTM en el encabezado del panel siempre permanece disponible. Cambiarlo cambia solo la sesión actual del panel; Al reabrir la descripción general del transporte se lee nuevamente el valor predeterminado configurado.
+El botón XTM del encabezado del panel siempre está disponible. Cambiarlo solo afecta a la sesión actual del panel; al reabrir la Vista general del transporte se vuelve a leer el valor por defecto configurado.
 
-Un enlace directo desde otra pantalla de XTM aún puede abrir la Descripción general del transporte en el modo XTM incluso cuando el valor predeterminado está deshabilitado.
+Un enlace directo desde otra pantalla XTM puede seguir abriendo la Vista general del transporte en modo XTM aunque el valor por defecto esté desactivado.
 
-![Página de opciones de XTM que muestra el modo de listado predeterminado y los botones de la paleta del editor](coui://xtm.k45/UI/images/xtm-settings-ui-defaults.jpg)
+![Página de opciones XTM mostrando el modo de listado por defecto y el conmutador del botón de paletas del editor](coui://xtm.k45/UI/images/xtm-settings-ui-defaults.jpg)
 
-## Herramienta de paleta del editor
+## Herramienta de paletas del editor
 
-**El botón Mostrar paletas en el Editor** está habilitado de forma predeterminada. Agrega la herramienta de paleta XTM a la barra de herramientas del Editor, donde abre la interfaz de paletas disponibles.
+**Mostrar botón de paletas en el Editor** está activado por defecto. Añade la herramienta de paletas XTM a la barra de herramientas del Editor, donde abre la interfaz de Paletas disponibles.
 
-Esta opción se evalúa cuando se ingresa al modo Editor. Salga y vuelva a ingresar al Editor después de cambiarlo.
+Esta opción se evalúa al entrar en el modo Editor. Sal y vuelve a entrar en el Editor tras cambiarla.
 
-Ambos valores predeterminados de la interfaz de usuario se restauran y habilitan cuando se restablecen las configuraciones de XTM.
+Ambos valores por defecto de la IU se restauran a activados cuando se restablecen los ajustes de XTM.

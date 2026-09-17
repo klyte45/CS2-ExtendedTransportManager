@@ -3,32 +3,32 @@ key: K45::XTM.vuio[glossary.content.lines.listing.cards]
 ---
 ## Identidad y apariencia
 
-La franja diagonal de color muestra el **identificador de visualización** de la ruta. Un acrónimo que no esté vacío tiene prioridad; de lo contrario, se muestra el número de ruta interna. Seleccione el identificador para editar ambos valores.
+La franja diagonal de color muestra el **identificador de ruta**. Un acrónimo no vacío tiene prioridad; si no, se muestra el número interno de ruta. Selecciona el identificador para editar ambos valores.
 
-![Tarjeta de línea con la franja identificadora, escudo, nombre, tipo, estadísticas y franja horaria](coui://xtm.k45/UI/images/xtm-line-card-anatomy.jpg)
+![Tarjeta de línea con la franja de identificador, escudo, nombre, tipo, estadísticas y franja de horario](coui://xtm.k45/UI/images/xtm-line-card-anatomy.jpg)
 
-El pequeño escudo debajo muestra el ícono de transporte. Su forma sigue el modo de transporte, las rutas de carga reciben una insignia de carga y el servicio diurno, nocturno o para discapacitados recibe una insignia estatal de color.
+El pequeño escudo debajo muestra el icono de transporte. Su forma sigue el modo de transporte, las rutas de carga reciben una insignia de carga, y el servicio solo diurno, solo nocturno o desactivado recibe una insignia de estado de color.
 
-Seleccione el escudo para abrir el selector de color. La elección de un color crea una anulación de color fijo. Cuando la ruta tiene una paleta asignada y la tarjeta reconoce una anulación fija, **Restaurar color de paleta** devuelve el control al color automático.
+Selecciona el escudo para abrir el selector de color. Elegir un color crea una anulación de color fijo. Cuando la ruta tiene una paleta asignada y la tarjeta reconoce una anulación fija, **Restaurar el color de la paleta** devuelve el control al coloreado automático.
 
-Seleccione el nombre de la ruta para cambiarle el nombre en su lugar. Al salir del editor se confirma un nombre modificado que no está vacío; Escape cancela la edición.
+Selecciona el nombre de la ruta para renombrarla in situ. Al salir del editor se confirma un nombre modificado y no vacío; Escape cancela la edición.
 
-![Controles de edición de tarjetas con el editor de identificadores, el campo de nombre y el selector de color](coui://xtm.k45/UI/images/xtm-line-card-editing.jpg)
+![Controles de edición de la tarjeta con el editor de identificador, el campo de nombre y el selector de color](coui://xtm.k45/UI/images/xtm-line-card-editing.jpg)
 
 ## Tipo y detalles
 
-Debajo del nombre, la tarjeta identifica la línea de pasajeros localizada o el tipo de ruta de carga. Seleccione **Detalles** para enfocar esa ruta y abrir su Panel de información seleccionada.
+Debajo del nombre, la tarjeta identifica el tipo localizado de línea de pasajeros o ruta de carga. Selecciona **Detalles** para enfocar esa ruta y abrir su panel de información.
 
 ## Longitud, demanda y vehículos
 
-Una tarjeta habilitada muestra la longitud de la ruta seguida de su estadística mensual de pasajeros o carga. Los valores de los pasajeros tienen el formato de recuento con la etiqueta de pasajero del modo. Los valores de carga tienen el formato de peso localizado.
+Una tarjeta activada muestra la longitud de la ruta seguida de su estadística mensual de pasajeros o carga. Los valores de pasajeros se formatean como un recuento con la etiqueta de pasajeros del modo. Los valores de carga se formatean como un peso localizado.
 
-La siguiente fila muestra la cantidad de vehículos de ruta activos y un rango de ocupación histórico. El rango es la ocupación efectiva mínima y máxima encontrada en las paradas de la ruta y en seis períodos de tiempo de cuatro horas. Se ignoran los depósitos más antiguos que ayer.
+La fila siguiente muestra el número de vehículos activos de la ruta y un rango histórico de ocupación. El rango es la ocupación efectiva mínima y máxima encontrada en las paradas de la ruta y en seis franjas de cuatro horas. Se ignoran las franjas anteriores a ayer.
 
-El rango utiliza porcentajes de un decimal. Su color de fondo sigue el valor máximo, lo que hace que las rutas muy ocupadas sean más fáciles de detectar. Una ruta nueva o una ruta sin historial utilizable puede mostrar **0.0%~0.0%**.
+El rango usa porcentajes con un decimal. Su color de fondo sigue el valor máximo, lo que facilita detectar rutas muy ocupadas. Una ruta nueva o sin historial usable puede mostrar **0.0%~0.0%**.
 
-Las tarjetas deshabilitadas aún muestran la longitud de la ruta, pero ocultan las estadísticas de pasajeros o carga y reemplazan los datos del vehículo y la ocupación con **Línea deshabilitada**.
+Las tarjetas desactivadas siguen mostrando la longitud de la ruta, pero ocultan la estadística de pasajeros o carga y sustituyen los datos de vehículos y ocupación por **Línea desactivada**.
 
 ## Controles de servicio
 
-La franja a lo largo de la parte inferior cambia la ruta directamente entre Día y noche, Sólo día, Sólo noche y Discapacitado. El botón resaltado es el estado actual. Cambiar estos controles también actualiza qué filtro de estado de servicio incluye la tarjeta.
+La franja inferior cambia la ruta directamente entre Día y noche, Solo día, Solo noche y Desactivada. El botón resaltado es el estado actual. Cambiar estos controles también actualiza qué filtro de estado de servicio incluye la tarjeta.

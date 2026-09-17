@@ -3,15 +3,15 @@ key: K45::XTM.vuio[glossary.content.lines.listing.modes]
 ---
 ## In der Auflistung angezeigte Modi
 
-Die XTM-Liste umfasst Passagierlinien **Bus, Straßenbahn, U-Bahn, Zug, Schiff, Fähre und Flugzeug** sowie **Zug-, Schiffs- und Flugzeugfrachtrouten**.
+Die XTM-Liste umfasst Fahrgastlinien **Bus, Straßenbahn, U-Bahn, Zug, Schiff, Fähre und Flugzeug** sowie **Zug-, Schiffs- und Flugzeugfrachtrouten**.
 
-Passagier- und Frachtversionen desselben Transportmittels sind separate Gruppen. Beispielsweise verfügen Personenzüge und Güterzüge über unterschiedliche Filterschaltflächen, Symbole, Beschriftungen und Auflistungsabschnitte.
+Fahrgast- und Frachtversionen desselben Verkehrsmittels sind separate Gruppen. Beispielsweise verfügen Personenzüge und Güterzüge über unterschiedliche Filterschaltflächen, Symbole, Beschriftungen und Auflistungsabschnitte.
 
-## Modustasten
+## Modusschaltflächen
 
-Eine Schaltfläche für den Transportmodus wird nur angezeigt, wenn die Stadt derzeit über mindestens eine Linie oder Route dieser Art verfügt. Eine ausgewählte Schaltfläche bedeutet, dass dieser Modus enthalten ist. Deaktivieren Sie die Option, um diese Gruppe auszublenden, ohne eine Route zu ändern oder zu löschen.
+Eine Schaltfläche für den Transportmodus wird nur angezeigt, wenn die Stadt derzeit über mindestens eine Linie oder Route dieser Art verfügt. Eine ausgewählte Schaltfläche bedeutet, dass dieser Modus enthalten ist. Deaktivieren Sie die Option, um diese Gruppe auszublenden, ohne eine Linie zu ändern oder zu löschen.
 
-![Listing-Symbolleiste mit Transportmodus-Filterschaltflächen und der verbleibenden Kartenanzahl](coui://xtm.k45/UI/images/xtm-listing-filters.jpg)
+![Listen-Symbolleiste mit Transportmodus-Filterschaltflächen und der verbleibenden Kartenanzahl](coui://xtm.k45/UI/images/xtm-listing-filters.jpg)
 
 In der Auflistung sind die Karten in der folgenden Reihenfolge gruppiert: Bus, Straßenbahn, U-Bahn, Personenzug, Passagierschiff, Fähre, Passagierflugzeug, Güterzug, Frachtschiff und Frachtflugzeug. Durch die Sortierung wird die Reihenfolge innerhalb jeder Gruppe geändert, verschiedene Transportarten werden jedoch nicht miteinander vermischt.
 

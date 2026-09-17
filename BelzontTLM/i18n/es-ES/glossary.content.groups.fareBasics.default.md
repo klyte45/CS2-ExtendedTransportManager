@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.groups.fareBasics.default]
 ---
-La **tarifa predeterminada** es utilizada por todas las líneas miembro siempre que ninguna excepción horaria cubra la hora del juego actual.
+La **Tarifa por defecto** la usan todas las líneas miembro cuando ninguna excepción horaria cubre la hora actual del reloj del juego.
 
-Un nuevo grupo comienza con la tarifa normal predeterminada del boleto del juego. Los valores positivos por debajo del mínimo permitido del juego pueden elevarse a ese mínimo cuando se guardan.
+Un grupo nuevo empieza con la tarifa de billete por defecto del juego. Los valores positivos por debajo del mínimo permitido del juego pueden subirse a ese mínimo al guardar.
 
-Establece la tarifa en **0** para viajar gratis. XTM muestra cero como **Gratis** y desactiva la política de precio de boletos en las líneas de miembros mientras el cero esté vigente.
+Pon la tarifa en **0** para viaje gratuito. XTM muestra el cero como **Gratis** y desactiva la política de precio de billete en las líneas miembro mientras el cero esté vigente.
 
-Una excepción aún puede cobrar durante parte de un día gratuito predeterminado o crear un período gratuito dentro de un horario pago. Los cambios válidos se guardan automáticamente y se propagan a todos los miembros actuales.
+Una excepción puede cobrar durante parte de un día con tarifa gratuita por defecto, o crear un periodo gratuito dentro de un horario de pago. Los cambios válidos se guardan automáticamente y se propagan a todos los miembros actuales.
 
-![Grupo de tarifas seleccionado que muestra la tarifa predeterminada y el horario de tarifas](coui://xtm.k45/UI/images/xtm-fare-groups-default-fare.jpg)
+![Grupo de tarifas seleccionado con tarifa por defecto y tabla de tarifas](coui://xtm.k45/UI/images/xtm-fare-groups-default-fare.jpg)

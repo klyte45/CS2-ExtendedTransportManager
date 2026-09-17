@@ -1,14 +1,14 @@
 ---
 key: K45::XTM.vuio[glossary.content.appearance.we.steps]
 ---
-Ein Zielblind ist eine Abfolge von Schritten entlang der ausgewählten Route. Jeder Schritt wird bis zu einem ausgewählten Stopp oder bis zum **Ende der Zeile** verwendet.
+Eine Zielanzeige ist eine Abfolge von Schritten entlang der ausgewählten Linie. Jeder Schritt gilt bis zu einer gewählten Haltestelle oder bis zum **Ende der Linie**.
 
-XTM wählt den ersten Schritt aus, dessen Ziel noch vor ihm liegt. Beim Boarding geht die Wahl um eine Station früher voran. Ein letzter Schritt ohne Ziel umfasst den Rest der Reise.
+XTM wählt den ersten Schritt, dessen Ziel noch voraus liegt. Beim Einsteigen rückt die Auswahl eine Haltestelle früher vor. Ein letzter Schritt ohne Ziel deckt den Rest der Fahrt ab.
 
-Neue Linien erhalten normalerweise einen Schritt in der Mitte der Route und einen Schritt am Ende der Linie. Beide enthalten den Ziel- oder Bezirkstext, gefolgt von der Routennummer. **Auf Standardwerte zurücksetzen** erstellt dieses Muster neu.
+Neue Linien erhalten normalerweise einen Schritt in der Streckenmitte und einen Schritt am Linienende. Beide enthalten Ziel- oder Bezirkstext, gefolgt von der Liniennummer. **Auf Standardeinstellungen zurücksetzen** stellt dieses Muster neu her.
 
-Schritte hinzufügen, bearbeiten, neu anordnen oder entfernen; mindestens einer muss bleiben. Beim Speichern werden die Zielschritte entlang der Route sortiert und das Zeilenende an letzter Stelle platziert.
+Schritte hinzufügen, bearbeiten, neu anordnen oder entfernen; mindestens einer muss bleiben. Beim Speichern werden Zielschritte entlang der Linie sortiert und das Linienende ans Ende gestellt.
 
-Durch die Änderung des **ersten Stopps** der Route werden die Grenzen neu nummeriert. Namen von Endzielen werden ab dem aktuellen ersten Stopp der Route aufgelöst.
+Durch Ändern der **ersten Haltestelle** der Linie werden die Grenzen neu nummeriert. Namen am Linienende werden von der aktuellen ersten Haltestelle der Linie abgeleitet.
 
-![Zielschrittliste für benutzerdefinierte Jalousien](coui://xtm.k45/UI/images/xtm-we-blinds-list.jpg)
+![Zielschrittliste für eigene Zielanzeigen](coui://xtm.k45/UI/images/xtm-we-blinds-list.jpg)

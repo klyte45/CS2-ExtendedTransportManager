@@ -1,10 +1,10 @@
 ---
 key: K45::XTM.vuio[glossary.content.lines.stopOrder.opposite]
 ---
-Sélectionnez un arrêt sur la carte linéaire XTM pour ouvrir **Stop Data**. Lorsqu'un autre arrêt sur l'itinéraire a la même gare ou bâtiment parent, utilisez le bouton fléché circulaire pour vous concentrer et sélectionner ce quai.
+Sélectionnez un arrêt sur la carte linéaire XTM pour ouvrir **Informations sur l'arrêt**. Lorsqu'un autre arrêt de l'itinéraire a la même gare ou le même bâtiment parent, utilisez le bouton à flèche circulaire pour centrer et sélectionner ce quai.
 
-Ceci est utile pour se déplacer entre les deux directions d’un itinéraire aller-retour. La recherche est basée sur le parent partagé, et non sur la position ou la direction de la plateforme.
+Cela est utile pour passer d'une direction à l'autre d'un itinéraire aller-retour. La recherche repose sur le parent partagé, et non sur la position ou la direction du quai.
 
-Les gares comportant plus de deux quais d'itinéraire peuvent ne pas sélectionner le quai souhaité. Les arrêts sans parent ne peuvent pas non plus être couplés de manière fiable.
+Les gares avec plus de deux quais d'itinéraire peuvent ne pas sélectionner le quai attendu. Les arrêts sans parent ne peuvent pas non plus être appariés de façon fiable.
 
-![Carte demi-trajet symétrique avec marqueurs de plate-forme divisée, triangle de direction, flèches d'occupation appariées et demi-trajet sélectionné](coui://xtm.k45/UI/images/xtm-sip-opposite-platform.jpg)
+![Carte demi-trajet symétrique avec marqueurs de quai partagés, triangle de direction, flèches d'occupation appariées et Demi-trajet sélectionné](coui://xtm.k45/UI/images/xtm-sip-opposite-platform.jpg)

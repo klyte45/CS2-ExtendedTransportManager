@@ -3,12 +3,12 @@ key: K45::XTM.vuio[glossary.content.lines.scheduling.dayOnly]
 ---
 ## Service de jour
 
-**Jour uniquement** maintient l'itinéraire activé et attribue le programme de jour du jeu. Le cycle jour/nuit de la simulation contrôle le moment où le service s'exécute ; XTM ne définit ni n'affiche d'heures d'ouverture personnalisées pour un itinéraire individuel.
+**Jour seulement** maintient l'itinéraire activé et lui attribue l'horaire de jour du jeu. Le cycle jour/nuit de la simulation contrôle le moment où le service circule ; XTM ne définit ni n'affiche d'heures d'ouverture personnalisées pour un itinéraire individuel.
 
-Sélectionnez le deuxième bouton dans la bande horaire d'une carte pour activer l'itinéraire et appliquer le service de jour uniquement. Cela remplace également tout programme de nuit ou de jour et de nuit précédemment enregistré.
+Sélectionnez le deuxième bouton de la bande d'horaire d'une carte pour activer l'itinéraire et appliquer le service jour seulement. Cela remplace aussi tout horaire nuit ou jour et nuit précédemment enregistré.
 
-## Comment cela apparaît
+## Apparence
 
-Les cartes journalières utilisent un texte d'information jaune pâle. Le bouton de programmation sélectionné est jaune et les boucliers XTM reçoivent un badge circulaire jaune en haut à gauche.
+Les cartes jour seulement utilisent un texte d'information jaune pâle. Leur bouton d'horaire sélectionné est jaune, et les écussons XTM reçoivent un badge circulaire jaune en haut à gauche.
 
-Le bouton **Jour uniquement** de la barre d'outils inclut ou exclut ces itinéraires de la liste. Les rapports d'occupation permettent également d'isoler les itinéraires actifs de jour uniquement.
+Le bouton **Jour seulement** de la barre d'outils inclut ou exclut ces itinéraires de la liste. Les rapports d'occupation permettent aussi d'isoler les itinéraires actifs jour seulement.

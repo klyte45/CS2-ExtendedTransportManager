@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.groups.compositions.duplicates]
 ---
-Dwie kompozycje nie mogą zawierać dokładnie tej samej pary pierwotnej i wtórnej. Opcje umożliwiające odtworzenie innej pary są wyłączone, a powtarzające się pary są również usuwane podczas sprawdzania poprawności zaplecza.
+Dwa składy nie mogą zawierać dokładnie tej samej pary pojazdu głównego i dodatkowego. Opcje odtwarzające inną parę są wyłączone, a powtarzające się pary są też usuwane przy walidacji po stronie serwera.
 
-Ten sam pojazd podstawowy może występować w różnych wagonach, a jeden wagon może być połączony z różnymi pojazdami głównymi.
+Ten sam pojazd główny może występować z różnymi wagonami, a jeden wagon może być połączony z różnymi pojazdami głównymi.
 
-Bez wózka do kompletacji wagonów limit jest równy liczbie pojazdów podstawowych. W przypadku jednego oznacza to pojazdy podstawowe pomnożone przez każdy wagon plus opcję braku wagonu. Nagłówek pokazuje aktualną liczbę i limit; **Dodaj kompozycję** wyłącza się na granicy.
+Bez wyboru wagonu limit równa się liczbie pojazdów głównych. Z wyborem wagonu to pojazdy główne pomnożone przez każdy wagon plus opcja bez wagonu. Nagłówek pokazuje bieżącą liczbę i limit; **Dodaj skład** wyłącza się na granicy.
 
-Puste wiersze są liczone podczas edycji, ale są pomijane po zapisaniu. Sortuj karty modeli według nazwy, pojemności lub całkowitej długości; wybranie aktywnego sortowania odwraca je.
+Puste wiersze są liczone podczas edycji, ale pomijane po zapisaniu. Sortuj karty modeli według nazwy, pojemności lub całkowitej długości; ponowne wybranie aktywnego sortowania odwraca je.
 
-![Liczenie kompozycji, sortowanie i zapobieganie duplikatom](coui://xtm.k45/UI/images/xtm-model-group-compositions.jpg)
+![Liczba składów, sortowanie i zapobieganie duplikatom](coui://xtm.k45/UI/images/xtm-model-group-compositions.jpg)

@@ -2,66 +2,66 @@ key	ja-JP
 K45::XTM.vuio[autoColorDisabled]	--オートカラー無効--
 K45::XTM.vuio[cancelBtn]	キャンセル
 K45::XTM.vuio[cityPalettesLibrary.title]	利用可能なパレット
-K45::XTM.vuio[lineMap.noDistrict]	<無地区>
-K45::XTM.vuio[lineStationDetail.nextVehicleInformation]	次期車両情報
-K45::XTM.vuio[lineStationDetail.noNextVehicleData]	この路線には車両があ​​りません！
-K45::XTM.vuio[lineStationDetail.seeInverseStop]	「逆停止」を参照
-K45::XTM.vuio[lineStationDetail.selectBuilding]	建物を選択してください
-K45::XTM.vuio[lineStationDetail.alreadyFirstStop]	もう最初の停車駅です！
-K45::XTM.vuio[lineStationDetail.setAsFirstStop]	路線の最初の停車地として設定
+K45::XTM.vuio[lineMap.noDistrict]	<地区なし>
+K45::XTM.vuio[lineStationDetail.nextVehicleInformation]	次の車両情報
+K45::XTM.vuio[lineStationDetail.noNextVehicleData]	この路線には車両がありません！
+K45::XTM.vuio[lineStationDetail.seeInverseStop]	反対側の停留所を表示
+K45::XTM.vuio[lineStationDetail.selectBuilding]	建物を選択
+K45::XTM.vuio[lineStationDetail.alreadyFirstStop]	すでに最初の停留所です！
+K45::XTM.vuio[lineStationDetail.setAsFirstStop]	路線の最初の停留所として設定
 K45::XTM.vuio[lineStationDetail.nextVehicleData]	次の車両:
-K45::XTM.vuio[lineStationDetail.buildingLbl]	本館: {building}
-K45::XTM.vuio[lineStationDetail.nextVehicleIncoming]	入ってきます！
-K45::XTM.vuio[lineStationDetail.nextVehicleStopsRemaning]	{stops}停留所
-K45::XTM.vuio[lineViewer.colossalNationFmt]	巨大な国家: {city}
+K45::XTM.vuio[lineStationDetail.buildingLbl]	メイン建物: {building}
+K45::XTM.vuio[lineStationDetail.nextVehicleIncoming]	接近中！
+K45::XTM.vuio[lineStationDetail.nextVehicleStopsRemaning]	{stops} 停留所
+K45::XTM.vuio[lineViewer.colossalNationFmt]	Colossal Nation: {city}
 K45::XTM.vuio[lineViewer.dataAverageStopWaiting]	平均停留所占有率
 K45::XTM.vuio[lineViewer.dataAverageVehicleOccupance]	平均車両乗車率
-K45::XTM.vuio[lineViewer.dataNextMaintenanceValueFmt]	目的地まで{distance}
-K45::XTM.vuio[lineViewer.dataNextVehicleToBeMaintained]	次にメンテナンスのため引退する車両
-K45::XTM.vuio[lineViewer.dataNoNextMaintenance]	メンテナンスの予定の車両はありません
+K45::XTM.vuio[lineViewer.dataNextMaintenanceValueFmt]	あと{distance}
+K45::XTM.vuio[lineViewer.dataNextVehicleToBeMaintained]	次に整備へ入る車両
+K45::XTM.vuio[lineViewer.dataNoNextMaintenance]	メンテナンス予定の車両はありません
 K45::XTM.vuio[lineViewer.formatMinutes]	{minutes}分
-K45::XTM.vuio[lineViewer.lineData]	ラインデータ
+K45::XTM.vuio[lineViewer.lineData]	路線データ
 K45::XTM.vuio[lineViewer.maintenanceEach]	メンテナンス範囲
 K45::XTM.vuio[lineViewer.odometer]	オドメーター
 K45::XTM.vuio[lineViewer.showDistancesLbl]	駅間の距離を表示する
 K45::XTM.vuio[lineViewer.showDistrictsLbl]	地区の境界線を表示する
-K45::XTM.vuio[lineViewer.showHalfTripIfSimmetric]	ラインが等尺性の場合はハーフトリップを表示します (車両が表示されている場合は無効になります)
-K45::XTM.vuio[lineViewer.showIntegrationsLbl]	ライン統合を表示
-K45::XTM.vuio[lineViewer.showVehiclesLbl]	車両を展示する
+K45::XTM.vuio[lineViewer.showHalfTripIfSimmetric]	路線が対称の場合は片道を表示（車両表示時は無効）
+K45::XTM.vuio[lineViewer.showIntegrationsLbl]	接続路線を表示
+K45::XTM.vuio[lineViewer.showVehiclesLbl]	車両を表示
 K45::XTM.vuio[lineViewer.stopData]	停留所情報
-K45::XTM.vuio[lineViewer.useWhiteBackgroundLbl]	白い背景の上に表示します
+K45::XTM.vuio[lineViewer.useWhiteBackgroundLbl]	白い背景の上に表示する
 K45::XTM.vuio[lineViewer.vehicleData]	車両情報
 K45::XTM.vuio[lineViewer.dataTotalPassengersWaiting]	すべての駅で待っている乗客
-K45::XTM.vuio[lineViewer.dataTotalPassengersLoaded]	車両に乗り込む乗客
-K45::XTM.vuio[lineViewer.dataTotalCargoWaiting]	駅に保管される貨物
-K45::XTM.vuio[lineViewer.dataTotalCargoLoaded]	車両に積み込まれた荷物
+K45::XTM.vuio[lineViewer.dataTotalPassengersLoaded]	車両内の乗客
+K45::XTM.vuio[lineViewer.dataTotalCargoWaiting]	駅に保管されている貨物
+K45::XTM.vuio[lineViewer.dataTotalCargoLoaded]	車両に積み込まれた貨物
 K45::XTM.vuio[lineViewer.dataLineFullLapAverageTime]	往復の予想時間
-K45::XTM.vuio[lineViewerEditor.lineFixedColor]	固定線の色
-K45::XTM.vuio[loadBtn]	負荷
+K45::XTM.vuio[lineViewerEditor.lineFixedColor]	路線の固定色
+K45::XTM.vuio[loadBtn]	読み込み
 K45::XTM.vuio[paletteEditor.addColor]	色を追加する
 K45::XTM.vuio[paletteEditor.addNewPalette]	パレットの追加
 K45::XTM.vuio[paletteEditor.deletePalette]	パレットの削除
-K45::XTM.vuio[paletteEditor.importPalette]	インポートパレット
-K45::XTM.vuio[paletteEditor.noPalettes]	パレットがない！
+K45::XTM.vuio[paletteEditor.importPalette]	パレットをインポート
+K45::XTM.vuio[paletteEditor.noPalettes]	パレットがありません！
 K45::XTM.vuio[paletteEditor.noPaletteSelected]	パレットが選択されていません
 K45::XTM.vuio[paletteEditor.saveChanges]	変更を保存する
 K45::XTM.vuio[paletteEditor.renamePalette]	パレットの名前を変更
 K45::XTM.vuio[paletteEditor.addPalette.title]	新しいパレット
-K45::XTM.vuio[paletteEditor.addPalette.prompt]	新しいパレットの名前を入力します
+K45::XTM.vuio[paletteEditor.addPalette.prompt]	新しいパレットの名前を入力してください
 K45::XTM.vuio[paletteEditor.rename.title]	パレットの名前を変更
-K45::XTM.vuio[paletteEditor.rename.prompt]	パレットの新しい名前を入力します
+K45::XTM.vuio[paletteEditor.rename.prompt]	パレットの新しい名前を入力してください
 K45::XTM.vuio[paletteEditor.delete.title]	パレットの削除
-K45::XTM.vuio[paletteEditor.delete.message]	「パレット ""{palette}"" を削除してもよろしいですか? この操作は元に戻すことができません。」
-K45::XTM.vuio[paletteEditor.import.title]	インポートパレット
+K45::XTM.vuio[paletteEditor.delete.message]	パレット ""{palette}"" を削除してもよろしいですか？この操作は元に戻せません。
+K45::XTM.vuio[paletteEditor.import.title]	パレットのインポート
 K45::XTM.vuio[paletteEditor.import.prompt]	インポートする .hex ファイルを選択します。ファイルには 1 行につき 1 つの RGB カラー (#RRGGBB) が含まれます。
 K45::XTM.vuio[paletteEditor.import.libraryBookmark]	デフォルトのライブラリ
 K45::XTM.vuio[paletteEditor.import.bookmarksTitle]	XTMのデフォルト
 K45::XTM.vuio[paletteEditor.shuffleColors]	カラーをシャッフルする
-K45::XTM.vuio[palettesSettings.cargoModalsTitle]	貨物モーダル
-K45::XTM.vuio[palettesSettings.modalSettings]	旅客モーダル
-K45::XTM.vuio[palettesSettings.title]	モーダルからパレット設定へ
+K45::XTM.vuio[palettesSettings.cargoModalsTitle]	貨物の交通手段
+K45::XTM.vuio[palettesSettings.modalSettings]	旅客の交通手段
+K45::XTM.vuio[palettesSettings.title]	交通手段ごとのパレット設定
 K45::XTM.vuio[saveBtn]	保存
-K45::XTM.vuio[seeXtmMap]	XTM マップを参照
+K45::XTM.vuio[seeXtmMap]	XTMマップを表示
 K45::XTM.vuio[weIntegrationBlinds.addKeyframe]	キーフレームを追加する
 K45::XTM.vuio[weIntegrationBlinds.addStep]	ステップの追加
 K45::XTM.vuio[weIntegrationBlinds.cancel]	キャンセル
@@ -69,87 +69,88 @@ K45::XTM.vuio[weIntegrationBlinds.copyToClipboard]	クリップボードにコ�
 K45::XTM.vuio[weIntegrationBlinds.editStep]	編集
 K45::XTM.vuio[weIntegrationBlinds.fixedStringShort]	固定テキスト
 K45::XTM.vuio[weIntegrationBlinds.framesLblShort]	継続時間 (フレーム)
-K45::XTM.vuio[weIntegrationBlinds.framesNumberFmt]	{frames} フレーム中に表示される
+K45::XTM.vuio[weIntegrationBlinds.framesNumberFmt]	{frames} フレーム間表示
 K45::XTM.vuio[weIntegrationBlinds.keyframesTitle]	キーフレーム
-K45::XTM.vuio[weIntegrationBlinds.pasteFromClipboard]	すべて消去してクリップボードから貼り付けます
+K45::XTM.vuio[weIntegrationBlinds.pasteFromClipboard]	すべて消去してクリップボードから貼り付け
 K45::XTM.vuio[weIntegrationBlinds.prefixShort]	プレフィックス
-K45::XTM.vuio[weIntegrationBlinds.removeStep]	取り除く
-K45::XTM.vuio[weIntegrationBlinds.sampleFormat]	静的サンプル: 「{sampleValue}」({sampleType}) - 合計キーフレーム数: {keyframeCount}
+K45::XTM.vuio[weIntegrationBlinds.removeStep]	削除
+K45::XTM.vuio[weIntegrationBlinds.sampleFormat]	静的サンプル: ""{sampleValue}"" ({sampleType}) - キーフレーム合計: {keyframeCount}
 K45::XTM.vuio[weIntegrationBlinds.saveStep]	ステップの保存
-K45::XTM.vuio[weIntegrationBlinds.staticKeyframeIdx]	静的ブラインドとして使用するキーフレーム
+K45::XTM.vuio[weIntegrationBlinds.staticKeyframeIdx]	静的方向幕として使用するキーフレーム
 K45::XTM.vuio[weIntegrationBlinds.suffixShort]	サフィックス
-K45::XTM.vuio[weIntegrationBlinds.theEndOfLine]	<行末>
-K45::XTM.vuio[weIntegrationBlinds.title]	どこでも書き込み - カスタムブラインド
-K45::XTM.vuio[weIntegrationBlinds.useUntilStop]	停止するまで使用する
+K45::XTM.vuio[weIntegrationBlinds.theEndOfLine]	<路線の終点>
+K45::XTM.vuio[weIntegrationBlinds.title]	Write Everywhere - カスタム方向幕
+K45::XTM.vuio[weIntegrationBlinds.useUntilStop]	指定停留所まで使用
 K45::XTM.vuio[weIntegrationBlinds.deleteStep]	ステップの削除
 K45::XTM.vuio[weIntegrationBlinds.moveDown]	下に移動
 K45::XTM.vuio[weIntegrationBlinds.moveUp]	上に移動
 K45::XTM.vuio[weIntegrationBlinds.resetDefaults]	デフォルトにリセットする
-K45::XTM.vuio[weIntegrationBlinds.useUntil]	使用期限: {stationName}
-K45::XTM.vuio[weIntegrationBlinds.keyframeType.EntityName]	ステップの目的地ストップ
+K45::XTM.vuio[weIntegrationBlinds.useUntil]	～まで使用: {stationName}
+K45::XTM.vuio[weIntegrationBlinds.keyframeType.EntityName]	ステップの目的停留所
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.EntityNameOrDistrict]	目的地の停留所、地区、または道路
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.FixedString]	静的テキスト
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.NextStopSimple]	次の停留所
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.RouteName]	路線名
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.RouteNumber]	路線番号
-K45::XTM.vuio[lineStationDetail.waiting.cargo]	待機中の貨物保管: {quantity}
-K45::XTM.vuio[lineStationDetail.waiting.passengers]	待っている乗客: {quantity}
-::GLineListing	ラインリスト
-::LUseXtmLineListingDefault	デフォルトで XTM 回線リストを使用する
-::DUseXtmLineListingDefault	「有効にすると、トランスポート概要が開き、XTM カードのリストが表示されます。無効にすると、バニラのテーブルが開きます。ヘッダーのトグルは、現在のセッションのスタイルを切り替えます。」
-K45::XTM.vuio[lineList.toggleXtmListing]	代替 XTM 回線リスト
+K45::XTM.vuio[lineStationDetail.waiting.cargo]	待機中の貨物: {quantity}
+K45::XTM.vuio[lineStationDetail.waiting.passengers]	待機中の乗客: {quantity}
+::TUI	UI
+::GLineListing	路線一覧
+::LUseXtmLineListingDefault	デフォルトでXTM路線一覧を使用
+::DUseXtmLineListingDefault	有効にすると、交通概要がXTMのカード一覧で開きます。無効にすると、標準の表で開きます。ヘッダーの切り替えで、現在のセッション中も表示形式を変更できます。
+K45::XTM.vuio[lineList.toggleXtmListing]	XTM路線一覧を切り替え
 K45::XTM.vuio[lineList.showAll]	すべて表示
-K45::XTM.vuio[lineList.hideAll]	すべて隠す
+K45::XTM.vuio[lineList.hideAll]	すべて非表示
 K45::XTM.vuio[lineList.passengerLines]	旅客路線
-K45::XTM.vuio[lineList.cargoRoutes]	貨物ルート
-K45::XTM.vuio[lineList.linesCurrentFilterFormat]	{LINECOUNT} 行
-K45::XTM.vuio[lineList.title]	ライン
+K45::XTM.vuio[lineList.cargoRoutes]	貨物路線
+K45::XTM.vuio[lineList.linesCurrentFilterFormat]	{LINECOUNT} 路線
+K45::XTM.vuio[lineList.title]	路線
 K45::XTM.vuio[lineList.filterDisabled]	無効
-K45::XTM.vuio[lineList.filterDayNight]	昼も夜も
-K45::XTM.vuio[lineList.filterDay]	当日のみ
+K45::XTM.vuio[lineList.filterDayNight]	昼夜
+K45::XTM.vuio[lineList.filterDay]	日中のみ
 K45::XTM.vuio[lineList.filterNight]	夜のみ
-K45::XTM.vuio[lineList.lineDisabled]	回線が無効になっています
-K45::XTM.vuio[lineList.sort.title]	行のソート
-K45::XTM.vuio[lineList.sort.routeNumber]	行番号
-K45::XTM.vuio[lineList.sort.acronym]	行の頭字語
-K45::XTM.vuio[lineList.sort.length]	線の長さ
-K45::XTM.vuio[lineList.sort.usage]	回線使用率 (%)
+K45::XTM.vuio[lineList.lineDisabled]	路線が無効
+K45::XTM.vuio[lineList.sort.title]	路線を並べ替え
+K45::XTM.vuio[lineList.sort.routeNumber]	路線番号
+K45::XTM.vuio[lineList.sort.acronym]	路線の略称
+K45::XTM.vuio[lineList.sort.length]	路線の長さ
+K45::XTM.vuio[lineList.sort.usage]	路線使用率 (%)
 K45::XTM.vuio[lineList.sort.cargo]	月あたりの旅客数/貨物数
 K45::XTM.vuio[lineList.sort.schedule]	スケジュール状態
 K45::XTM.vuio[lineList.openDetails]	詳細
-K45::XTM.vuio[lineList.editColor]	線の色を変更する
-K45::XTM.vuio[lineList.restorePalette]	パレットの色を復元する
-K45::XTM.vuio[lineList.editIdentity]	行の頭字語/番号を編集する
-K45::XTM.vuio[lineList.edit.acronym]	行の頭字語
-K45::XTM.vuio[lineList.edit.internalNumber]	内部回線番号
-K45::XTM.vuio[lineList.noMatchingLines]	一致する行はありません
-K45::XTM.vuio[lineList.noLinesInCity]	市内に行列はありません
+K45::XTM.vuio[lineList.editColor]	路線色を変更
+K45::XTM.vuio[lineList.restorePalette]	パレットの色を復元
+K45::XTM.vuio[lineList.editIdentity]	路線の略称 / 番号を編集
+K45::XTM.vuio[lineList.edit.acronym]	路線の略称
+K45::XTM.vuio[lineList.edit.internalNumber]	内部路線番号
+K45::XTM.vuio[lineList.noMatchingLines]	一致する路線はありません
+K45::XTM.vuio[lineList.noLinesInCity]	市内に路線がありません
 K45::XTM.vuio[lineStationDetail.crowdness]	{waiting} / {capacity} ({percent})
 K45::XTM.vuio[lineViewer.showPlatformCrowdnessLbl]	プラットフォームの混雑状況を表示する
 K45::XTM.vuio[lineViewer.occupancyTooltip]	{startHour} から {endHour} までの平均車両乗車率。
-K45::XTM.vuio[lineViewer.occupancyHeadingTo]	向かう車両: {to}
-K45::XTM.vuio[lineViewer.occupancyDayAverage]	1 日の平均占有率: {value}
-K45::XTM.vuio[lineViewer.segmentOccupancyDisplayed]	表示されるセグメント占有率: {mode}
-K45::XTM.vuio[lineViewer.segmentOccupancyMenuTitle]	セグメント占有率
+K45::XTM.vuio[lineViewer.occupancyHeadingTo]	{to} 行きの車両
+K45::XTM.vuio[lineViewer.occupancyDayAverage]	1日の平均乗車率: {value}
+K45::XTM.vuio[lineViewer.segmentOccupancyDisplayed]	表示中の区間乗車率: {mode}
+K45::XTM.vuio[lineViewer.segmentOccupancyMenuTitle]	区間乗車率
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.none]	なし
-K45::XTM.vuio[lineViewer.segmentOccupancyMode.currentHour]	現在の時間
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.currentHour]	現在の時刻
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.dayAverage]	日平均
-K45::XTM.vuio[lineViewer.segmentOccupancyMode.00_04]	0時間～4時間
-K45::XTM.vuio[lineViewer.segmentOccupancyMode.04_08]	4時間～8時間
-K45::XTM.vuio[lineViewer.segmentOccupancyMode.08_12]	8時間～12時間
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.00_04]	0時～4時
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.04_08]	4時～8時
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.08_12]	8時～12時
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.12_16]	12時～16時
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.16_20]	16時～20時
-K45::XTM.vuio[lineViewer.segmentOccupancyMode.20_24]	20時間～24時間
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.20_24]	20時～24時
 K45::XTM.vuio[lineViewer.occupancyDayAverageTooltip]	1 日を通しての平均車両乗車率。
-K45::XTM.vuio[lineViewer.lineHistoricalOccupancy]	歴史的な占有状況
+K45::XTM.vuio[lineViewer.lineHistoricalOccupancy]	過去の乗車率
 K45::XTM.vuio[occupancyReport.changeMode]	モード変更
-K45::XTM.vuio[occupancyReport.mode.listing]	ラインリスト
-K45::XTM.vuio[occupancyReport.mode.occupancyPassengers]	占有レポート: 乗客
-K45::XTM.vuio[occupancyReport.mode.occupancyCargo]	占有レポート: 貨物
-K45::XTM.vuio[occupancyReport.refreshData]	データを更新する
+K45::XTM.vuio[occupancyReport.mode.listing]	路線一覧
+K45::XTM.vuio[occupancyReport.mode.occupancyPassengers]	乗車率レポート: 乗客
+K45::XTM.vuio[occupancyReport.mode.occupancyCargo]	積載率レポート: 貨物
+K45::XTM.vuio[occupancyReport.refreshData]	データを更新
 K45::XTM.vuio[occupancyReport.dataAsOf]	{datetime} 時点のデータ
-K45::XTM.vuio[occupancyReport.topLinesTitle]	占有率 30 パーセント別のトップライン
-K45::XTM.vuio[occupancyReport.topSegmentsTitle]	占有率別の上位セグメント
+K45::XTM.vuio[occupancyReport.topLinesTitle]	30パーセンタイル乗車率の上位路線
+K45::XTM.vuio[occupancyReport.topSegmentsTitle]	乗車率の上位区間
 K45::XTM.vuio[occupancyReport.columnOverall]	全体
 K45::XTM.vuio[occupancyReport.noData]	データなし
 K45::XTM.vuio[occupancyReport.loading]	読み込み中…
@@ -162,44 +163,44 @@ K45::XTM.vuio[fareGroups.listTitle]	グループ
 K45::XTM.vuio[fareGroups.addGroup]	運賃グループの追加
 K45::XTM.vuio[fareGroups.loading]	読み込み中…
 K45::XTM.vuio[fareGroups.emptyList]	まだ運賃グループはありません
-K45::XTM.vuio[fareGroups.selectGroup]	運賃グループを選択してください
-K45::XTM.vuio[fareGroups.unnamed]	名前のないグループ
+K45::XTM.vuio[fareGroups.selectGroup]	運賃グループを選択
+K45::XTM.vuio[fareGroups.unnamed]	名前のない運賃グループ
 K45::XTM.vuio[fareGroups.fareFree]	無料
-K45::XTM.vuio[fareGroups.lineCount]	{count} 行
+K45::XTM.vuio[fareGroups.lineCount]	{count} 路線
 K45::XTM.vuio[fareGroups.delete.tooltip]	運賃グループの削除
 K45::XTM.vuio[fareGroups.delete.title]	運賃グループの削除
-K45::XTM.vuio[fareGroups.delete.message]	「運賃グループ「{name}」を削除してもよろしいですか?」
+K45::XTM.vuio[fareGroups.delete.message]	運賃グループ ""{name}"" を削除してもよろしいですか？
 K45::XTM.vuio[fareGroups.field.name]	名前
 K45::XTM.vuio[fareGroups.field.defaultFare]	デフォルト運賃
-K45::XTM.vuio[fareGroups.exceptions.title]	時間の例外
+K45::XTM.vuio[fareGroups.exceptions.title]	時間帯の例外
 K45::XTM.vuio[fareGroups.exceptions.empty]	例外はありません
-K45::XTM.vuio[fareGroups.exceptions.startHour]	始める
-K45::XTM.vuio[fareGroups.exceptions.endHour]	終わり
+K45::XTM.vuio[fareGroups.exceptions.startHour]	開始
+K45::XTM.vuio[fareGroups.exceptions.endHour]	終了
 K45::XTM.vuio[fareGroups.exceptions.fare]	運賃
-K45::XTM.vuio[fareGroups.exceptions.remove]	例外を削除する
+K45::XTM.vuio[fareGroups.exceptions.remove]	例外を削除
 K45::XTM.vuio[fareGroups.exceptions.add]	例外を追加
 K45::XTM.vuio[fareGroups.exceptions.errorMax]	最大 {count} 個の例外
-K45::XTM.vuio[fareGroups.exceptions.errorOverlap]	例外時間は重複してはなりません
+K45::XTM.vuio[fareGroups.exceptions.errorOverlap]	例外の時間帯は重複できません
 K45::XTM.vuio[fareGroups.exceptions.errorInvalid]	無効な時間範囲です
-K45::XTM.vuio[fareGroups.exceptions.saveBlocked]	変更を保存できるようになるまでの例外時間を修正
-K45::XTM.vuio[fareGroups.linkedLines]	このグループの行
-K45::XTM.vuio[fareGroups.linkedEmpty]	線がリンクされていません
-K45::XTM.vuio[fareGroups.availableLines]	このグループにリンクできる回線
-K45::XTM.vuio[fareGroups.availableEmpty]	一致する行はありません
-K45::XTM.vuio[fareGroups.removeLine]	グループから行を削除する
-K45::XTM.vuio[fareGroups.addLine]	グループに行を追加
+K45::XTM.vuio[fareGroups.exceptions.saveBlocked]	変更を保存する前に例外時間帯を修正してください
+K45::XTM.vuio[fareGroups.linkedLines]	このグループの路線
+K45::XTM.vuio[fareGroups.linkedEmpty]	紐づけられた路線はありません
+K45::XTM.vuio[fareGroups.availableLines]	このグループに追加できる路線
+K45::XTM.vuio[fareGroups.availableEmpty]	一致する路線はありません
+K45::XTM.vuio[fareGroups.removeLine]	グループから路線を削除
+K45::XTM.vuio[fareGroups.addLine]	グループに路線を追加
 K45::XTM.vuio[fareGroups.otherGroup.unknown]	別のグループ
 K45::XTM.vuio[fareGroups.otherGroup.warning]	{group}に所属しています。ここに追加すると、そのグループから削除されます。
 K45::XTM.vuio[fareGroups.exceptions.summary]	運賃 {fare}¢ は、{start}:00 から {end}:59 まで適用されます
-K45::XTM.vuio[fareGroups.exceptions.summaryFree]	無料旅行は {start}:00 から {end}:59 まで適用されます
-K45::XTM.vuio[fareGroups.filterAssigned]	すでにグループに割り当てられている回線
-K45::XTM.vuio[fareGroups.addAllFiltered]	フィルタリングされたすべての行をこのグループに追加します
-K45::XTM.vuio[fareGroups.removeAllLines]	このグループからすべての行を削除します
-K45::XTM.vuio[fareGroups.ticketPrice.managedBy]	この路線は運賃グループ {name} に属しています。現在の運賃: <{fare}>。\nこの運賃を変更すると、<{count}> 行に影響します。
-K45::XTM.vuio[fareGroups.ticketPrice.editGroup]	運賃グループを編集する
-K45::XTM.vuio[fareGroups.ticketPrice.andOthers]	...他にも {count} 件あります
+K45::XTM.vuio[fareGroups.exceptions.summaryFree]	{start}:00 から {end}:59 まで無料乗車が適用されます
+K45::XTM.vuio[fareGroups.filterAssigned]	すでにグループに割り当て済みの路線
+K45::XTM.vuio[fareGroups.addAllFiltered]	絞り込み中の全路線をこのグループに追加
+K45::XTM.vuio[fareGroups.removeAllLines]	このグループからすべての路線を削除
+K45::XTM.vuio[fareGroups.ticketPrice.managedBy]	この路線は運賃グループ {name} に属しています。現在の運賃: <{fare}>。\nこの運賃を変更すると、<{count}> 路線に影響します。
+K45::XTM.vuio[fareGroups.ticketPrice.editGroup]	運賃グループを編集
+K45::XTM.vuio[fareGroups.ticketPrice.andOthers]	…ほか {count} 件
 K45::XTM.vuio[vehicleModelGroups.unnamed]	無名の車両モデルグループ
-K45::XTM.vuio[vehicleModelGroups.sort.title]	車両を分類する
+K45::XTM.vuio[vehicleModelGroups.sort.title]	車両を並べ替え
 K45::XTM.vuio[vehicleModelGroups.sort.name]	名前
 K45::XTM.vuio[vehicleModelGroups.sort.capacity]	容量
 K45::XTM.vuio[vehicleModelGroups.sort.length]	全長
@@ -207,221 +208,222 @@ K45::XTM.vuio[vehicleModelGroups.mode]	車両モデルグループ
 K45::XTM.vuio[vehicleModelGroups.screenTitle]	車両モデルグループ
 K45::XTM.vuio[vehicleModelGroups.groupCount]	{count} グループ
 K45::XTM.vuio[vehicleModelGroups.listTitle]	グループ
-K45::XTM.vuio[vehicleModelGroups.addGroup]	車種グループを追加
+K45::XTM.vuio[vehicleModelGroups.addGroup]	車両モデルグループを追加
 K45::XTM.vuio[vehicleModelGroups.loading]	読み込み中…
-K45::XTM.vuio[vehicleModelGroups.typeMenu.empty]	トランスポートタイプなし
-K45::XTM.vuio[vehicleModelGroups.typeMenuTitle]	編集するトランスポート タイプを選択します
+K45::XTM.vuio[vehicleModelGroups.typeMenu.empty]	交通種別なし
+K45::XTM.vuio[vehicleModelGroups.typeMenuTitle]	編集する交通種別を選択
 K45::XTM.vuio[vehicleModelGroups.emptyList]	このタイプの車両モデル グループはまだありません
-K45::XTM.vuio[vehicleModelGroups.selectGroup]	車種グループを選択してください
+K45::XTM.vuio[vehicleModelGroups.selectGroup]	車両モデルグループを選択
 K45::XTM.vuio[vehicleModelGroups.modelCount]	{count} 個のモデル
-K45::XTM.vuio[vehicleModelGroups.lineCount]	{count} 行
-K45::XTM.vuio[vehicleModelGroups.delete.tooltip]	車種グループの削除
-K45::XTM.vuio[vehicleModelGroups.delete.title]	車種グループの削除
-K45::XTM.vuio[vehicleModelGroups.delete.message]	「車両モデル グループ ""{name}"" を削除してもよろしいですか?」
+K45::XTM.vuio[vehicleModelGroups.lineCount]	{count} 路線
+K45::XTM.vuio[vehicleModelGroups.delete.tooltip]	車両モデルグループの削除
+K45::XTM.vuio[vehicleModelGroups.delete.title]	車両モデルグループの削除
+K45::XTM.vuio[vehicleModelGroups.delete.message]	車両モデルグループ ""{name}"" を削除してもよろしいですか？
 K45::XTM.vuio[vehicleModelGroups.field.name]	名前
-K45::XTM.vuio[vehicleModelGroups.modelsRequired]	変更を保存する前に、車両を含むコンポジションを少なくとも 1 つ追加してください
-K45::XTM.vuio[vehicleModelGroups.compositions]	組成物
-K45::XTM.vuio[vehicleModelGroups.compositionsEmpty]	まだ構成がありません — 車両を選択するために構成を追加してください
-K45::XTM.vuio[vehicleModelGroups.addComposition]	コンポジションを追加する
-K45::XTM.vuio[vehicleModelGroups.removeComposition]	コンポジションを削除する
-K45::XTM.vuio[vehicleModelGroups.pickVehicle]	車両を選択してください
-K45::XTM.vuio[vehicleModelGroups.pickPrimary]	エンジン/プライマリを選択
-K45::XTM.vuio[vehicleModelGroups.pickCarriage]	ピックキャリッジ
-K45::XTM.vuio[vehicleModelGroups.linkedLines]	このグループの行
-K45::XTM.vuio[vehicleModelGroups.linkedEmpty]	線がリンクされていません
-K45::XTM.vuio[vehicleModelGroups.availableLines]	このグループにリンクできる回線
-K45::XTM.vuio[vehicleModelGroups.availableEmpty]	一致する行はありません
-K45::XTM.vuio[vehicleModelGroups.filterAssigned]	すでにグループに割り当てられている回線
-K45::XTM.vuio[vehicleModelGroups.addAllFiltered]	フィルタリングされたすべての行をこのグループに追加します
-K45::XTM.vuio[vehicleModelGroups.addLine]	グループに行を追加
-K45::XTM.vuio[vehicleModelGroups.removeLine]	グループから行を削除する
-K45::XTM.vuio[vehicleModelGroups.removeAllLines]	このグループからすべての行を削除します
+K45::XTM.vuio[vehicleModelGroups.modelsRequired]	変更を保存する前に、車両を含む編成を少なくとも1つ追加してください
+K45::XTM.vuio[vehicleModelGroups.compositions]	編成
+K45::XTM.vuio[vehicleModelGroups.compositionsEmpty]	まだ編成がありません — 車両を選ぶには編成を追加してください
+K45::XTM.vuio[vehicleModelGroups.addComposition]	編成を追加
+K45::XTM.vuio[vehicleModelGroups.removeComposition]	編成を削除
+K45::XTM.vuio[vehicleModelGroups.pickVehicle]	車両を選択
+K45::XTM.vuio[vehicleModelGroups.pickPrimary]	機関車／先頭車を選択
+K45::XTM.vuio[vehicleModelGroups.pickCarriage]	客車を選択
+K45::XTM.vuio[vehicleModelGroups.linkedLines]	このグループの路線
+K45::XTM.vuio[vehicleModelGroups.linkedEmpty]	紐づけられた路線はありません
+K45::XTM.vuio[vehicleModelGroups.availableLines]	このグループに追加できる路線
+K45::XTM.vuio[vehicleModelGroups.availableEmpty]	一致する路線はありません
+K45::XTM.vuio[vehicleModelGroups.filterAssigned]	すでにグループに割り当て済みの路線
+K45::XTM.vuio[vehicleModelGroups.addAllFiltered]	絞り込み中の全路線をこのグループに追加
+K45::XTM.vuio[vehicleModelGroups.addLine]	グループに路線を追加
+K45::XTM.vuio[vehicleModelGroups.removeLine]	グループから路線を削除
+K45::XTM.vuio[vehicleModelGroups.removeAllLines]	このグループからすべての路線を削除
 K45::XTM.vuio[vehicleModelGroups.otherGroup.unknown]	別のグループ
 K45::XTM.vuio[vehicleModelGroups.otherGroup.warning]	{group}に所属しています。ここに追加すると、そのグループから削除されます。
-K45::XTM.vuio[vehicleModelGroups.carriage]	キャリッジ
-K45::XTM.vuio[vehicleModelGroups.stat.cap]	キャップ
+K45::XTM.vuio[vehicleModelGroups.carriage]	客車
+K45::XTM.vuio[vehicleModelGroups.stat.cap]	定員
 K45::XTM.vuio[vehicleModelGroups.stat.cap.tooltip]	乗客定員
 K45::XTM.vuio[vehicleModelGroups.stat.cap.tooltipCargo]	貨物積載量
-K45::XTM.vuio[vehicleModelGroups.stat.units]	単位
-K45::XTM.vuio[vehicleModelGroups.stat.units.tooltip]	構成単位数
-K45::XTM.vuio[vehicleModelGroups.stat.len.unit]	ウレン
+K45::XTM.vuio[vehicleModelGroups.stat.units]	両数
+K45::XTM.vuio[vehicleModelGroups.stat.units.tooltip]	編成の両数
+K45::XTM.vuio[vehicleModelGroups.stat.len.unit]	単長
 K45::XTM.vuio[vehicleModelGroups.stat.len.unit.tooltip]	車両単体の長さ
-K45::XTM.vuio[vehicleModelGroups.stat.len]	レン
+K45::XTM.vuio[vehicleModelGroups.stat.len]	全長
 K45::XTM.vuio[vehicleModelGroups.stat.len.tooltip]	車両全長
-K45::XTM.vuio[vehicleModelGroups.stat.len.paired.tooltip]	総構成長: \n ユニット × (エンジン + 貨車 × (車両 − 1))
-K45::XTM.vuio[vehicleModelGroups.stat.unit.pax]	パックス
-K45::XTM.vuio[vehicleModelGroups.stat.unit.cars]	車
-K45::XTM.vuio[vehicleModelGroups.stat.unit.meters]	メートル
-K45::XTM.vuio[vehicleModelGroups.selectVehicles.managedBy]	この行は車両モデル グループ <{name}> に属しています。\nこれらのモデルを変更すると、<{count}> 行に影響します。
+K45::XTM.vuio[vehicleModelGroups.stat.len.paired.tooltip]	編成の全長:\n両数 × (機関車 + 客車 × (両数 − 1))
+K45::XTM.vuio[vehicleModelGroups.stat.unit.pax]	人
+K45::XTM.vuio[vehicleModelGroups.stat.unit.weight]	kg
+K45::XTM.vuio[vehicleModelGroups.stat.unit.cars]	両
+K45::XTM.vuio[vehicleModelGroups.stat.unit.meters]	m
+K45::XTM.vuio[vehicleModelGroups.selectVehicles.managedBy]	この路線は車両モデルグループ <{name}> に属しています。\nこれらのモデルを変更すると、<{count}> 路線に影響します。
 K45::XTM.vuio[vehicleModelGroups.selectVehicles.editGroup]	車両モデルグループの編集
 K45::XTM.vuio[vehicleModelGroups.selectVehicles.removeFromGroup]	グループから削除
-K45::XTM.vuio[vehicleModelGroups.selectVehicles.moveToGroup]	別のグループに移動する
-K45::XTM.vuio[vehicleModelGroups.selectVehicles.andOthers]	...他にも {count} 件あります
+K45::XTM.vuio[vehicleModelGroups.selectVehicles.moveToGroup]	別のグループへ移動
+K45::XTM.vuio[vehicleModelGroups.selectVehicles.andOthers]	…ほか {count} 件
 K45::XTM.vuio[fareGroups.ticketPrice.removeFromGroup]	グループから削除
-K45::XTM.vuio[fareGroups.ticketPrice.moveToGroup]	別のグループに移動する
+K45::XTM.vuio[fareGroups.ticketPrice.moveToGroup]	別のグループへ移動
 K45::XTM.vuio[fareGroups.fareTable.title]	運賃表
 K45::XTM.vuio[fareGroups.fareTable.default]	デフォルト
 K45::XTM.vuio[fareGroups.fareTable.hours]	{start}:00 - {end}:59
 K45::XTM.vuio[managedGroups.sip.menuTooltip]	グループオプション
 K45::XTM.vuio[managedGroups.sip.noGroupsAvailable]	<利用可能なグループはありません>
 K45::XTM.vuio[managedGroups.sip.assignFareTitle]	運賃グループに割り当てる
-K45::XTM.vuio[managedGroups.sip.assignModelsTitle]	車種グループに割り当てる
+K45::XTM.vuio[managedGroups.sip.assignModelsTitle]	車両モデルグループに割り当て
 K45::XTM.vuio[managedGroups.sip.manageFareGroups]	運賃グループの管理
 K45::XTM.vuio[managedGroups.sip.manageModelGroups]	車両モデルグループの管理
-K45::XTM.vuio[lineViewerEditor.internalNumber]	内部ルート番号
-K45::XTM.vuio[lineViewerEditor.internalNumber.tooltip]	パレットと名前付けで使用されます
-K45::XTM.vuio[lineViewerEditor.displayIdentifier]	ルート識別子
-K45::XTM.vuio[lineViewerEditor.displayIdentifier.tooltip]	名前とシールドが生成されるときにルート番号を上書きします
-K45::XTM.vuio[lineViewerEditor.ignorePalette]	固定色を使用する
-K45::XTM.vuio[lineViewerEditor.ignorePalette.tooltip]	この行に対するパレットの設定を無視します
-K45::XTM.vuio[lineList.editName]	行名を編集する
+K45::XTM.vuio[lineViewerEditor.internalNumber]	内部路線番号
+K45::XTM.vuio[lineViewerEditor.internalNumber.tooltip]	パレットと名称生成で使用されます
+K45::XTM.vuio[lineViewerEditor.displayIdentifier]	路線識別子
+K45::XTM.vuio[lineViewerEditor.displayIdentifier.tooltip]	名前と標識の生成時に路線番号を上書きします
+K45::XTM.vuio[lineViewerEditor.ignorePalette]	固定色を使用
+K45::XTM.vuio[lineViewerEditor.ignorePalette.tooltip]	この路線のパレット設定を無視します
+K45::XTM.vuio[lineList.editName]	路線名を編集
 K45::XTM.vuio[lineViewer.advancedData]	高度な統計
-K45::XTM.vuio[palettes.section.passengers]	乗客
+K45::XTM.vuio[palettes.section.passengers]	旅客
 K45::XTM.vuio[palettes.section.cargo]	貨物
 K45::XTM.vuio[palettes.paletteCount]	{count} パレット
 K45::XTM.vuio[paletteEditor.import.invalidFile]	有効なパレット ファイルではありません
 ::GEditor	エディタ
 ::LShowEditorPalettesButton	エディターにパレット ボタンを表示
-::DShowEditorPalettesButton	「有効にすると、パレット ライブラリを開くための XTM ボタンがエディター ツールバーに追加されます。次回エディター モードに入ったときに有効になります。」
+::DShowEditorPalettesButton	有効にすると、パレットライブラリを開くXTMボタンがエディターのツールバーに追加されます。次回エディターモードに入ったときに有効になります。
 Editor.TOOL[k45__xtm_MainWindow]	XTM: パレット設定
-K45::XTM.vuio[paletteEditor.appendPalette]	パレットの追加
-K45::XTM.vuio[paletteEditor.append.title]	パレットの追加
+K45::XTM.vuio[paletteEditor.appendPalette]	パレットを追記
+K45::XTM.vuio[paletteEditor.append.title]	パレットを追記
 K45::XTM.vuio[paletteEditor.append.prompt]	追加する .hex ファイルを選択します。その色は現在のパレットの最後に追加されます
-K45::XTM.vuio[paletteEditor.copyPalette]	コピーパレット
+K45::XTM.vuio[paletteEditor.copyPalette]	パレットをコピー
+K45::XTM.vuio[paletteEditor.pasteReplacePalette]	パレットを貼り付け（置換）
 K45::XTM.vuio[paletteEditor.pasteAppendPalette]	パレットの貼り付け（追加）
-K45::XTM.vuio[paletteEditor.resetChanges]	変更をリセットする
+K45::XTM.vuio[paletteEditor.resetChanges]	変更をリセット
 K45::XTM.vuio[paletteEditor.clipboard.invalid]	クリップボードに有効な .hex パレットが含まれていません
 K45::XTM.vuio[paletteEditor.clipboard.copyFailed]	クリップボードにコピーできませんでした
 K45::XTM.vuio[paletteEditor.clipboard.pasteFailed]	クリップボードを読み取れませんでした
 K45::XTM.vuio[paletteEditor.clipboard.copied]	パレットをコピーしました
-K45::XTM.vuio[paletteEditor.reset.title]	変更をリセットする
-K45::XTM.vuio[paletteEditor.reset.message]	このパレットへの未保存の変更を破棄しますか?これを元に戻すことはできません。
+K45::XTM.vuio[paletteEditor.reset.title]	変更をリセット
+K45::XTM.vuio[paletteEditor.reset.message]	このパレットへの未保存の変更を破棄しますか？この操作は元に戻せません。
 K45::XTM.vuio[glossary.toggleXtm]	XTM用語集
-K45::XTM.vuio[glossary.title]	XTM エンサイクロペディア
+K45::XTM.vuio[glossary.title]	XTM百科事典
 K45::XTM.vuio[glossary.tab.overview]	XTM の概要
 K45::XTM.vuio[glossary.index.title]	拡張トランスポートマネージャー
-K45::XTM.vuio[glossary.index.intro]	「XTM は、Cities: Skylines II の公共交通機関を、より豊富な路線管理、占有率に関する洞察、運賃グループ、車両モデル グループ、およびパレットで拡張します。この用語集はこれらのツールを文書化します。MOD が追加する内容の概要については、ここから始めてください。」
+K45::XTM.vuio[glossary.index.intro]	XTMはCities: Skylines IIの公共交通を、より充実した路線管理、乗車率の把握、運賃グループ、車両モデルグループ、パレットで拡張します。この用語集ではそれらのツールを説明します — MODが追加する内容の概要はここからご覧ください。
 K45::XTM.vuio[glossary.index.sectionsHeading]	今後のドキュメント
-K45::XTM.vuio[glossary.index.bodyHeading]	いらっしゃいませ
-K45::XTM.vuio[glossary.index.body]	このパネルの右側にある XTM ボタンを使用して、ゲーム エンサイクロペディアと XTM 独自のヘルプを切り替えます。詳細なセクションは、作成されると左側のリストに表示されます。
+K45::XTM.vuio[glossary.index.bodyHeading]	ようこそ
+K45::XTM.vuio[glossary.index.body]	このパネル右側のXTMボタンで、ゲームの百科事典とXTM独自のヘルプを切り替えられます。詳細セクションは作成され次第、左側の一覧に表示されます。
 K45::XTM.vuio[glossary.index.placeholderNote]	セクションのエントリは現時点ではプレースホルダーです。コンテンツは後の更新で続きます。
 K45::XTM.vuio[glossary.index.placeholder.overview]	MODの概要
-K45::XTM.vuio[glossary.index.placeholder.lines]	ラインと概要リスト
-K45::XTM.vuio[glossary.index.placeholder.fares]	運賃と航空券の価格
-K45::XTM.vuio[glossary.index.placeholder.vehicles]	車種グループ
-K45::XTM.vuio[glossary.index.placeholder.palettes]	線のカラーパレット
+K45::XTM.vuio[glossary.index.placeholder.lines]	路線と一覧表示
+K45::XTM.vuio[glossary.index.placeholder.fares]	運賃と切符価格
+K45::XTM.vuio[glossary.index.placeholder.vehicles]	車両モデルグループ
+K45::XTM.vuio[glossary.index.placeholder.palettes]	路線カラーパレット
 K45::XTM.vuio[glossary.search.placeholder]	検索…
 K45::XTM.vuio[glossary.packFilter]	パック
 K45::XTM.vuio[glossary.packFilter.all]	すべてのパック
 K45::XTM.vuio[glossary.tableOfContents]	目次
-K45::XTM.vuio[glossary.tab.all]	全て
-K45::XTM.vuio[glossary.tab.start]	ここから始めましょう
-K45::XTM.vuio[glossary.tab.lines]	路線と路線
+K45::XTM.vuio[glossary.tab.all]	すべて
+K45::XTM.vuio[glossary.tab.start]	はじめに
+K45::XTM.vuio[glossary.tab.lines]	路線とルート
 K45::XTM.vuio[glossary.tab.map]	地図とネットワーク
 K45::XTM.vuio[glossary.tab.statistics]	統計
 K45::XTM.vuio[glossary.tab.groups]	運賃と車種
 K45::XTM.vuio[glossary.tab.appearance]	パレットと統合
 K45::XTM.vuio[glossary.category.start.overview]	概要
-K45::XTM.vuio[glossary.category.start.gettingAround]	移動手段
+K45::XTM.vuio[glossary.category.start.gettingAround]	画面の見方
 K45::XTM.vuio[glossary.category.start.settings]	設定とサポート
 K45::XTM.vuio[glossary.category.lines.listing]	リストとフィルター
-K45::XTM.vuio[glossary.category.lines.identity]	アイデンティティと外観
+K45::XTM.vuio[glossary.category.lines.identity]	識別と外観
 K45::XTM.vuio[glossary.category.lines.scheduling]	スケジュールとアクション
-K45::XTM.vuio[glossary.category.lines.stopOrder]	逆指値注文
+K45::XTM.vuio[glossary.category.lines.stopOrder]	停留所の順序
 K45::XTM.vuio[glossary.category.map.linear]	XTM 線形マップ
 K45::XTM.vuio[glossary.category.map.stops]	停留所と地理
-K45::XTM.vuio[glossary.category.map.interchanges]	インターチェンジ
-K45::XTM.vuio[glossary.category.map.vehicles]	乗り物
-K45::XTM.vuio[glossary.category.map.advanced]	高度なラインデータ
-K45::XTM.vuio[glossary.category.statistics.occupancy]	占有率と混雑状況
+K45::XTM.vuio[glossary.category.map.interchanges]	乗換
+K45::XTM.vuio[glossary.category.map.vehicles]	車両
+K45::XTM.vuio[glossary.category.map.advanced]	高度な路線データ
+K45::XTM.vuio[glossary.category.statistics.occupancy]	乗車率と混雑
 K45::XTM.vuio[glossary.category.groups.fareBasics]	運賃グループ
 K45::XTM.vuio[glossary.category.groups.fareTime]	時間制運賃
-K45::XTM.vuio[glossary.category.groups.fareMembership]	運賃会員権
+K45::XTM.vuio[glossary.category.groups.fareMembership]	運賃グループへの所属
 K45::XTM.vuio[glossary.category.groups.modelBasics]	モデルグループの基本
-K45::XTM.vuio[glossary.category.groups.compositions]	組成物
-K45::XTM.vuio[glossary.category.groups.modelMembership]	モデルメンバーシップ
+K45::XTM.vuio[glossary.category.groups.compositions]	編成
+K45::XTM.vuio[glossary.category.groups.modelMembership]	モデルグループへの所属
 K45::XTM.vuio[glossary.category.groups.incompatibilities]	非互換性
 K45::XTM.vuio[glossary.category.appearance.library]	パレットライブラリ
 K45::XTM.vuio[glossary.category.appearance.editing]	パレット編集
-K45::XTM.vuio[glossary.category.appearance.autoColor]	自動着色
-K45::XTM.vuio[glossary.category.appearance.we]	どこでも書く
+K45::XTM.vuio[glossary.category.appearance.autoColor]	自動配色
+K45::XTM.vuio[glossary.category.appearance.we]	Write Everywhere
 K45::XTM.vuio[glossary.section.start.overview.whatAdds]	XTM が追加するもの
 K45::XTM.vuio[glossary.section.start.overview.mainScreens]	メイン画面と XTM トグル
 K45::XTM.vuio[glossary.section.start.overview.linesVsCargo]	旅客路線と貨物路線
 K45::XTM.vuio[glossary.section.start.gettingAround.overview]	交通概要
-K45::XTM.vuio[glossary.section.start.gettingAround.sip]	選択された情報パネル
+K45::XTM.vuio[glossary.section.start.gettingAround.sip]	選択情報パネル
 K45::XTM.vuio[glossary.section.start.gettingAround.linearMap]	線形マップ
 K45::XTM.vuio[glossary.section.start.gettingAround.editorPalettes]	エディタパレットツール
 K45::XTM.vuio[glossary.section.start.settings.uiDefaults]	UIのデフォルト
 K45::XTM.vuio[glossary.section.start.settings.logging]	ロギングと診断
 K45::XTM.vuio[glossary.section.start.settings.localization]	ローカリゼーション
 K45::XTM.vuio[glossary.section.start.settings.support]	サポートリンク
-K45::XTM.vuio[glossary.section.lines.listing.modes]	輸送モード
-K45::XTM.vuio[glossary.section.lines.listing.passengerCargo]	乗客および貨物フィルター
+K45::XTM.vuio[glossary.section.lines.listing.modes]	交通手段
+K45::XTM.vuio[glossary.section.lines.listing.passengerCargo]	旅客と貨物のフィルター
 K45::XTM.vuio[glossary.section.lines.listing.serviceState]	サービス状態フィルター
-K45::XTM.vuio[glossary.section.lines.listing.sorting]	仕分け
-K45::XTM.vuio[glossary.section.lines.listing.cards]	ラインカードの読み取り
+K45::XTM.vuio[glossary.section.lines.listing.sorting]	並べ替え
+K45::XTM.vuio[glossary.section.lines.listing.cards]	路線カードの見方
 K45::XTM.vuio[glossary.section.lines.identity.name]	路線名
-K45::XTM.vuio[glossary.section.lines.identity.routeNumber]	内部ルート番号
+K45::XTM.vuio[glossary.section.lines.identity.routeNumber]	内部路線番号
 K45::XTM.vuio[glossary.section.lines.identity.displayId]	表示識別子
-K45::XTM.vuio[glossary.section.lines.identity.shields]	盾の形状とバッジ
+K45::XTM.vuio[glossary.section.lines.identity.shields]	標識の形状とバッジ
 K45::XTM.vuio[glossary.section.lines.identity.color]	固定カラーとパレットカラー
-K45::XTM.vuio[glossary.section.lines.scheduling.dayNight]	昼も夜も
-K45::XTM.vuio[glossary.section.lines.scheduling.dayOnly]	当日のみ
+K45::XTM.vuio[glossary.section.lines.scheduling.dayNight]	昼夜
+K45::XTM.vuio[glossary.section.lines.scheduling.dayOnly]	日中のみ
 K45::XTM.vuio[glossary.section.lines.scheduling.nightOnly]	夜のみ
 K45::XTM.vuio[glossary.section.lines.scheduling.disabled]	無効
-K45::XTM.vuio[glossary.section.lines.scheduling.openDetails]	オープニングラインの詳細
+K45::XTM.vuio[glossary.section.lines.scheduling.openDetails]	路線詳細を開く
 K45::XTM.vuio[glossary.section.lines.stopOrder.firstStop]	最初の停留所
 K45::XTM.vuio[glossary.section.lines.stopOrder.symmetric]	対称ルート
 K45::XTM.vuio[glossary.section.lines.stopOrder.opposite]	反対側ホーム
-K45::XTM.vuio[glossary.section.map.linear.switch]	バニラからの切り替え
+K45::XTM.vuio[glossary.section.map.linear.switch]	標準表示からの切り替え
 K45::XTM.vuio[glossary.section.map.linear.whiteBg]	白い背景
-K45::XTM.vuio[glossary.section.map.linear.halfTrip]	ハーフトリップモード
+K45::XTM.vuio[glossary.section.map.linear.halfTrip]	片道表示モード
 K45::XTM.vuio[glossary.section.map.stops.names]	停留所の名前と建物
 K45::XTM.vuio[glossary.section.map.stops.distances]	距離
 K45::XTM.vuio[glossary.section.map.stops.districts]	地区境界
-K45::XTM.vuio[glossary.section.map.stops.outside]	外部とのつながり
-K45::XTM.vuio[glossary.section.map.interchanges.connected]	接続されたライン
-K45::XTM.vuio[glossary.section.map.interchanges.select]	リンクされたルートの選択
+K45::XTM.vuio[glossary.section.map.stops.outside]	外部接続
+K45::XTM.vuio[glossary.section.map.interchanges.connected]	接続路線
+K45::XTM.vuio[glossary.section.map.interchanges.select]	接続路線の選択
 K45::XTM.vuio[glossary.section.map.vehicles.live]	車両のライブ位置
-K45::XTM.vuio[glossary.section.map.vehicles.nextArrival]	次回入荷データ
+K45::XTM.vuio[glossary.section.map.vehicles.nextArrival]	次の到着データ
 K45::XTM.vuio[glossary.section.map.vehicles.odometer]	走行距離計とメンテナンス
-K45::XTM.vuio[glossary.section.map.advanced.demand]	待機中およびロード済みのデマンド
-K45::XTM.vuio[glossary.section.map.advanced.lap]	フルラップの見積もり
-K45::XTM.vuio[glossary.section.map.advanced.avgOccupancy]	平均占有率
-K45::XTM.vuio[glossary.section.statistics.occupancy.concepts]	占有率とプラットフォームの混雑状況
-K45::XTM.vuio[glossary.section.statistics.occupancy.howCalculated]	占有率の計算方法
+K45::XTM.vuio[glossary.section.map.advanced.demand]	待機需要と積載需要
+K45::XTM.vuio[glossary.section.map.advanced.lap]	往復時間の見積もり
+K45::XTM.vuio[glossary.section.map.advanced.avgOccupancy]	平均乗車率
+K45::XTM.vuio[glossary.section.statistics.occupancy.concepts]	乗車率とホーム混雑
+K45::XTM.vuio[glossary.section.statistics.occupancy.howCalculated]	乗車率の計算方法
 K45::XTM.vuio[glossary.section.statistics.occupancy.mapDisplay]	地図表示モード
-K45::XTM.vuio[glossary.section.statistics.occupancy.segmentDetails]	セグメントの詳細
-K45::XTM.vuio[glossary.section.statistics.occupancy.cityReports]	市報
-K45::XTM.vuio[glossary.section.statistics.occupancy.listing]	上場統合
+K45::XTM.vuio[glossary.section.statistics.occupancy.segmentDetails]	区間の詳細
+K45::XTM.vuio[glossary.section.statistics.occupancy.cityReports]	都市レポート
+K45::XTM.vuio[glossary.section.statistics.occupancy.listing]	一覧との連携
 K45::XTM.vuio[glossary.section.groups.fareBasics.create]	グループの作成と削除
-K45::XTM.vuio[glossary.section.groups.fareBasics.default]	デフォルト運賃と無料旅行
-K45::XTM.vuio[glossary.section.groups.fareTime.exceptions]	時間の例外
+K45::XTM.vuio[glossary.section.groups.fareBasics.default]	デフォルト運賃と無料乗車
+K45::XTM.vuio[glossary.section.groups.fareTime.exceptions]	時間帯の例外
 K45::XTM.vuio[glossary.section.groups.fareTime.preview]	運賃表のプレビュー
-K45::XTM.vuio[glossary.section.groups.fareMembership.assign]	行の割り当て
+K45::XTM.vuio[glossary.section.groups.fareMembership.assign]	路線の割り当て
 K45::XTM.vuio[glossary.section.groups.fareMembership.shared]	共有変更の警告
 K45::XTM.vuio[glossary.section.groups.modelBasics.scope]	輸送の種類と貨物の範囲
-K45::XTM.vuio[glossary.section.groups.modelBasics.crud]	「作成、名前変更、削除」
-K45::XTM.vuio[glossary.section.groups.compositions.primary]	一次車両と二次車両
+K45::XTM.vuio[glossary.section.groups.modelBasics.crud]	作成、名前変更、削除
+K45::XTM.vuio[glossary.section.groups.compositions.primary]	先頭車と連結車
 K45::XTM.vuio[glossary.section.groups.compositions.duplicates]	重複の防止と制限
-K45::XTM.vuio[glossary.section.groups.modelMembership.assign]	行からまたは一括で割り当てる
+K45::XTM.vuio[glossary.section.groups.modelMembership.assign]	路線から、または一括で割り当て
 K45::XTM.vuio[glossary.section.groups.incompatibilities.external]	外部ポリシーとモデルの競合
 K45::XTM.vuio[glossary.section.appearance.library.city]	シティパレット
 K45::XTM.vuio[glossary.section.appearance.library.default]	デフォルトのライブラリ
 K45::XTM.vuio[glossary.section.appearance.library.import]	.hex ファイルのインポート
 K45::XTM.vuio[glossary.section.appearance.library.editor]	エディターモードでのアクセス
 K45::XTM.vuio[glossary.section.appearance.editing.colors]	色の追加と並べ替え
-K45::XTM.vuio[glossary.section.appearance.editing.clipboard]	「コピー、貼り付け、置換、追加」
-K45::XTM.vuio[glossary.section.appearance.autoColor.assign]	トランスポートタイプごとにパレットを割り当てる
-K45::XTM.vuio[glossary.section.appearance.autoColor.indexing]	数値ベースのインデックス作成
-K45::XTM.vuio[glossary.section.appearance.we.availability]	可用性
-K45::XTM.vuio[glossary.section.appearance.we.steps]	手順と目的地の停留所
+K45::XTM.vuio[glossary.section.appearance.editing.clipboard]	コピー、貼り付け、置換、追記
+K45::XTM.vuio[glossary.section.appearance.autoColor.assign]	交通種別ごとにパレットを割り当て
+K45::XTM.vuio[glossary.section.appearance.autoColor.indexing]	番号によるインデックス
+K45::XTM.vuio[glossary.section.appearance.we.availability]	利用可否
+K45::XTM.vuio[glossary.section.appearance.we.steps]	ステップと目的停留所
 K45::XTM.vuio[glossary.section.appearance.we.keyframes]	動的キーフレームと静的キーフレーム
-K45::XTM.vuio[glossary.section.appearance.we.extras]	「プレフィックス、サフィックス、およびクリップボード」
+K45::XTM.vuio[glossary.section.appearance.we.extras]	プレフィックス、サフィックス、クリップボード
 K45::XTM.vuio[glossary.imagePreview.title]	画像
 K45::XTM.vuio[glossary.imagePreview.tooltip]	クリックすると全体画像が表示されます
-
 K45::XTM.vuio[whatsNew.title]	Extended Transport Manager {version} へようこそ
 K45::XTM.vuio[whatsNew.ok]	OK
 K45::XTM.vuio[whatsNew.readLater]	後で読む

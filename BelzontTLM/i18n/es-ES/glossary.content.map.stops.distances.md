@@ -1,10 +1,10 @@
 ---
 key: K45::XTM.vuio[glossary.content.map.stops.distances]
 ---
-**Distancias** comienza habilitada y se puede alternar desde el botón de regla en la barra de herramientas del mapa lineal XTM.
+**Mostrar distancias entre estaciones** empieza activado y se puede conmutar desde el botón de regla de la barra de herramientas del mapa lineal XTM.
 
-Una etiqueta muestra la longitud de la ruta desde una parada mostrada hasta la siguiente. XTM agrega las longitudes de los segmentos de ruta entre esas paradas y formatea el resultado en el sistema de medición actual. Cuando el intervalo cruza puntos de ruta intermedios, la etiqueta también muestra su recuento como "wp".
+Una etiqueta muestra la longitud del camino de ruta de una parada mostrada a la siguiente. XTM suma las longitudes de los segmentos entre esas paradas y formatea el resultado en el sistema de medida actual. Cuando el intervalo cruza puntos de paso intermedios de la ruta, la etiqueta también muestra su número como `wp`.
 
-En el modo simétrico de medio viaje, las distancias describen solo la dirección mostrada desde la primera parada hasta el punto medio. Ocultar vehículos y mantener **Medio viaje** habilitado para usar esa vista; Desactive **Medio viaje** para inspeccionar las distancias alrededor del circuito completo.
+En el modo de medio viaje simétrico, las distancias describen solo la dirección mostrada desde la primera parada hasta el extremo del punto medio. Oculta los vehículos y mantén **Medio viaje** activado para usar esa vista; desactiva **Medio viaje** para inspeccionar las distancias del circuito completo.
 
 ![Mapa lineal con etiquetas de distancia de ruta localizadas entre paradas](coui://xtm.k45/UI/images/xtm-linear-map-overlays.jpg)

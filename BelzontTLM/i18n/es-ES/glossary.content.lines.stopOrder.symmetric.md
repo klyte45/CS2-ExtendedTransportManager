@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.lines.stopOrder.symmetric]
 ---
-XTM detecta una ruta de ida y vuelta cuando las paradas en posiciones reflejadas comparten la misma estación principal o edificio. La detección utiliza el orden de ruta y la identidad de los padres; no compara nombres, distancia o dirección de la plataforma.
+XTM detecta una ruta de ida y vuelta cuando las paradas en posiciones reflejadas comparten la misma estación o edificio padre. La detección usa el orden de la ruta y la identidad del padre; no compara nombres, distancia ni dirección del andén.
 
-Cuando **Medio viaje** está habilitado y los vehículos están ocultos, el mapa lineal muestra la ruta desde su primera parada hasta el punto medio. Las plataformas intermedias de ida y vuelta comparten un marcador de parada dividido. Pase el cursor sobre él para inspeccionar los pasajeros o la carga que esperan en cada dirección.
+Cuando **Medio viaje** está activado y los vehículos están ocultos, el mapa lineal muestra la ruta desde su primera parada hasta el extremo del punto medio. Los andenes intermedios de ida y vuelta comparten un marcador de parada dividido. Pasa el cursor por encima para inspeccionar los pasajeros o la carga en espera de cada dirección.
 
-Un triángulo al lado de una parada seleccionada muestra si su plataforma pertenece a la dirección de ida o de regreso. Los valores de ocupación de segmentos utilizan flechas hacia arriba y hacia abajo para las dos direcciones.
+Un triángulo junto a una parada seleccionada indica si su andén pertenece a la dirección de ida o de vuelta. Los valores de ocupación de segmento usan flechas hacia abajo y hacia arriba para las dos direcciones.
 
-Habilite los vehículos o desactive **Medio viaje** para ver el circuito completo. Cambiar la primera parada puede cambiar o desactivar la detección de simetría porque rota las posiciones utilizadas para el emparejamiento.
+Activa los vehículos o desactiva **Medio viaje** para ver el circuito completo. Cambiar la primera parada puede cambiar o desactivar la detección de simetría porque rota las posiciones usadas para el emparejamiento.
 
-![Modo de visualización de medio viaje y ida y vuelta de la misma línea](coui://xtm.k45/UI/images/xtm-linear-map-switch.jpg)
+![Modo de visualización de medio viaje y de ida y vuelta de la misma línea](coui://xtm.k45/UI/images/xtm-linear-map-switch.jpg)

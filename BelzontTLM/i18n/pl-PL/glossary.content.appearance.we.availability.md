@@ -1,10 +1,10 @@
 ---
 key: K45::XTM.vuio[glossary.content.appearance.we.availability]
 ---
-Rolety docelowe XTM wymagają **Write Everywhere** („BelzontWE”). Gdy ten mod jest dostępny, a XTM może przymocować swoje haczyki integracyjne, żaluzje są dostępne dla każdej linii transportowej.
+Tablice kierunkowe XTM wymagają **Write Everywhere** (`BelzontWE`). Gdy ten mod jest obecny i XTM może podłączyć swoje haczyki integracyjne, tablice są dostępne dla każdej linii transportowej.
 
-Wybierz trasę i otwórz **Dane linii**. Przycisk Pisz wszędzie otwiera przeciągane okno **Pisz wszędzie – Niestandardowe rolety**. Przycisk nie jest wyświetlany w przypadku wyboru przystanku lub pojazdu.
+Wybierz trasę i otwórz **Dane linii**. Przycisk Write Everywhere otwiera przeciągane okno **Write Everywhere — własne tablice kierunkowe**. Przycisk nie jest wyświetlany przy zaznaczeniu przystanku lub pojazdu.
 
-Bez opcji Write Everywhere przycisk i edycja w ciemno są niedostępne. Cała ta kategoria encyklopedii **Pisz wszędzie** również została pominięta.
+Bez Write Everywhere przycisk i edycja tablic kierunkowych są niedostępne. Cała kategoria encyklopedii **Write Everywhere** jest wtedy również pomijana.
 
-![Linia danych za pomocą przycisku Zapisuj wszędzie](coui://xtm.k45/UI/images/xtm-we-sip-entry.jpg)
+![Dane linii z przyciskiem Write Everywhere](coui://xtm.k45/UI/images/xtm-we-sip-entry.jpg)

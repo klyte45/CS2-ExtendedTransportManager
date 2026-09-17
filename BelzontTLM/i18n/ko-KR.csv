@@ -2,7 +2,7 @@ key	ko-KR
 K45::XTM.vuio[autoColorDisabled]	--자동 색상 비활성화됨--
 K45::XTM.vuio[cancelBtn]	취소
 K45::XTM.vuio[cityPalettesLibrary.title]	사용 가능한 팔레트
-K45::XTM.vuio[lineMap.noDistrict]	<구역 없음>
+K45::XTM.vuio[lineMap.noDistrict]	<지구 없음>
 K45::XTM.vuio[lineStationDetail.nextVehicleInformation]	다음 차량 정보
 K45::XTM.vuio[lineStationDetail.noNextVehicleData]	노선에 차량이 없습니다!
 K45::XTM.vuio[lineStationDetail.seeInverseStop]	반대 방향 정류장 보기
@@ -13,18 +13,18 @@ K45::XTM.vuio[lineStationDetail.nextVehicleData]	다음 차량:
 K45::XTM.vuio[lineStationDetail.buildingLbl]	주 건물: {building}
 K45::XTM.vuio[lineStationDetail.nextVehicleIncoming]	진입 중!
 K45::XTM.vuio[lineStationDetail.nextVehicleStopsRemaning]	{stops}개 정류장
-K45::XTM.vuio[lineViewer.colossalNationFmt]	거대 국가: {city}
+K45::XTM.vuio[lineViewer.colossalNationFmt]	Colossal Nation: {city}
 K45::XTM.vuio[lineViewer.dataAverageStopWaiting]	정류장 평균 점유율
 K45::XTM.vuio[lineViewer.dataAverageVehicleOccupance]	차량 평균 점유율
-K45::XTM.vuio[lineViewer.dataNextMaintenanceValueFmt]	도착까지 {distance}
-K45::XTM.vuio[lineViewer.dataNextVehicleToBeMaintained]	정비를 위해 회고될 다음 차량
+K45::XTM.vuio[lineViewer.dataNextMaintenanceValueFmt]	{distance} 남음
+K45::XTM.vuio[lineViewer.dataNextVehicleToBeMaintained]	다음에 정비로 빠질 차량
 K45::XTM.vuio[lineViewer.dataNoNextMaintenance]	정비 예정 차량 없음
 K45::XTM.vuio[lineViewer.formatMinutes]	{minutes}분
 K45::XTM.vuio[lineViewer.lineData]	노선 데이터
 K45::XTM.vuio[lineViewer.maintenanceEach]	정비 범위
 K45::XTM.vuio[lineViewer.odometer]	주행 거리계
 K45::XTM.vuio[lineViewer.showDistancesLbl]	역 간 거리 표시
-K45::XTM.vuio[lineViewer.showDistrictsLbl]	구역 경계 표시
+K45::XTM.vuio[lineViewer.showDistrictsLbl]	지구 경계 표시
 K45::XTM.vuio[lineViewer.showHalfTripIfSimmetric]	노선이 대칭일 경우 절반만 표시 (차량 표시 시 비활성화)
 K45::XTM.vuio[lineViewer.showIntegrationsLbl]	노선 연계 표시
 K45::XTM.vuio[lineViewer.showVehiclesLbl]	차량 표시
@@ -33,7 +33,7 @@ K45::XTM.vuio[lineViewer.useWhiteBackgroundLbl]	흰색 배경 위에 표시
 K45::XTM.vuio[lineViewer.vehicleData]	차량 정보
 K45::XTM.vuio[lineViewer.dataTotalPassengersWaiting]	모든 역의 대기 승객
 K45::XTM.vuio[lineViewer.dataTotalPassengersLoaded]	차량 내 승객
-K45::XTM.vuio[lineViewer.dataTotalCargoWaiting]	정류장 보관 화물
+K45::XTM.vuio[lineViewer.dataTotalCargoWaiting]	모든 역에 보관된 화물
 K45::XTM.vuio[lineViewer.dataTotalCargoLoaded]	차량 적재 화물
 K45::XTM.vuio[lineViewer.dataLineFullLapAverageTime]	예상 왕복 시간
 K45::XTM.vuio[lineViewerEditor.lineFixedColor]	고정 노선 색상
@@ -57,9 +57,9 @@ K45::XTM.vuio[paletteEditor.import.prompt]	가져올 .hex 파일을 선택하세
 K45::XTM.vuio[paletteEditor.import.libraryBookmark]	기본 라이브러리
 K45::XTM.vuio[paletteEditor.import.bookmarksTitle]	XTM 기본값
 K45::XTM.vuio[paletteEditor.shuffleColors]	색상 섞기
-K45::XTM.vuio[palettesSettings.cargoModalsTitle]	화물 팝업 창
-K45::XTM.vuio[palettesSettings.modalSettings]	승객 팝업 창
-K45::XTM.vuio[palettesSettings.title]	팝업 창을 팔레트 설정으로
+K45::XTM.vuio[palettesSettings.cargoModalsTitle]	화물 교통수단
+K45::XTM.vuio[palettesSettings.modalSettings]	여객 교통수단
+K45::XTM.vuio[palettesSettings.title]	교통수단별 팔레트 설정
 K45::XTM.vuio[saveBtn]	저장
 K45::XTM.vuio[seeXtmMap]	XTM 지도 보기
 K45::XTM.vuio[weIntegrationBlinds.addKeyframe]	키프레임 추가
@@ -77,7 +77,7 @@ K45::XTM.vuio[weIntegrationBlinds.removeStep]	제거
 K45::XTM.vuio[weIntegrationBlinds.sampleFormat]	정적 샘플: "{sampleValue}" ({sampleType}) - 총 키프레임: {keyframeCount}
 K45::XTM.vuio[weIntegrationBlinds.saveStep]	단계 저장
 K45::XTM.vuio[weIntegrationBlinds.staticKeyframeIdx]	정적 블라인드로 사용할 키프레임
-K45::XTM.vuio[weIntegrationBlinds.suffixShort]	접두사
+K45::XTM.vuio[weIntegrationBlinds.suffixShort]	접미사
 K45::XTM.vuio[weIntegrationBlinds.theEndOfLine]	<종점>
 K45::XTM.vuio[weIntegrationBlinds.title]	Write Everywhere - 커스텀 블라인드
 K45::XTM.vuio[weIntegrationBlinds.useUntilStop]	정류장까지 사용
@@ -87,7 +87,7 @@ K45::XTM.vuio[weIntegrationBlinds.moveUp]	위로 이동
 K45::XTM.vuio[weIntegrationBlinds.resetDefaults]	기본값으로 초기화
 K45::XTM.vuio[weIntegrationBlinds.useUntil]	{stationName}까지 사용
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.EntityName]	해당 단계의 목적지 정류장
-K45::XTM.vuio[weIntegrationBlinds.keyframeType.EntityNameOrDistrict]	목적지 정류장, 구역 또는 도로
+K45::XTM.vuio[weIntegrationBlinds.keyframeType.EntityNameOrDistrict]	목적지 정류장, 지구 또는 도로
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.FixedString]	정적 텍스트
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.NextStopSimple]	다음 정류장
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.RouteName]	노선 이름
@@ -98,10 +98,10 @@ K45::XTM.vuio[lineStationDetail.waiting.passengers]	대기 중인 승객 수: {q
 ::GLineListing	노선 목록
 ::LUseXtmLineListingDefault	기본적으로 XTM 노선 목록 사용
 ::DUseXtmLineListingDefault	활성화하면 교통 개요가 XTM 카드 목록으로 열립니다. 비활성화하면 기본 표로 열립니다. 헤더의 전환 버튼으로 현재 세션의 스타일을 여전히 바꿀 수 있습니다.
-K45::XTM.vuio[lineList.toggleXtmListing]	XTM 노선 목록
+K45::XTM.vuio[lineList.toggleXtmListing]	XTM 대체 노선 목록
 K45::XTM.vuio[lineList.showAll]	모두 표시
 K45::XTM.vuio[lineList.hideAll]	모두 숨기기
-K45::XTM.vuio[lineList.passengerLines]	승객 노선
+K45::XTM.vuio[lineList.passengerLines]	여객 노선
 K45::XTM.vuio[lineList.cargoRoutes]	화물 노선
 K45::XTM.vuio[lineList.linesCurrentFilterFormat]	{LINECOUNT}개 노선
 K45::XTM.vuio[lineList.title]	노선
@@ -130,28 +130,28 @@ K45::XTM.vuio[lineViewer.showPlatformCrowdnessLbl]	플랫폼 혼잡도 표시
 K45::XTM.vuio[lineViewer.occupancyTooltip]	{startHour}부터 {endHour}까지 평균 차량 점유율입니다.
 K45::XTM.vuio[lineViewer.occupancyHeadingTo]	다음으로 향하는 차량: {to}
 K45::XTM.vuio[lineViewer.occupancyDayAverage]	하루 평균 점유율: {value}
-K45::XTM.vuio[lineViewer.segmentOccupancyDisplayed]	표시된 세그먼트 점유율: {mode}
-K45::XTM.vuio[lineViewer.segmentOccupancyMenuTitle]	세그먼트 점유
+K45::XTM.vuio[lineViewer.segmentOccupancyDisplayed]	표시된 구간 점유율: {mode}
+K45::XTM.vuio[lineViewer.segmentOccupancyMenuTitle]	구간 점유율
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.none]	없음
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.currentHour]	현재 시간
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.dayAverage]	일일 평균
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.00_04]	0시 ~ 4시
-K45::XTM.vuio[lineViewer.segmentOccupancyMode.04_08]	4시간 ~ 8시간
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.04_08]	4시 ~ 8시
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.08_12]	8시 ~ 12시
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.12_16]	12시 ~ 16시
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.16_20]	16시 ~ 20시
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.20_24]	20시 ~ 24시
 K45::XTM.vuio[lineViewer.occupancyDayAverageTooltip]	하루 평균 차량 점유율입니다.
-K45::XTM.vuio[lineViewer.lineHistoricalOccupancy]	역사적 점유
+K45::XTM.vuio[lineViewer.lineHistoricalOccupancy]	과거 점유율
 K45::XTM.vuio[occupancyReport.changeMode]	모드 변경
-K45::XTM.vuio[occupancyReport.mode.listing]	라인 목록
+K45::XTM.vuio[occupancyReport.mode.listing]	노선 목록
 K45::XTM.vuio[occupancyReport.mode.occupancyPassengers]	점유 보고서: 승객
 K45::XTM.vuio[occupancyReport.mode.occupancyCargo]	점유 보고서: 화물
 K45::XTM.vuio[occupancyReport.refreshData]	데이터 새로 고침
 K45::XTM.vuio[occupancyReport.dataAsOf]	{datetime} 기준 데이터
-K45::XTM.vuio[occupancyReport.topLinesTitle]	30번째 백분위수 점유율 기준 상위 라인
-K45::XTM.vuio[occupancyReport.topSegmentsTitle]	점유율별 상위 세그먼트
-K45::XTM.vuio[occupancyReport.columnOverall]	전반적인
+K45::XTM.vuio[occupancyReport.topLinesTitle]	30백분위 점유율 기준 상위 노선
+K45::XTM.vuio[occupancyReport.topSegmentsTitle]	점유율 기준 상위 구간
+K45::XTM.vuio[occupancyReport.columnOverall]	전체
 K45::XTM.vuio[occupancyReport.noData]	데이터 없음
 K45::XTM.vuio[occupancyReport.loading]	로드 중…
 K45::XTM.vuio[occupancyReport.backToOverview]	개요로 돌아가기
@@ -159,19 +159,19 @@ K45::XTM.vuio[occupancyReport.topLimited]	상위 {count}
 K45::XTM.vuio[fareGroups.mode]	요금 그룹
 K45::XTM.vuio[fareGroups.screenTitle]	요금 그룹
 K45::XTM.vuio[fareGroups.groupCount]	{count}개 그룹
-K45::XTM.vuio[fareGroups.listTitle]	여러 떼
-K45::XTM.vuio[fareGroups.addGroup]	운임 그룹 추가
+K45::XTM.vuio[fareGroups.listTitle]	그룹
+K45::XTM.vuio[fareGroups.addGroup]	요금 그룹 추가
 K45::XTM.vuio[fareGroups.loading]	로드 중…
 K45::XTM.vuio[fareGroups.emptyList]	아직 요금 그룹이 없습니다.
-K45::XTM.vuio[fareGroups.selectGroup]	운임 그룹을 선택하세요
-K45::XTM.vuio[fareGroups.unnamed]	이름 없는 그룹
+K45::XTM.vuio[fareGroups.selectGroup]	요금 그룹을 선택하세요
+K45::XTM.vuio[fareGroups.unnamed]	이름 없는 요금 그룹
 K45::XTM.vuio[fareGroups.fareFree]	무료
-K45::XTM.vuio[fareGroups.lineCount]	{count}줄
-K45::XTM.vuio[fareGroups.delete.tooltip]	운임 그룹 삭제
-K45::XTM.vuio[fareGroups.delete.title]	운임 그룹 삭제
+K45::XTM.vuio[fareGroups.lineCount]	{count}개 노선
+K45::XTM.vuio[fareGroups.delete.tooltip]	요금 그룹 삭제
+K45::XTM.vuio[fareGroups.delete.title]	요금 그룹 삭제
 K45::XTM.vuio[fareGroups.delete.message]	"{name}" 요금 그룹을 삭제하시겠습니까?
 K45::XTM.vuio[fareGroups.field.name]	이름
-K45::XTM.vuio[fareGroups.field.defaultFare]	기본 운임
+K45::XTM.vuio[fareGroups.field.defaultFare]	기본 요금
 K45::XTM.vuio[fareGroups.exceptions.title]	시간 예외
 K45::XTM.vuio[fareGroups.exceptions.empty]	예외 없음
 K45::XTM.vuio[fareGroups.exceptions.startHour]	시작
@@ -182,23 +182,23 @@ K45::XTM.vuio[fareGroups.exceptions.add]	예외 추가
 K45::XTM.vuio[fareGroups.exceptions.errorMax]	최대 {count}개의 예외
 K45::XTM.vuio[fareGroups.exceptions.errorOverlap]	예외 시간은 중복되어서는 안 됩니다.
 K45::XTM.vuio[fareGroups.exceptions.errorInvalid]	잘못된 시간 범위
-K45::XTM.vuio[fareGroups.exceptions.saveBlocked]	변경사항을 저장하기 전에 예외 시간 수정
-K45::XTM.vuio[fareGroups.linkedLines]	이 그룹의 라인
+K45::XTM.vuio[fareGroups.exceptions.saveBlocked]	변경 사항을 저장하려면 먼저 예외 시간을 수정하세요
+K45::XTM.vuio[fareGroups.linkedLines]	이 그룹의 노선
 K45::XTM.vuio[fareGroups.linkedEmpty]	연결된 노선 없음
-K45::XTM.vuio[fareGroups.availableLines]	이 그룹에 연결할 수 있는 라인
-K45::XTM.vuio[fareGroups.availableEmpty]	일치하는 줄이 없습니다.
-K45::XTM.vuio[fareGroups.removeLine]	그룹에서 라인 제거
-K45::XTM.vuio[fareGroups.addLine]	그룹에 라인 추가
+K45::XTM.vuio[fareGroups.availableLines]	이 그룹에 연결할 수 있는 노선
+K45::XTM.vuio[fareGroups.availableEmpty]	일치하는 노선 없음
+K45::XTM.vuio[fareGroups.removeLine]	그룹에서 노선 제거
+K45::XTM.vuio[fareGroups.addLine]	그룹에 노선 추가
 K45::XTM.vuio[fareGroups.otherGroup.unknown]	다른 그룹
 K45::XTM.vuio[fareGroups.otherGroup.warning]	{group}에 속해 있습니다. 여기에 추가하면 해당 그룹에서 제거됩니다.
-K45::XTM.vuio[fareGroups.exceptions.summary]	{start}:00부터 {end}:59까지 운임 {fare}¢가 적용됩니다.
-K45::XTM.vuio[fareGroups.exceptions.summaryFree]	{start}:00부터 {end}:59까지 무료 여행이 적용됩니다.
-K45::XTM.vuio[fareGroups.filterAssigned]	그룹에 이미 할당된 라인
-K45::XTM.vuio[fareGroups.addAllFiltered]	필터링된 모든 라인을 이 그룹에 추가
-K45::XTM.vuio[fareGroups.removeAllLines]	이 그룹에서 모든 줄을 제거합니다.
+K45::XTM.vuio[fareGroups.exceptions.summary]	{start}:00부터 {end}:59까지 요금 {fare}¢가 적용됩니다.
+K45::XTM.vuio[fareGroups.exceptions.summaryFree]	{start}:00부터 {end}:59까지 무료 이용이 적용됩니다.
+K45::XTM.vuio[fareGroups.filterAssigned]	그룹에 이미 할당된 노선
+K45::XTM.vuio[fareGroups.addAllFiltered]	필터링된 모든 노선을 이 그룹에 추가
+K45::XTM.vuio[fareGroups.removeAllLines]	이 그룹에서 모든 노선 제거
 K45::XTM.vuio[fareGroups.ticketPrice.managedBy]	이 노선은 요금 그룹 {name}에 속합니다. 현재 요금: <{fare}>.\n이 요금을 변경하면 <{count}>개 노선에 영향을 미칩니다.
-K45::XTM.vuio[fareGroups.ticketPrice.editGroup]	운임 그룹 수정
-K45::XTM.vuio[fareGroups.ticketPrice.andOthers]	... 외 {count}명
+K45::XTM.vuio[fareGroups.ticketPrice.editGroup]	요금 그룹 편집
+K45::XTM.vuio[fareGroups.ticketPrice.andOthers]	... 외 {count}개
 K45::XTM.vuio[vehicleModelGroups.unnamed]	이름이 없는 차량 모델 그룹
 K45::XTM.vuio[vehicleModelGroups.sort.title]	차량 정렬
 K45::XTM.vuio[vehicleModelGroups.sort.name]	이름
@@ -207,58 +207,58 @@ K45::XTM.vuio[vehicleModelGroups.sort.length]	총 길이
 K45::XTM.vuio[vehicleModelGroups.mode]	차량 모델 그룹
 K45::XTM.vuio[vehicleModelGroups.screenTitle]	차량 모델 그룹
 K45::XTM.vuio[vehicleModelGroups.groupCount]	{count}개 그룹
-K45::XTM.vuio[vehicleModelGroups.listTitle]	여러 떼
+K45::XTM.vuio[vehicleModelGroups.listTitle]	그룹
 K45::XTM.vuio[vehicleModelGroups.addGroup]	차량 모델 그룹 추가
 K45::XTM.vuio[vehicleModelGroups.loading]	로드 중…
 K45::XTM.vuio[vehicleModelGroups.typeMenu.empty]	운송 유형 없음
 K45::XTM.vuio[vehicleModelGroups.typeMenuTitle]	편집할 운송 유형을 선택하세요.
 K45::XTM.vuio[vehicleModelGroups.emptyList]	이 유형에 대한 차량 모델 그룹이 아직 없습니다.
 K45::XTM.vuio[vehicleModelGroups.selectGroup]	차량 모델 그룹을 선택하세요
-K45::XTM.vuio[vehicleModelGroups.modelCount]	{count} 모델
-K45::XTM.vuio[vehicleModelGroups.lineCount]	{count}줄
+K45::XTM.vuio[vehicleModelGroups.modelCount]	{count}개 모델
+K45::XTM.vuio[vehicleModelGroups.lineCount]	{count}개 노선
 K45::XTM.vuio[vehicleModelGroups.delete.tooltip]	차량 모델 그룹 삭제
 K45::XTM.vuio[vehicleModelGroups.delete.title]	차량 모델 그룹 삭제
 K45::XTM.vuio[vehicleModelGroups.delete.message]	차량 모델 그룹 "{name}"을(를) 삭제하시겠습니까?
 K45::XTM.vuio[vehicleModelGroups.field.name]	이름
-K45::XTM.vuio[vehicleModelGroups.modelsRequired]	변경 사항을 저장하기 전에 차량에 하나 이상의 구성을 추가하세요.
-K45::XTM.vuio[vehicleModelGroups.compositions]	작곡
+K45::XTM.vuio[vehicleModelGroups.modelsRequired]	저장하려면 차량이 포함된 구성을 하나 이상 추가하세요
+K45::XTM.vuio[vehicleModelGroups.compositions]	구성
 K45::XTM.vuio[vehicleModelGroups.compositionsEmpty]	아직 구성이 없습니다. 차량을 선택하려면 구성을 추가하세요.
 K45::XTM.vuio[vehicleModelGroups.addComposition]	구성 추가
-K45::XTM.vuio[vehicleModelGroups.removeComposition]	컴포지션 삭제
+K45::XTM.vuio[vehicleModelGroups.removeComposition]	구성 제거
 K45::XTM.vuio[vehicleModelGroups.pickVehicle]	차량 선택
-K45::XTM.vuio[vehicleModelGroups.pickPrimary]	엔진/기본 선택
-K45::XTM.vuio[vehicleModelGroups.pickCarriage]	캐리지 선택
-K45::XTM.vuio[vehicleModelGroups.linkedLines]	이 그룹의 라인
+K45::XTM.vuio[vehicleModelGroups.pickPrimary]	엔진/주 차량 선택
+K45::XTM.vuio[vehicleModelGroups.pickCarriage]	객차 선택
+K45::XTM.vuio[vehicleModelGroups.linkedLines]	이 그룹의 노선
 K45::XTM.vuio[vehicleModelGroups.linkedEmpty]	연결된 노선 없음
-K45::XTM.vuio[vehicleModelGroups.availableLines]	이 그룹에 연결할 수 있는 라인
-K45::XTM.vuio[vehicleModelGroups.availableEmpty]	일치하는 줄이 없습니다.
-K45::XTM.vuio[vehicleModelGroups.filterAssigned]	그룹에 이미 할당된 라인
-K45::XTM.vuio[vehicleModelGroups.addAllFiltered]	필터링된 모든 라인을 이 그룹에 추가
-K45::XTM.vuio[vehicleModelGroups.addLine]	그룹에 라인 추가
-K45::XTM.vuio[vehicleModelGroups.removeLine]	그룹에서 라인 제거
-K45::XTM.vuio[vehicleModelGroups.removeAllLines]	이 그룹에서 모든 줄을 제거합니다.
+K45::XTM.vuio[vehicleModelGroups.availableLines]	이 그룹에 연결할 수 있는 노선
+K45::XTM.vuio[vehicleModelGroups.availableEmpty]	일치하는 노선 없음
+K45::XTM.vuio[vehicleModelGroups.filterAssigned]	그룹에 이미 할당된 노선
+K45::XTM.vuio[vehicleModelGroups.addAllFiltered]	필터링된 모든 노선을 이 그룹에 추가
+K45::XTM.vuio[vehicleModelGroups.addLine]	그룹에 노선 추가
+K45::XTM.vuio[vehicleModelGroups.removeLine]	그룹에서 노선 제거
+K45::XTM.vuio[vehicleModelGroups.removeAllLines]	이 그룹에서 모든 노선 제거
 K45::XTM.vuio[vehicleModelGroups.otherGroup.unknown]	다른 그룹
 K45::XTM.vuio[vehicleModelGroups.otherGroup.warning]	{group}에 속해 있습니다. 여기에 추가하면 해당 그룹에서 제거됩니다.
-K45::XTM.vuio[vehicleModelGroups.carriage]	마차
-K45::XTM.vuio[vehicleModelGroups.stat.cap]	캡
-K45::XTM.vuio[vehicleModelGroups.stat.cap.tooltip]	승객 수용력
+K45::XTM.vuio[vehicleModelGroups.carriage]	객차
+K45::XTM.vuio[vehicleModelGroups.stat.cap]	용량
+K45::XTM.vuio[vehicleModelGroups.stat.cap.tooltip]	승객 정원
 K45::XTM.vuio[vehicleModelGroups.stat.cap.tooltipCargo]	화물 용량
 K45::XTM.vuio[vehicleModelGroups.stat.units]	단위
 K45::XTM.vuio[vehicleModelGroups.stat.units.tooltip]	구성 단위 수
-K45::XTM.vuio[vehicleModelGroups.stat.len.unit]	울렌
+K45::XTM.vuio[vehicleModelGroups.stat.len.unit]	단장
 K45::XTM.vuio[vehicleModelGroups.stat.len.unit.tooltip]	단일 차량 길이
-K45::XTM.vuio[vehicleModelGroups.stat.len]	렌
+K45::XTM.vuio[vehicleModelGroups.stat.len]	길이
 K45::XTM.vuio[vehicleModelGroups.stat.len.tooltip]	총 차량 길이
-K45::XTM.vuio[vehicleModelGroups.stat.len.paired.tooltip]	총 구성 길이:\n대 × (엔진 + 마차 × (자동차 − 1))
-K45::XTM.vuio[vehicleModelGroups.stat.unit.pax]	팍스
+K45::XTM.vuio[vehicleModelGroups.stat.len.paired.tooltip]	총 구성 길이:\n단위 × (엔진 + 객차 × (량 − 1))
+K45::XTM.vuio[vehicleModelGroups.stat.unit.pax]	명
 K45::XTM.vuio[vehicleModelGroups.stat.unit.weight]	kg
-K45::XTM.vuio[vehicleModelGroups.stat.unit.cars]	자동차
-K45::XTM.vuio[vehicleModelGroups.stat.unit.meters]	중
-K45::XTM.vuio[vehicleModelGroups.selectVehicles.managedBy]	이 라인은 차량 모델 그룹 <{name}>에 속합니다.\n이 모델을 변경하면 <{count}>개 라인에 영향을 미칩니다.
-K45::XTM.vuio[vehicleModelGroups.selectVehicles.editGroup]	차량 모델 그룹 수정
+K45::XTM.vuio[vehicleModelGroups.stat.unit.cars]	량
+K45::XTM.vuio[vehicleModelGroups.stat.unit.meters]	m
+K45::XTM.vuio[vehicleModelGroups.selectVehicles.managedBy]	이 노선은 차량 모델 그룹 <{name}>에 속합니다.\n이 모델을 변경하면 <{count}>개 노선에 영향을 미칩니다.
+K45::XTM.vuio[vehicleModelGroups.selectVehicles.editGroup]	차량 모델 그룹 편집
 K45::XTM.vuio[vehicleModelGroups.selectVehicles.removeFromGroup]	그룹에서 제거
 K45::XTM.vuio[vehicleModelGroups.selectVehicles.moveToGroup]	다른 그룹으로 이동
-K45::XTM.vuio[vehicleModelGroups.selectVehicles.andOthers]	... 외 {count}명
+K45::XTM.vuio[vehicleModelGroups.selectVehicles.andOthers]	... 외 {count}개
 K45::XTM.vuio[fareGroups.ticketPrice.removeFromGroup]	그룹에서 제거
 K45::XTM.vuio[fareGroups.ticketPrice.moveToGroup]	다른 그룹으로 이동
 K45::XTM.vuio[fareGroups.fareTable.title]	요금표
@@ -266,19 +266,19 @@ K45::XTM.vuio[fareGroups.fareTable.default]	기본
 K45::XTM.vuio[fareGroups.fareTable.hours]	{start}:00 - {end}:59
 K45::XTM.vuio[managedGroups.sip.menuTooltip]	그룹 옵션
 K45::XTM.vuio[managedGroups.sip.noGroupsAvailable]	<사용 가능한 그룹 없음>
-K45::XTM.vuio[managedGroups.sip.assignFareTitle]	운임 그룹에 할당
+K45::XTM.vuio[managedGroups.sip.assignFareTitle]	요금 그룹에 할당
 K45::XTM.vuio[managedGroups.sip.assignModelsTitle]	차량 모델 그룹에 할당
-K45::XTM.vuio[managedGroups.sip.manageFareGroups]	운임 그룹 관리
+K45::XTM.vuio[managedGroups.sip.manageFareGroups]	요금 그룹 관리
 K45::XTM.vuio[managedGroups.sip.manageModelGroups]	차량 모델 그룹 관리
-K45::XTM.vuio[lineViewerEditor.internalNumber]	내부 경로 번호
+K45::XTM.vuio[lineViewerEditor.internalNumber]	내부 노선 번호
 K45::XTM.vuio[lineViewerEditor.internalNumber.tooltip]	팔레트 및 명명에 사용
-K45::XTM.vuio[lineViewerEditor.displayIdentifier]	경로 식별자
-K45::XTM.vuio[lineViewerEditor.displayIdentifier.tooltip]	이름 생성 시 노선 번호보다 우선함
+K45::XTM.vuio[lineViewerEditor.displayIdentifier]	노선 식별자
+K45::XTM.vuio[lineViewerEditor.displayIdentifier.tooltip]	이름과 방패가 생성될 때 노선 번호보다 우선합니다
 K45::XTM.vuio[lineViewerEditor.ignorePalette]	고정 색상 사용
 K45::XTM.vuio[lineViewerEditor.ignorePalette.tooltip]	이 노선에 대한 팔레트 설정 무시
-K45::XTM.vuio[lineList.editName]	라인 이름 수정
+K45::XTM.vuio[lineList.editName]	노선 이름 편집
 K45::XTM.vuio[lineViewer.advancedData]	고급 통계
-K45::XTM.vuio[palettes.section.passengers]	승객
+K45::XTM.vuio[palettes.section.passengers]	여객
 K45::XTM.vuio[palettes.section.cargo]	화물
 K45::XTM.vuio[palettes.paletteCount]	팔레트 {count}개
 K45::XTM.vuio[paletteEditor.import.invalidFile]	유효하지 않은 팔레트 파일
@@ -298,137 +298,136 @@ K45::XTM.vuio[paletteEditor.clipboard.copyFailed]	클립보드에 복사할 수 
 K45::XTM.vuio[paletteEditor.clipboard.pasteFailed]	클립보드를 읽을 수 없습니다.
 K45::XTM.vuio[paletteEditor.clipboard.copied]	팔레트가 복사되었습니다.
 K45::XTM.vuio[paletteEditor.reset.title]	변경 사항 재설정
-K45::XTM.vuio[paletteEditor.reset.message]	이 팔레트에 저장되지 않은 변경사항을 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.
+K45::XTM.vuio[paletteEditor.reset.message]	이 팔레트의 저장되지 않은 변경 사항을 버리시겠습니까? 이 작업은 되돌릴 수 없습니다.
 K45::XTM.vuio[glossary.toggleXtm]	XTM 용어집
 K45::XTM.vuio[glossary.title]	XTM 백과사전
 K45::XTM.vuio[glossary.tab.overview]	XTM 개요
-K45::XTM.vuio[glossary.index.title]	확장된 운송 관리자
-K45::XTM.vuio[glossary.index.intro]	XTM은 더욱 풍부한 노선 관리, 점유 통찰력, 요금 그룹, 차량 모델 그룹 및 팔레트를 통해 Cities: Skylines II 대중 교통을 확장합니다. 이 용어집은 해당 도구를 문서화합니다. 모드가 추가하는 내용에 대한 개요를 보려면 여기에서 시작하세요.
+K45::XTM.vuio[glossary.index.title]	Extended Transport Manager
+K45::XTM.vuio[glossary.index.intro]	XTM은 더욱 풍부한 노선 관리, 점유율 정보, 요금 그룹, 차량 모델 그룹 및 팔레트를 통해 Cities: Skylines II 대중교통을 확장합니다. 이 용어집은 해당 도구를 설명합니다. 모드가 추가하는 기능 개요를 보려면 여기에서 시작하세요.
 K45::XTM.vuio[glossary.index.sectionsHeading]	향후 문서
-K45::XTM.vuio[glossary.index.bodyHeading]	환영
+K45::XTM.vuio[glossary.index.bodyHeading]	환영합니다
 K45::XTM.vuio[glossary.index.body]	이 패널 오른쪽에 있는 XTM 버튼을 사용하면 게임 백과사전과 XTM 자체 도움말 사이를 전환할 수 있습니다. 세부 섹션이 작성되면 왼쪽 목록에 나타납니다.
 K45::XTM.vuio[glossary.index.placeholderNote]	섹션 항목은 현재 자리 표시자입니다. 콘텐츠는 향후 업데이트에 따라 제공됩니다.
 K45::XTM.vuio[glossary.index.placeholder.overview]	모드 개요
-K45::XTM.vuio[glossary.index.placeholder.lines]	라인 및 개요 목록
-K45::XTM.vuio[glossary.index.placeholder.fares]	운임 및 항공권 가격
+K45::XTM.vuio[glossary.index.placeholder.lines]	노선 및 개요 목록
+K45::XTM.vuio[glossary.index.placeholder.fares]	요금 및 승차권 가격
 K45::XTM.vuio[glossary.index.placeholder.vehicles]	차량 모델 그룹
-K45::XTM.vuio[glossary.index.placeholder.palettes]	라인 색상 팔레트
-K45::XTM.vuio[glossary.search.placeholder]	찾다…
+K45::XTM.vuio[glossary.index.placeholder.palettes]	노선 색상 팔레트
+K45::XTM.vuio[glossary.search.placeholder]	검색…
 K45::XTM.vuio[glossary.packFilter]	팩
 K45::XTM.vuio[glossary.packFilter.all]	모든 팩
 K45::XTM.vuio[glossary.tableOfContents]	목차
 K45::XTM.vuio[glossary.tab.all]	모두
-K45::XTM.vuio[glossary.tab.start]	여기서 시작하세요
-K45::XTM.vuio[glossary.tab.lines]	노선 및 노선
+K45::XTM.vuio[glossary.tab.start]	시작하기
+K45::XTM.vuio[glossary.tab.lines]	노선 및 경로
 K45::XTM.vuio[glossary.tab.map]	지도 및 네트워크
 K45::XTM.vuio[glossary.tab.statistics]	통계
 K45::XTM.vuio[glossary.tab.groups]	요금 및 차량 모델
 K45::XTM.vuio[glossary.tab.appearance]	팔레트 및 통합
 K45::XTM.vuio[glossary.category.start.overview]	개요
-K45::XTM.vuio[glossary.category.start.gettingAround]	돌아다니기
+K45::XTM.vuio[glossary.category.start.gettingAround]	이용 안내
 K45::XTM.vuio[glossary.category.start.settings]	설정 및 지원
 K45::XTM.vuio[glossary.category.lines.listing]	목록 및 필터
-K45::XTM.vuio[glossary.category.lines.identity]	아이덴티티 & 외모
-K45::XTM.vuio[glossary.category.lines.scheduling]	일정 및 작업
-K45::XTM.vuio[glossary.category.lines.stopOrder]	중지 주문
+K45::XTM.vuio[glossary.category.lines.identity]	식별 및 외관
+K45::XTM.vuio[glossary.category.lines.scheduling]	운행 일정 및 작업
+K45::XTM.vuio[glossary.category.lines.stopOrder]	정류장 순서
 K45::XTM.vuio[glossary.category.map.linear]	XTM 선형 지도
 K45::XTM.vuio[glossary.category.map.stops]	정류장 및 지리
-K45::XTM.vuio[glossary.category.map.interchanges]	인터체인지
+K45::XTM.vuio[glossary.category.map.interchanges]	환승
 K45::XTM.vuio[glossary.category.map.vehicles]	차량
-K45::XTM.vuio[glossary.category.map.advanced]	고급 라인 데이터
-K45::XTM.vuio[glossary.category.statistics.occupancy]	점유 및 혼잡
-K45::XTM.vuio[glossary.category.groups.fareBasics]	운임 그룹
-K45::XTM.vuio[glossary.category.groups.fareTime]	시간별 운임
-K45::XTM.vuio[glossary.category.groups.fareMembership]	요금회원
+K45::XTM.vuio[glossary.category.map.advanced]	고급 노선 데이터
+K45::XTM.vuio[glossary.category.statistics.occupancy]	점유율 및 혼잡도
+K45::XTM.vuio[glossary.category.groups.fareBasics]	요금 그룹
+K45::XTM.vuio[glossary.category.groups.fareTime]	시간대별 요금
+K45::XTM.vuio[glossary.category.groups.fareMembership]	요금 그룹 소속
 K45::XTM.vuio[glossary.category.groups.modelBasics]	모델 그룹 기본사항
-K45::XTM.vuio[glossary.category.groups.compositions]	작곡
-K45::XTM.vuio[glossary.category.groups.modelMembership]	모델 멤버십
+K45::XTM.vuio[glossary.category.groups.compositions]	구성
+K45::XTM.vuio[glossary.category.groups.modelMembership]	모델 그룹 소속
 K45::XTM.vuio[glossary.category.groups.incompatibilities]	비호환성
 K45::XTM.vuio[glossary.category.appearance.library]	팔레트 라이브러리
 K45::XTM.vuio[glossary.category.appearance.editing]	팔레트 편집
-K45::XTM.vuio[glossary.category.appearance.autoColor]	자동채색
-K45::XTM.vuio[glossary.category.appearance.we]	어디서나 쓰기
-K45::XTM.vuio[glossary.section.start.overview.whatAdds]	XTM이 추가하는 것
+K45::XTM.vuio[glossary.category.appearance.autoColor]	자동 색상
+K45::XTM.vuio[glossary.category.appearance.we]	Write Everywhere
+K45::XTM.vuio[glossary.section.start.overview.whatAdds]	XTM이 추가하는 기능
 K45::XTM.vuio[glossary.section.start.overview.mainScreens]	메인 화면과 XTM 토글
-K45::XTM.vuio[glossary.section.start.overview.linesVsCargo]	여객선과 화물선
+K45::XTM.vuio[glossary.section.start.overview.linesVsCargo]	여객 노선과 화물 노선
 K45::XTM.vuio[glossary.section.start.gettingAround.overview]	교통 개요
 K45::XTM.vuio[glossary.section.start.gettingAround.sip]	선택한 정보 패널
 K45::XTM.vuio[glossary.section.start.gettingAround.linearMap]	선형 지도
-K45::XTM.vuio[glossary.section.start.gettingAround.editorPalettes]	편집기 팔레트 도구
+K45::XTM.vuio[glossary.section.start.gettingAround.editorPalettes]	에디터 팔레트 도구
 K45::XTM.vuio[glossary.section.start.settings.uiDefaults]	UI 기본값
 K45::XTM.vuio[glossary.section.start.settings.logging]	로깅 및 진단
 K45::XTM.vuio[glossary.section.start.settings.localization]	현지화
 K45::XTM.vuio[glossary.section.start.settings.support]	지원 링크
-K45::XTM.vuio[glossary.section.lines.listing.modes]	운송 모드
-K45::XTM.vuio[glossary.section.lines.listing.passengerCargo]	승객 및 화물 필터
+K45::XTM.vuio[glossary.section.lines.listing.modes]	교통수단
+K45::XTM.vuio[glossary.section.lines.listing.passengerCargo]	여객 및 화물 필터
 K45::XTM.vuio[glossary.section.lines.listing.serviceState]	서비스 상태 필터
 K45::XTM.vuio[glossary.section.lines.listing.sorting]	정렬
-K45::XTM.vuio[glossary.section.lines.listing.cards]	라인 카드 읽기
-K45::XTM.vuio[glossary.section.lines.identity.name]	라인 이름
-K45::XTM.vuio[glossary.section.lines.identity.routeNumber]	내부 경로 번호
-K45::XTM.vuio[glossary.section.lines.identity.displayId]	디스플레이 식별자
+K45::XTM.vuio[glossary.section.lines.listing.cards]	노선 카드 읽기
+K45::XTM.vuio[glossary.section.lines.identity.name]	노선 이름
+K45::XTM.vuio[glossary.section.lines.identity.routeNumber]	내부 노선 번호
+K45::XTM.vuio[glossary.section.lines.identity.displayId]	표시 식별자
 K45::XTM.vuio[glossary.section.lines.identity.shields]	방패 모양 및 배지
-K45::XTM.vuio[glossary.section.lines.identity.color]	고정 색상과 팔레트 색상 비교
-K45::XTM.vuio[glossary.section.lines.scheduling.dayNight]	낮과 밤
-K45::XTM.vuio[glossary.section.lines.scheduling.dayOnly]	하루만
-K45::XTM.vuio[glossary.section.lines.scheduling.nightOnly]	밤에만
-K45::XTM.vuio[glossary.section.lines.scheduling.disabled]	장애가 있는
-K45::XTM.vuio[glossary.section.lines.scheduling.openDetails]	개통 노선 세부정보
+K45::XTM.vuio[glossary.section.lines.identity.color]	고정 색상 대 팔레트 색상
+K45::XTM.vuio[glossary.section.lines.scheduling.dayNight]	주간 및 야간
+K45::XTM.vuio[glossary.section.lines.scheduling.dayOnly]	주간만
+K45::XTM.vuio[glossary.section.lines.scheduling.nightOnly]	야간만
+K45::XTM.vuio[glossary.section.lines.scheduling.disabled]	비활성화
+K45::XTM.vuio[glossary.section.lines.scheduling.openDetails]	노선 상세 정보 열기
 K45::XTM.vuio[glossary.section.lines.stopOrder.firstStop]	첫 번째 정류장
-K45::XTM.vuio[glossary.section.lines.stopOrder.symmetric]	대칭 경로
+K45::XTM.vuio[glossary.section.lines.stopOrder.symmetric]	대칭 노선
 K45::XTM.vuio[glossary.section.lines.stopOrder.opposite]	반대 플랫폼
 K45::XTM.vuio[glossary.section.map.linear.switch]	바닐라에서 전환
 K45::XTM.vuio[glossary.section.map.linear.whiteBg]	흰색 배경
-K45::XTM.vuio[glossary.section.map.linear.halfTrip]	반여행 모드
+K45::XTM.vuio[glossary.section.map.linear.halfTrip]	절반 운행 모드
 K45::XTM.vuio[glossary.section.map.stops.names]	정류장 이름 및 건물
 K45::XTM.vuio[glossary.section.map.stops.distances]	거리
 K45::XTM.vuio[glossary.section.map.stops.districts]	지구 경계
 K45::XTM.vuio[glossary.section.map.stops.outside]	외부 연결
-K45::XTM.vuio[glossary.section.map.interchanges.connected]	연결된 선
-K45::XTM.vuio[glossary.section.map.interchanges.select]	연결된 경로 선택
-K45::XTM.vuio[glossary.section.map.vehicles.live]	실제 차량 위치
+K45::XTM.vuio[glossary.section.map.interchanges.connected]	연결된 노선
+K45::XTM.vuio[glossary.section.map.interchanges.select]	연결된 노선 선택
+K45::XTM.vuio[glossary.section.map.vehicles.live]	실시간 차량 위치
 K45::XTM.vuio[glossary.section.map.vehicles.nextArrival]	다음 도착 데이터
-K45::XTM.vuio[glossary.section.map.vehicles.odometer]	주행거리계 및 유지보수
-K45::XTM.vuio[glossary.section.map.advanced.demand]	대기 및 로드된 수요
-K45::XTM.vuio[glossary.section.map.advanced.lap]	전체 랩 추정치
+K45::XTM.vuio[glossary.section.map.vehicles.odometer]	주행 거리계 및 정비
+K45::XTM.vuio[glossary.section.map.advanced.demand]	대기 및 탑재 수요
+K45::XTM.vuio[glossary.section.map.advanced.lap]	왕복 예상 시간
 K45::XTM.vuio[glossary.section.map.advanced.avgOccupancy]	평균 점유율
-K45::XTM.vuio[glossary.section.statistics.occupancy.concepts]	점유 대 플랫폼 혼잡
+K45::XTM.vuio[glossary.section.statistics.occupancy.concepts]	점유율 대 플랫폼 혼잡도
 K45::XTM.vuio[glossary.section.statistics.occupancy.howCalculated]	점유율 계산 방법
 K45::XTM.vuio[glossary.section.statistics.occupancy.mapDisplay]	지도 표시 모드
-K45::XTM.vuio[glossary.section.statistics.occupancy.segmentDetails]	세그먼트 세부정보
+K45::XTM.vuio[glossary.section.statistics.occupancy.segmentDetails]	구간 상세 정보
 K45::XTM.vuio[glossary.section.statistics.occupancy.cityReports]	도시 보고서
-K45::XTM.vuio[glossary.section.statistics.occupancy.listing]	상장 통합
+K45::XTM.vuio[glossary.section.statistics.occupancy.listing]	노선 목록 연동
 K45::XTM.vuio[glossary.section.groups.fareBasics.create]	그룹 생성 및 삭제
-K45::XTM.vuio[glossary.section.groups.fareBasics.default]	기본요금 및 자유여행
+K45::XTM.vuio[glossary.section.groups.fareBasics.default]	기본 요금 및 무료 이용
 K45::XTM.vuio[glossary.section.groups.fareTime.exceptions]	시간 예외
 K45::XTM.vuio[glossary.section.groups.fareTime.preview]	요금표 미리보기
-K45::XTM.vuio[glossary.section.groups.fareMembership.assign]	라인 할당
+K45::XTM.vuio[glossary.section.groups.fareMembership.assign]	노선 할당
 K45::XTM.vuio[glossary.section.groups.fareMembership.shared]	공유 변경 경고
 K45::XTM.vuio[glossary.section.groups.modelBasics.scope]	운송 유형 및 화물 범위
 K45::XTM.vuio[glossary.section.groups.modelBasics.crud]	생성, 이름 바꾸기, 삭제
 K45::XTM.vuio[glossary.section.groups.compositions.primary]	기본 및 보조 차량
 K45::XTM.vuio[glossary.section.groups.compositions.duplicates]	중복 방지 및 제한
-K45::XTM.vuio[glossary.section.groups.modelMembership.assign]	라인에서 또는 대량으로 할당
+K45::XTM.vuio[glossary.section.groups.modelMembership.assign]	노선에서 또는 일괄 할당
 K45::XTM.vuio[glossary.section.groups.incompatibilities.external]	외부 정책과 모델 충돌
 K45::XTM.vuio[glossary.section.appearance.library.city]	도시 팔레트
 K45::XTM.vuio[glossary.section.appearance.library.default]	기본 라이브러리
 K45::XTM.vuio[glossary.section.appearance.library.import]	.hex 파일 가져오기
-K45::XTM.vuio[glossary.section.appearance.library.editor]	편집자 모드 액세스
+K45::XTM.vuio[glossary.section.appearance.library.editor]	에디터 모드 접근
 K45::XTM.vuio[glossary.section.appearance.editing.colors]	색상 추가 및 재정렬
 K45::XTM.vuio[glossary.section.appearance.editing.clipboard]	복사, 붙여넣기, 바꾸기, 추가
-K45::XTM.vuio[glossary.section.appearance.autoColor.assign]	운송 유형별로 팔레트 할당
+K45::XTM.vuio[glossary.section.appearance.autoColor.assign]	교통수단별 팔레트 할당
 K45::XTM.vuio[glossary.section.appearance.autoColor.indexing]	숫자 기반 인덱싱
-K45::XTM.vuio[glossary.section.appearance.we.availability]	유효성
-K45::XTM.vuio[glossary.section.appearance.we.steps]	걸음 수 및 목적지 정류장
+K45::XTM.vuio[glossary.section.appearance.we.availability]	사용 가능 여부
+K45::XTM.vuio[glossary.section.appearance.we.steps]	단계 및 목적지 정류장
 K45::XTM.vuio[glossary.section.appearance.we.keyframes]	동적 및 정적 키프레임
 K45::XTM.vuio[glossary.section.appearance.we.extras]	접두사, 접미사 및 클립보드
-K45::XTM.vuio[glossary.imagePreview.title]	영상
+K45::XTM.vuio[glossary.imagePreview.title]	이미지
 K45::XTM.vuio[glossary.imagePreview.tooltip]	전체 이미지를 보려면 클릭하세요.
-
 K45::XTM.vuio[whatsNew.title]	Extended Transport Manager {version}에 오신 것을 환영합니다
 K45::XTM.vuio[whatsNew.ok]	확인
 K45::XTM.vuio[whatsNew.readLater]	나중에 읽기
 K45::XTM.vuio[whatsNew.showOnFuture]	새 버전 첫 실행 시 새 소식 모달 표시
 ::GAlertModals	알림 모달
 ::LShowWhatsNewOnNewVersion	새 버전 첫 실행 시 새 소식 모달 표시
-::DShowWhatsNewOnNewVersion	활성화하면 이 MOD를 설치하거나 업데이트한 후 도시 또는 에디터에 들어갈 때 새 소식 대화 상자가 한 번 열립니다. 비활성화하면 이후 버전에서 자동으로 표시되지 않습니다.
+::DShowWhatsNewOnNewVersion	활성화하면 이 모드를 설치하거나 업데이트한 후 도시 또는 에디터에 들어갈 때 새 소식 대화 상자가 한 번 열립니다. 비활성화하면 이후 버전에서 자동으로 표시되지 않습니다.

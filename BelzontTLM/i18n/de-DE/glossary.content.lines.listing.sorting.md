@@ -1,26 +1,26 @@
 ---
 key: K45::XTM.vuio[glossary.content.lines.listing.sorting]
 ---
-## Schlüssel sortieren
+## Sortierschlüssel
 
-Öffnen Sie **Linien sortieren**, um die interne Liniennummer, das Linienkürzel, die Linienlänge, die historische Nutzung, Passagiere oder Fracht pro Monat oder den Planungsstatus auszuwählen.
+Öffnen Sie **Linien sortieren**, um die interne Liniennummer, das Linienkürzel, die Linienlänge, die historische Nutzung, Fahrgäste oder Fracht pro Monat oder den Planungsstatus auszuwählen.
 
-![Menü „Sortierlinien“ mit jeder Sortiertaste und dem Richtungspfeil öffnen](coui://xtm.k45/UI/images/xtm-listing-sort-menu.jpg)
+![Menü „Linien sortieren“ mit jedem Sortierschlüssel und dem Richtungspfeil](coui://xtm.k45/UI/images/xtm-listing-sort-menu.jpg)
 
-Der Standardwert ist die interne Leitungsnummer mit kleineren Nummern zuerst.
+Der Standardwert ist die interne Liniennummer mit kleineren Nummern zuerst.
 
-**Zeilenakronym** verwendet eine natürliche Textreihenfolge ohne Berücksichtigung der Groß- und Kleinschreibung. Wenn eine Zeile kein Akronym hat, wird ihre interne Nummer als sortierbare Kennung verwendet.
+**Linienkürzel** verwendet eine natürliche Textreihenfolge ohne Berücksichtigung der Groß- und Kleinschreibung. Wenn eine Linie kein Kürzel hat, wird ihre interne Nummer als sortierbare Kennung verwendet.
 
-**Leitungsnutzung** verwendet die höchste nicht veraltete historische Auslastung, die auf der gesamten Strecke aufgezeichnet wurde. Seine Hauptrichtung stellt die am stärksten frequentierten Linien an die erste Stelle.
+**Linienauslastung** verwendet die höchste nicht veraltete historische Belegung, die auf der gesamten Linie aufgezeichnet wurde. Seine Hauptrichtung stellt die am stärksten frequentierten Linien an die erste Stelle.
 
-**Passagiere/Fracht pro Monat** beginnt ebenfalls mit dem höchsten Wert zuerst. Passagier- und Frachtwerte verbleiben weiterhin in ihren separaten Transportgruppen.
+**Fahrgäste/Fracht pro Monat** beginnt ebenfalls mit dem höchsten Wert zuerst. Fahrgast- und Frachtwerte bleiben weiterhin in ihren separaten Transportgruppen.
 
 **Planungsstatus** beginnt mit Tag und Nacht, dann nur Tag, nur Nacht und deaktiviert.
 
 ## Richtung und Gruppierung
 
-Wenn Sie eine andere Taste auswählen, wird die primäre Richtung dieser Taste übernommen. Durch erneutes Auswählen derselben Taste wird der Vorgang umgekehrt. Der Pfeil gibt also die aktuelle Richtung an, aber nicht jede Taste beginnt beim kleinsten Zahlenwert: Nutzung und Passagier-/Frachtsortierung beginnen bewusst beim höchsten Wert.
+Wenn Sie einen anderen Schlüssel auswählen, wird die primäre Richtung dieses Schlüssels übernommen. Durch erneutes Auswählen desselben Schlüssels wird die Reihenfolge umgekehrt. Der Pfeil gibt also die aktuelle Richtung an, aber nicht jeder Schlüssel beginnt beim kleinsten Zahlenwert: Nutzung und Fahrgast-/Frachtsortierung beginnen bewusst beim höchsten Wert.
 
-Die Transportgruppierung bleibt immer erhalten. Sortieren von Nachbestellungskarten in jedem Bus-, Straßenbahn-, Zug-, Schiffs- oder anderen Verkehrsabschnitt; Es entsteht kein einheitliches stadtweites Ranking.
+Die Transportgruppierung bleibt immer erhalten. Die Sortierung ordnet Karten innerhalb jedes Bus-, Straßenbahn-, Zug-, Schiffs- oder anderen Verkehrsabschnitts neu; es entsteht kein einheitliches stadtweites Ranking.
 
-Wenn sich Live-Routendaten nach der Sortierung ändern, wählen Sie den Sortierschlüssel erneut aus, wenn Sie die genaue Reihenfolge aktualisieren müssen.
+Wenn sich Live-Liniendaten nach der Sortierung ändern, wählen Sie den Sortierschlüssel erneut aus, wenn Sie die genaue Reihenfolge aktualisieren müssen.

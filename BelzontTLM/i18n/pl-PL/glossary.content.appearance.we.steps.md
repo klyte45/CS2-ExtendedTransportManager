@@ -1,14 +1,14 @@
 ---
 key: K45::XTM.vuio[glossary.content.appearance.we.steps]
 ---
-Ślepota docelowa to sekwencja kroków na wybranej trasie. Każdy krok jest używany aż do wybranego przystanku lub do **końca linii**.
+Tablica kierunkowa to sekwencja kroków na wybranej trasie. Każdy krok jest używany do wybranego przystanku albo przez **koniec linii**.
 
-XTM wybiera pierwszy krok, którego cel jest jeszcze przed nami. Wejście na pokład przyspiesza wybór o jeden przystanek wcześniej. Ostatni etap bez celu obejmuje resztę podróży.
+XTM wybiera pierwszy krok, którego cel jest jeszcze przed pojazdem. Wsiadanie przesuwa wybór o jeden przystanek wcześniej. Ostatni krok bez celu obejmuje resztę podróży.
 
-Nowe linie zwykle otrzymują etap w połowie trasy i etap na końcu linii. Obydwa zawierają tekst miejsca docelowego lub dzielnicy, po którym następuje numer trasy. **Reset do ustawień domyślnych** odbudowuje ten wzór.
+Nowe linie zwykle otrzymują krok w połowie trasy i krok na końcu linii. Oba zawierają tekst miejsca docelowego lub dzielnicy, a potem numer trasy. **Przywróć ustawienia domyślne** odbudowuje ten wzorzec.
 
-Dodawaj, edytuj, zmieniaj kolejność lub usuwaj kroki; przynajmniej jeden musi pozostać. Zapisanie sortuje kroki docelowe na trasie i umieszcza koniec linii na końcu.
+Dodawaj, edytuj, zmieniaj kolejność lub usuwaj kroki; musi pozostać co najmniej jeden. Zapisanie sortuje kroki docelowe wzdłuż trasy i umieszcza koniec linii na końcu.
 
-Zmiana **pierwszego przystanku** trasy powoduje zmianę numeracji granic. Nazwy miejsc docelowych na końcu linii są rozpoznawane od pierwszego bieżącego przystanku na trasie.
+Zmiana **pierwszego przystanku** trasy powoduje zmianę numeracji granic. Nazwy miejsc docelowych na końcu linii są rozpoznawane od bieżącego pierwszego przystanku na trasie.
 
-![Lista kroków docelowych rolet niestandardowych](coui://xtm.k45/UI/images/xtm-we-blinds-list.jpg)
+![Lista kroków docelowych własnych tablic kierunkowych](coui://xtm.k45/UI/images/xtm-we-blinds-list.jpg)

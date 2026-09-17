@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.groups.fareMembership.shared]
 ---
-Per una linea gestita, il **Prezzo del biglietto** mostra il nome del gruppo tariffario, la tariffa attualmente effettiva e il numero di linee interessate dalle modifiche condivise. La descrizione comando elenca gli identificatori e i nomi dei membri, abbreviando i gruppi di grandi dimensioni a cinque nomi più un conteggio in eccesso.
+Per una linea gestita, **Prezzo del biglietto** mostra il nome del gruppo tariffario, la tariffa attualmente effettiva e il numero di linee interessate dalle modifiche condivise. Il tooltip elenca identificatori e nomi dei membri, abbreviando i gruppi grandi a cinque nomi più un conteggio in eccesso.
 
-Il normale dispositivo di scorrimento per riga è sostituito da questo riepilogo. Utilizza il pulsante a forma di ingranaggio per modificare il gruppo, rimuovere questa linea o spostarla altrove.
+Il normale cursore per linea è sostituito da questo riepilogo. Usa il pulsante a ingranaggio per modificare il gruppo, rimuovere questa linea o spostarla altrove.
 
-La modifica della tariffa predefinita o delle eccezioni di un gruppo interessa tutti i membri. Le modifiche all'abbonamento e alla tariffa vengono salvate automaticamente; non è presente alcuna finestra di dialogo di conferma o pulsante Salva separato. Esamina il conteggio, i membri e la pianificazione interessati prima della modifica.
+Modificare la tariffa predefinita o le eccezioni di un gruppo interessa tutti i membri. Le modifiche di appartenenza e tariffa vengono salvate automaticamente; non c'è una finestra di conferma né un pulsante Salva separato. Controlla conteggio, membri e pianificazione interessati prima di modificare.
 
-Gli intervalli di eccezioni non validi o sovrapposti bloccano l'aggiornamento dell'intero gruppo finché non vengono corretti.
+Intervalli di eccezione non validi o sovrapposti bloccano l'aggiornamento dell'intero gruppo finché non vengono corretti.
 
 ![Sezione Prezzo biglietto gestito e conteggio delle linee interessate](coui://xtm.k45/UI/images/xtm-sip-route-sections.jpg)

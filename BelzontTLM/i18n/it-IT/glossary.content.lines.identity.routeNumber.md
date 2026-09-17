@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.lines.identity.routeNumber]
 ---
-Il **numero di percorso interno** è il numero numerico modificabile del percorso. È separato dal nome del percorso, dall'identificatore di visualizzazione opzionale e dall'entità di simulazione stessa.
+Il **numero interno della linea** è il numero numerico modificabile della linea. È separato dal nome della linea, dall'identificatore visualizzato opzionale e dall'entità di simulazione stessa.
 
-Modificalo selezionando l'identificatore su una scheda di elenco XTM e modificando il **Numero di linea interna** o nella sezione **Dati di linea** del percorso selezionato. Il valore viene salvato quando il campo perde il focus. XTM non richiede che i numeri di percorso siano univoci o positivi.
+Modificalo selezionando l'identificatore su una scheda dell'elenco XTM e cambiando il **Numero interno della linea**, oppure nella sezione **Dati della linea** della linea selezionata. Il valore viene salvato quando il campo perde il focus. XTM non richiede che i numeri di linea siano univoci o positivi.
 
-## Cosa utilizza questo numero
+## Cosa usa questo numero
 
-Quando non è impostato alcun identificatore di visualizzazione, il numero interno viene mostrato nei nomi generati e negli scudi XTM. L'impostazione di un identificatore di visualizzazione modifica il testo visibile ma non sostituisce il numero interno.
+Quando non è impostato alcun identificatore visualizzato, il numero interno viene mostrato nei nomi generati e negli scudi XTM. Impostare un identificatore visualizzato cambia il testo visibile ma non sostituisce il numero interno.
 
-L'ordinamento numerico e la tavolozza dei colori automatica continuano a utilizzare il numero interno. Con una tavolozza assegnata, il percorso 1 utilizza il primo colore, il percorso 2 il secondo e così via, riprendendo a girare quando il numero del percorso supera la lunghezza della tavolozza. Cambiando il numero si può quindi cambiare il colore di un percorso controllato da tavolozza; i percorsi a colore fisso mantengono il colore scelto.
+L'ordinamento numerico e i colori automatici della tavolozza continuano a usare il numero interno. Con una tavolozza assegnata, la linea 1 usa il primo colore, la linea 2 il secondo e così via, ripartendo quando il numero supera la lunghezza della tavolozza. Cambiare il numero può quindi cambiare il colore di una linea controllata dalla tavolozza; le linee a colore fisso mantengono il colore scelto.

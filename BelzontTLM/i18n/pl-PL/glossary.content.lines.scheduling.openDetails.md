@@ -3,22 +3,22 @@ key: K45::XTM.vuio[glossary.content.lines.scheduling.openDetails]
 ---
 ## Otwieranie trasy
 
-Wybierz opcję **Szczegóły** na karcie ogłoszenia, aby wybrać tę trasę i otworzyć panel wybranych informacji. Pozostała część karty nie jest ogólnym celem selekcji: jej nazwa, identyfikator, tarcza i pasek harmonogramu podlegają własnym zmianom.
+Wybierz **Szczegóły** na karcie listy, aby zaznaczyć tę trasę i otworzyć panel informacji o zaznaczeniu. Pozostała część karty nie jest ogólnym celem zaznaczenia: nazwa, identyfikator, tarcza i pasek harmonogramu mają własne akcje.
 
-Szczegóły wybierają trasę poprzez kontrolę transportu w grze. Lista nie skupia wyraźnie kamery światowej.
+Szczegóły wybierają trasę poprzez kontrolę transportu w grze. Lista nie skupia wyraźnie kamery świata.
 
 ## Dostępne narzędzia tras
 
-W przypadku obsługiwanej linii transportowej panel wybranych informacji może wyświetlać ulepszoną mapę liniową XTM, elementy sterujące kolorami i paletami, elementy sterujące biletami lub grupami taryf, elementy sterujące pojazdami lub grupami modeli oraz sekcję **Dane linii**. Dane linii obejmują numer wewnętrzny, identyfikator wyświetlacza, zaawansowane informacje o zajętości i nawigację konserwacyjną.
+Dla obsługiwanej linii transportowej panel informacji o zaznaczeniu może pokazywać ulepszoną mapę liniową XTM, sterowanie kolorami i paletami, bilety lub grupy taryfowe, pojazdy lub grupy modeli oraz sekcję **Dane linii**. Dane linii obejmują numer wewnętrzny, identyfikator wyświetlany, zaawansowane informacje o obłożeniu i nawigację konserwacyjną.
 
-Elementy sterujące funkcją Write Everywhere pojawiają się tylko wtedy, gdy ten mod jest dostępny.
+Sterowanie Write Everywhere pojawia się tylko, gdy ten mod jest dostępny.
 
-![Trasa otwarta ze szczegółów, pokazująca sekcje panelu informacyjnego XTM i ulepszoną mapę liniową](coui://xtm.k45/UI/images/xtm-route-tools.jpg)
+![Trasa otwarta ze szczegółów, z sekcjami panelu XTM i ulepszoną mapą liniową](coui://xtm.k45/UI/images/xtm-route-tools.jpg)
 
 ## Nawigacja z mapy
 
-Wybierz osłonę trasy nad mapą liniową, aby powrócić do zaznaczenia trasy. Osłony linii połączonej przełączają panel wybranych informacji na tę trasę.
+Wybierz tarczę trasy nad mapą liniową, aby wrócić do zaznaczenia trasy. Tarcze linii połączonej przełączają panel na tę trasę.
 
-Wybranie przystanku lub pojazdu na mapie liniowej również skupia ten obiekt na świecie. Wynik wiersza raportu o zajętości otwiera trasę, podczas gdy wynik segmentu otwiera i skupia przystanek źródłowy segmentu.
+Wybranie przystanku lub pojazdu na mapie liniowej też skupia ten obiekt w świecie. Wiersz raportu o obłożeniu otwiera trasę, a wynik odcinka otwiera i skupia przystanek źródłowy odcinka.
 
-XTM podąża jednocześnie za jednym wybranym obiektem i jedną powiązaną trasą. Wybranie innej trasy, przystanku lub pojazdu zastępuje bieżący wybór.
+XTM podąża jednocześnie za jednym zaznaczonym obiektem i jedną powiązaną trasą. Wybranie innej trasy, przystanku lub pojazdu zastępuje bieżący wybór.

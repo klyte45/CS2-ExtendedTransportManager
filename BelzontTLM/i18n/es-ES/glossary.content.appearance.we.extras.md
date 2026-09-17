@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.appearance.we.extras]
 ---
-Los fotogramas clave generados pueden agregar **Prefijo** y **Sufijo** opcionales alrededor de su texto. En su lugar, los fotogramas clave de texto estático utilizan un campo de texto fijo.
+Los fotogramas clave generados pueden añadir un **Prefijo** y un **Sufijo** opcionales alrededor del texto. Los fotogramas clave de texto estático usan en su lugar un único campo de texto fijo.
 
-**Copiar al portapapeles** almacena la configuración ciega completa de la ruta dentro de XTM para la sesión de UI actual. Este no es el portapapeles del sistema operativo y no persiste entre sesiones.
+**Copiar al portapapeles** guarda la configuración completa de persianas de la ruta dentro de XTM para la sesión de IU actual. No es el portapapeles del sistema operativo y no se conserva entre sesiones.
 
-**Borrar todo y pegar del portapapeles** reemplaza cada paso de la ruta abierta. Las paradas de destino se reasignan según el progreso relativo a lo largo de la nueva ruta, mientras que el final de la línea sigue siendo el final de la línea. Pegar está deshabilitado hasta que se haya copiado algo.
+**Borrar todo y pegar desde el portapapeles** sustituye todos los pasos de la ruta abierta. Las paradas de destino se reasignan según el progreso relativo a lo largo de la nueva ruta, y el final de línea sigue siendo final de línea. Pegar está desactivado hasta que se haya copiado algo.
 
-**Restablecer los valores predeterminados** descarta la configuración actual y restaura los pasos generados a mitad de ruta y al final de la línea para esta ruta.
+**Restablecer valores predeterminados** descarta la configuración actual y restaura los pasos generados a mitad de ruta y al final de línea para esta ruta.
 
-![Restablecer, pegar y copiar acciones ciegas](coui://xtm.k45/UI/images/xtm-we-clipboard-actions.jpg)
+![Acciones de restablecer, pegar y copiar persianas](coui://xtm.k45/UI/images/xtm-we-clipboard-actions.jpg)

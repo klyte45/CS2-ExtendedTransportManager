@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.statistics.occupancy.segmentDetails]
 ---
-Habilite un modo de ocupación de segmento en el mapa lineal XTM, luego seleccione el porcentaje entre dos paradas.
+Activa un modo de ocupación de segmento en el mapa lineal XTM y selecciona el porcentaje entre dos paradas.
 
-El panel arrastrable identifica la ruta, la parada de salida y la siguiente parada. Su gráfico contiene un punto por cada período de cuatro horas. Un período obsoleto se convierte en una brecha en lugar de un punto cero, y el valor debajo del gráfico es el promedio simple de todos los períodos no obsoletos.
+El panel arrastrable identifica la ruta, la parada de salida y la siguiente. Su gráfico contiene un punto por cada franja de cuatro horas. Una franja obsoleta se convierte en un hueco en lugar de un punto cero, y el valor bajo el gráfico es la media simple de todas las franjas no obsoletas.
 
-Utilice el gráfico para ver si la alta ocupación se limita a una parte del día o continúa durante varios períodos. Inspeccione la dirección opuesta por separado porque su historial pertenece a otro punto de partida.
+Usa el gráfico para ver si la ocupación alta se limita a una parte del día o continúa en varias franjas. Inspecciona la dirección opuesta por separado porque su historial pertenece a otro punto de salida.
 
-Al elegir **Ninguno**, seleccionar otra ruta o usar el botón cerrar, se cierra el panel. El panel muestra sólo porcentajes, no carga bruta, capacidad ni recuento de muestras.
+Elegir **Ninguno**, seleccionar otra ruta o usar el botón de cerrar cierra el panel. El panel solo muestra porcentajes, no carga bruta, capacidad ni número de muestras.
 
-![Detalle de ocupación de segmento para un segmento dirigido, mostrando su gráfico de seis períodos y el promedio diario](coui://xtm.k45/UI/images/xtm-linear-map-segment-detail.jpg)
+![Detalle de ocupación de segmento para un segmento dirigido, con su gráfico de seis franjas y media diaria](coui://xtm.k45/UI/images/xtm-linear-map-segment-detail.jpg)

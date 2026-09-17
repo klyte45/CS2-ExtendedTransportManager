@@ -1,26 +1,26 @@
 key	it-IT
 K45::XTM.vuio[autoColorDisabled]	--Colore automatico disattivato--
-K45::XTM.vuio[cancelBtn]	Cancellare
+K45::XTM.vuio[cancelBtn]	Annulla
 K45::XTM.vuio[cityPalettesLibrary.title]	Tavolozze disponibili
 K45::XTM.vuio[lineMap.noDistrict]	<Senza distretto>
 K45::XTM.vuio[lineStationDetail.nextVehicleInformation]	Informazioni sul veicolo successivo
 K45::XTM.vuio[lineStationDetail.noNextVehicleData]	La linea non ha veicoli!
-K45::XTM.vuio[lineStationDetail.seeInverseStop]	Vedi stop inverso
+K45::XTM.vuio[lineStationDetail.seeInverseStop]	Vedi fermata inversa
 K45::XTM.vuio[lineStationDetail.selectBuilding]	Seleziona edificio
-K45::XTM.vuio[lineStationDetail.alreadyFirstStop]	È già la prima tappa!
+K45::XTM.vuio[lineStationDetail.alreadyFirstStop]	È già la prima fermata!
 K45::XTM.vuio[lineStationDetail.setAsFirstStop]	Imposta come prima fermata della linea
 K45::XTM.vuio[lineStationDetail.nextVehicleData]	Veicolo successivo:
 K45::XTM.vuio[lineStationDetail.buildingLbl]	Edificio principale: {building}
 K45::XTM.vuio[lineStationDetail.nextVehicleIncoming]	In arrivo!
 K45::XTM.vuio[lineStationDetail.nextVehicleStopsRemaning]	{stops} fermate
-K45::XTM.vuio[lineViewer.colossalNationFmt]	Nazione colossale: {city}
-K45::XTM.vuio[lineViewer.dataAverageStopWaiting]	La media interrompe l'occupazione
+K45::XTM.vuio[lineViewer.colossalNationFmt]	Colossal Nation: {city}
+K45::XTM.vuio[lineViewer.dataAverageStopWaiting]	Occupazione media delle fermate
 K45::XTM.vuio[lineViewer.dataAverageVehicleOccupance]	Occupazione media del veicolo
 K45::XTM.vuio[lineViewer.dataNextMaintenanceValueFmt]	{distance} da percorrere
-K45::XTM.vuio[lineViewer.dataNextVehicleToBeMaintained]	Il prossimo veicolo sarà ritirato per manutenzione
-K45::XTM.vuio[lineViewer.dataNoNextMaintenance]	Non è prevista la manutenzione dei veicoli
+K45::XTM.vuio[lineViewer.dataNextVehicleToBeMaintained]	Prossimo veicolo da ritirare per manutenzione
+K45::XTM.vuio[lineViewer.dataNoNextMaintenance]	Nessun veicolo previsto in manutenzione
 K45::XTM.vuio[lineViewer.formatMinutes]	{minutes} min.
-K45::XTM.vuio[lineViewer.lineData]	Dati di linea
+K45::XTM.vuio[lineViewer.lineData]	Dati della linea
 K45::XTM.vuio[lineViewer.maintenanceEach]	Intervallo di manutenzione
 K45::XTM.vuio[lineViewer.odometer]	Odometro
 K45::XTM.vuio[lineViewer.showDistancesLbl]	Mostra le distanze tra le stazioni
@@ -28,16 +28,16 @@ K45::XTM.vuio[lineViewer.showDistrictsLbl]	Mostra i confini del distretto
 K45::XTM.vuio[lineViewer.showHalfTripIfSimmetric]	Mostra metà viaggio se la linea è simmetrica (disabilitato se vengono visualizzati i veicoli)
 K45::XTM.vuio[lineViewer.showIntegrationsLbl]	Mostra integrazioni di linea
 K45::XTM.vuio[lineViewer.showVehiclesLbl]	Mostra veicoli
-K45::XTM.vuio[lineViewer.stopData]	Interrompi informazioni
+K45::XTM.vuio[lineViewer.stopData]	Info fermata
 K45::XTM.vuio[lineViewer.useWhiteBackgroundLbl]	Visualizza su sfondo bianco
 K45::XTM.vuio[lineViewer.vehicleData]	Informazioni sul veicolo
 K45::XTM.vuio[lineViewer.dataTotalPassengersWaiting]	Passeggeri in attesa in tutte le stazioni
 K45::XTM.vuio[lineViewer.dataTotalPassengersLoaded]	Passeggeri nei veicoli
 K45::XTM.vuio[lineViewer.dataTotalCargoWaiting]	Merci immagazzinate nelle stazioni
-K45::XTM.vuio[lineViewer.dataTotalCargoLoaded]	Carico caricato sui veicoli
+K45::XTM.vuio[lineViewer.dataTotalCargoLoaded]	Merci caricate sui veicoli
 K45::XTM.vuio[lineViewer.dataLineFullLapAverageTime]	Tempo previsto di andata e ritorno
-K45::XTM.vuio[lineViewerEditor.lineFixedColor]	Colore della linea fisso
-K45::XTM.vuio[loadBtn]	Carico
+K45::XTM.vuio[lineViewerEditor.lineFixedColor]	Colore fisso della linea
+K45::XTM.vuio[loadBtn]	Carica
 K45::XTM.vuio[paletteEditor.addColor]	Aggiungi colore
 K45::XTM.vuio[paletteEditor.addNewPalette]	Aggiungi tavolozza
 K45::XTM.vuio[paletteEditor.deletePalette]	Elimina tavolozza
@@ -45,10 +45,10 @@ K45::XTM.vuio[paletteEditor.importPalette]	Importa tavolozza
 K45::XTM.vuio[paletteEditor.noPalettes]	Nessuna tavolozza!
 K45::XTM.vuio[paletteEditor.noPaletteSelected]	Nessuna tavolozza selezionata
 K45::XTM.vuio[paletteEditor.saveChanges]	Salva modifiche
-K45::XTM.vuio[paletteEditor.renamePalette]	Rinominare la tavolozza
+K45::XTM.vuio[paletteEditor.renamePalette]	Rinomina tavolozza
 K45::XTM.vuio[paletteEditor.addPalette.title]	Nuova tavolozza
 K45::XTM.vuio[paletteEditor.addPalette.prompt]	Immettere il nome per la nuova tavolozza
-K45::XTM.vuio[paletteEditor.rename.title]	Rinominare la tavolozza
+K45::XTM.vuio[paletteEditor.rename.title]	Rinomina tavolozza
 K45::XTM.vuio[paletteEditor.rename.prompt]	Immettere un nuovo nome per la tavolozza
 K45::XTM.vuio[paletteEditor.delete.title]	Elimina tavolozza
 K45::XTM.vuio[paletteEditor.delete.message]	Sei sicuro di voler eliminare la tavolozza "{palette}"? Questa azione non può essere annullata.
@@ -57,53 +57,53 @@ K45::XTM.vuio[paletteEditor.import.prompt]	Seleziona un file .hex da importare. 
 K45::XTM.vuio[paletteEditor.import.libraryBookmark]	Libreria predefinita
 K45::XTM.vuio[paletteEditor.import.bookmarksTitle]	Impostazioni predefinite XTM
 K45::XTM.vuio[paletteEditor.shuffleColors]	Mescola i colori
-K45::XTM.vuio[palettesSettings.cargoModalsTitle]	Modalità di carico
-K45::XTM.vuio[palettesSettings.modalSettings]	Modalità passeggeri
-K45::XTM.vuio[palettesSettings.title]	Impostazioni modali per la tavolozza
+K45::XTM.vuio[palettesSettings.cargoModalsTitle]	Modali merci
+K45::XTM.vuio[palettesSettings.modalSettings]	Modali passeggeri
+K45::XTM.vuio[palettesSettings.title]	Impostazioni tavolozza per modale
 K45::XTM.vuio[saveBtn]	Salva
 K45::XTM.vuio[seeXtmMap]	Vedi la mappa XTM
 K45::XTM.vuio[weIntegrationBlinds.addKeyframe]	Aggiungi fotogramma chiave
-K45::XTM.vuio[weIntegrationBlinds.addStep]	Aggiungi passaggio
-K45::XTM.vuio[weIntegrationBlinds.cancel]	Cancellare
+K45::XTM.vuio[weIntegrationBlinds.addStep]	Aggiungi passo
+K45::XTM.vuio[weIntegrationBlinds.cancel]	Annulla
 K45::XTM.vuio[weIntegrationBlinds.copyToClipboard]	Copia negli appunti
-K45::XTM.vuio[weIntegrationBlinds.editStep]	Modificare
+K45::XTM.vuio[weIntegrationBlinds.editStep]	Modifica
 K45::XTM.vuio[weIntegrationBlinds.fixedStringShort]	Testo fisso
 K45::XTM.vuio[weIntegrationBlinds.framesLblShort]	Durata (fotogrammi)
-K45::XTM.vuio[weIntegrationBlinds.framesNumberFmt]	mostrato durante {frames} fotogrammi
+K45::XTM.vuio[weIntegrationBlinds.framesNumberFmt]	visualizzato per {frames} fotogrammi
 K45::XTM.vuio[weIntegrationBlinds.keyframesTitle]	Fotogrammi chiave
 K45::XTM.vuio[weIntegrationBlinds.pasteFromClipboard]	Cancella tutto e incolla dagli appunti
 K45::XTM.vuio[weIntegrationBlinds.prefixShort]	Prefisso
-K45::XTM.vuio[weIntegrationBlinds.removeStep]	Rimuovere
+K45::XTM.vuio[weIntegrationBlinds.removeStep]	Rimuovi
 K45::XTM.vuio[weIntegrationBlinds.sampleFormat]	Esempio statico: "{sampleValue}" ({sampleType}) - Fotogrammi chiave totali: {keyframeCount}
 K45::XTM.vuio[weIntegrationBlinds.saveStep]	Salva passo
-K45::XTM.vuio[weIntegrationBlinds.staticKeyframeIdx]	Fotogramma chiave da utilizzare come tenda statica
+K45::XTM.vuio[weIntegrationBlinds.staticKeyframeIdx]	Fotogramma chiave da usare come cartello statico
 K45::XTM.vuio[weIntegrationBlinds.suffixShort]	Suffisso
-K45::XTM.vuio[weIntegrationBlinds.theEndOfLine]	<Fine della riga>
-K45::XTM.vuio[weIntegrationBlinds.title]	Scrivi ovunque: tende personalizzate
-K45::XTM.vuio[weIntegrationBlinds.useUntilStop]	Utilizzare fino all'arresto
-K45::XTM.vuio[weIntegrationBlinds.deleteStep]	Elimina passaggio
-K45::XTM.vuio[weIntegrationBlinds.moveDown]	Spostati giù
-K45::XTM.vuio[weIntegrationBlinds.moveUp]	Vai su
+K45::XTM.vuio[weIntegrationBlinds.theEndOfLine]	<Fine della linea>
+K45::XTM.vuio[weIntegrationBlinds.title]	Write Everywhere - Cartelli personalizzati
+K45::XTM.vuio[weIntegrationBlinds.useUntilStop]	Usa fino alla fermata
+K45::XTM.vuio[weIntegrationBlinds.deleteStep]	Elimina passo
+K45::XTM.vuio[weIntegrationBlinds.moveDown]	Sposta giù
+K45::XTM.vuio[weIntegrationBlinds.moveUp]	Sposta su
 K45::XTM.vuio[weIntegrationBlinds.resetDefaults]	Ripristina le impostazioni predefinite
-K45::XTM.vuio[weIntegrationBlinds.useUntil]	Utilizzare fino al: {stationName}
+K45::XTM.vuio[weIntegrationBlinds.useUntil]	Usa fino a: {stationName}
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.EntityName]	Fermata di destinazione del passo
-K45::XTM.vuio[weIntegrationBlinds.keyframeType.EntityNameOrDistrict]	Fermata di destinazione o quartiere o Strada
+K45::XTM.vuio[weIntegrationBlinds.keyframeType.EntityNameOrDistrict]	Fermata di destinazione, distretto o strada
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.FixedString]	Testo statico
 K45::XTM.vuio[weIntegrationBlinds.keyframeType.NextStopSimple]	Prossima fermata
-K45::XTM.vuio[weIntegrationBlinds.keyframeType.RouteName]	Nome del percorso
-K45::XTM.vuio[weIntegrationBlinds.keyframeType.RouteNumber]	Numero del percorso
-K45::XTM.vuio[lineStationDetail.waiting.cargo]	Carico immagazzinato in attesa: {quantity}
+K45::XTM.vuio[weIntegrationBlinds.keyframeType.RouteName]	Nome della linea
+K45::XTM.vuio[weIntegrationBlinds.keyframeType.RouteNumber]	Numero della linea
+K45::XTM.vuio[lineStationDetail.waiting.cargo]	Merci immagazzinate in attesa: {quantity}
 K45::XTM.vuio[lineStationDetail.waiting.passengers]	Passeggeri in attesa: {quantity}
-::TUI	interfaccia utente
-::GLineListing	Elenco delle righe
-::LUseXtmLineListingDefault	Utilizza l'elenco delle linee XTM per impostazione predefinita
-::DUseXtmLineListingDefault	Se abilitata, la panoramica dei trasporti si apre con l'elenco delle carte XTM. Quando disabilitata, si apre con la tabella Vanilla. L'attivazione/disattivazione dell'intestazione cambia comunque gli stili per la sessione corrente.
-K45::XTM.vuio[lineList.toggleXtmListing]	Elenco di linee XTM alternative
+::TUI	UI
+::GLineListing	Elenco linee
+::LUseXtmLineListingDefault	Usa elenco linee XTM per impostazione predefinita
+::DUseXtmLineListingDefault	Se abilitata, la panoramica dei trasporti si apre con l'elenco a schede XTM. Se disabilitata, si apre con la tabella vanilla. L'interruttore nell'intestazione consente comunque di cambiare stile per la sessione corrente.
+K45::XTM.vuio[lineList.toggleXtmListing]	Elenco linee XTM alternativo
 K45::XTM.vuio[lineList.showAll]	Mostra tutto
 K45::XTM.vuio[lineList.hideAll]	Nascondi tutto
 K45::XTM.vuio[lineList.passengerLines]	Linee passeggeri
-K45::XTM.vuio[lineList.cargoRoutes]	Rotte di carico
-K45::XTM.vuio[lineList.linesCurrentFilterFormat]	{LINECOUNT} righe
+K45::XTM.vuio[lineList.cargoRoutes]	Rotte merci
+K45::XTM.vuio[lineList.linesCurrentFilterFormat]	{LINECOUNT} linee
 K45::XTM.vuio[lineList.title]	Linee
 K45::XTM.vuio[lineList.filterDisabled]	Disabilitato
 K45::XTM.vuio[lineList.filterDayNight]	Giorno e notte
@@ -111,21 +111,21 @@ K45::XTM.vuio[lineList.filterDay]	Solo giorno
 K45::XTM.vuio[lineList.filterNight]	Solo notte
 K45::XTM.vuio[lineList.lineDisabled]	Linea disabilitata
 K45::XTM.vuio[lineList.sort.title]	Ordina le linee
-K45::XTM.vuio[lineList.sort.routeNumber]	Numero di riga
+K45::XTM.vuio[lineList.sort.routeNumber]	Numero di linea
 K45::XTM.vuio[lineList.sort.acronym]	Acronimo di linea
 K45::XTM.vuio[lineList.sort.length]	Lunghezza della linea
 K45::XTM.vuio[lineList.sort.usage]	Utilizzo della linea (%)
-K45::XTM.vuio[lineList.sort.cargo]	Passeggeri/Carico al mese
-K45::XTM.vuio[lineList.sort.schedule]	Stato di pianificazione
+K45::XTM.vuio[lineList.sort.cargo]	Passeggeri/Merci al mese
+K45::XTM.vuio[lineList.sort.schedule]	Stato della programmazione
 K45::XTM.vuio[lineList.openDetails]	Dettagli
 K45::XTM.vuio[lineList.editColor]	Cambia il colore della linea
 K45::XTM.vuio[lineList.restorePalette]	Ripristina il colore della tavolozza
-K45::XTM.vuio[lineList.editIdentity]	Modifica l'acronimo/numero della riga
+K45::XTM.vuio[lineList.editIdentity]	Modifica acronimo/numero della linea
 K45::XTM.vuio[lineList.edit.acronym]	Acronimo di linea
-K45::XTM.vuio[lineList.edit.internalNumber]	Numero di linea interna
+K45::XTM.vuio[lineList.edit.internalNumber]	Numero interno della linea
 K45::XTM.vuio[lineList.noMatchingLines]	Nessuna linea corrispondente
-K45::XTM.vuio[lineList.noLinesInCity]	Nessuna fila in città
-K45::XTM.vuio[lineStationDetail.crowdness]	{waiting}/{capacity} ({percent})
+K45::XTM.vuio[lineList.noLinesInCity]	Nessuna linea in città
+K45::XTM.vuio[lineStationDetail.crowdness]	{waiting} / {capacity} ({percent})
 K45::XTM.vuio[lineViewer.showPlatformCrowdnessLbl]	Mostra l'affollamento delle piattaforme
 K45::XTM.vuio[lineViewer.occupancyTooltip]	Occupazione media del veicolo tra {startHour} e {endHour}.
 K45::XTM.vuio[lineViewer.occupancyHeadingTo]	Veicoli diretti a: {to}
@@ -135,22 +135,23 @@ K45::XTM.vuio[lineViewer.segmentOccupancyMenuTitle]	Occupazione del segmento
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.none]	Nessuno
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.currentHour]	Ora attuale
 K45::XTM.vuio[lineViewer.segmentOccupancyMode.dayAverage]	Media giornaliera
-K45::XTM.vuio[lineViewer.segmentOccupancyMode.04_08]	4 ore ~ ​​8 ore
-K45::XTM.vuio[lineViewer.segmentOccupancyMode.08_12]	8 ore ~ ​​12 ore
-K45::XTM.vuio[lineViewer.segmentOccupancyMode.12_16]	12:00 ~ 16:00
-K45::XTM.vuio[lineViewer.segmentOccupancyMode.16_20]	16:00 ~ 20:00
-K45::XTM.vuio[lineViewer.segmentOccupancyMode.20_24]	20 ore ~ ​​24 ore
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.00_04]	0h ~ 4h
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.04_08]	4h ~ 8h
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.08_12]	8h ~ 12h
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.12_16]	12h ~ 16h
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.16_20]	16h ~ 20h
+K45::XTM.vuio[lineViewer.segmentOccupancyMode.20_24]	20h ~ 24h
 K45::XTM.vuio[lineViewer.occupancyDayAverageTooltip]	Occupazione media dei veicoli durante il giorno.
 K45::XTM.vuio[lineViewer.lineHistoricalOccupancy]	Occupazione storica
 K45::XTM.vuio[occupancyReport.changeMode]	Cambia modalità
-K45::XTM.vuio[occupancyReport.mode.listing]	Elenco delle righe
-K45::XTM.vuio[occupancyReport.mode.occupancyPassengers]	Rapporto sull'occupazione: passeggeri
-K45::XTM.vuio[occupancyReport.mode.occupancyCargo]	Rapporto sull'occupazione: carico
+K45::XTM.vuio[occupancyReport.mode.listing]	Elenco linee
+K45::XTM.vuio[occupancyReport.mode.occupancyPassengers]	Rapporto di occupazione: Passeggeri
+K45::XTM.vuio[occupancyReport.mode.occupancyCargo]	Rapporto di occupazione: Merci
 K45::XTM.vuio[occupancyReport.refreshData]	Aggiorna i dati
 K45::XTM.vuio[occupancyReport.dataAsOf]	Dati al {datetime}
-K45::XTM.vuio[occupancyReport.topLinesTitle]	Risultati migliori per occupazione del 30° percentile
-K45::XTM.vuio[occupancyReport.topSegmentsTitle]	Segmenti principali per occupazione
-K45::XTM.vuio[occupancyReport.columnOverall]	Complessivamente
+K45::XTM.vuio[occupancyReport.topLinesTitle]	Prime linee per occupazione al 30° percentile
+K45::XTM.vuio[occupancyReport.topSegmentsTitle]	Primi segmenti per occupazione
+K45::XTM.vuio[occupancyReport.columnOverall]	Complessivo
 K45::XTM.vuio[occupancyReport.noData]	Nessun dato
 K45::XTM.vuio[occupancyReport.loading]	Caricamento…
 K45::XTM.vuio[occupancyReport.backToOverview]	Torna alla panoramica
@@ -161,11 +162,11 @@ K45::XTM.vuio[fareGroups.groupCount]	{count} gruppi
 K45::XTM.vuio[fareGroups.listTitle]	Gruppi
 K45::XTM.vuio[fareGroups.addGroup]	Aggiungi gruppo tariffario
 K45::XTM.vuio[fareGroups.loading]	Caricamento…
-K45::XTM.vuio[fareGroups.emptyList]	Nessun gruppo tariffario ancora
+K45::XTM.vuio[fareGroups.emptyList]	Nessun gruppo tariffario
 K45::XTM.vuio[fareGroups.selectGroup]	Seleziona un gruppo tariffario
-K45::XTM.vuio[fareGroups.unnamed]	Gruppo senza nome
+K45::XTM.vuio[fareGroups.unnamed]	Gruppo tariffario senza nome
 K45::XTM.vuio[fareGroups.fareFree]	Gratuito
-K45::XTM.vuio[fareGroups.lineCount]	{count} righe
+K45::XTM.vuio[fareGroups.lineCount]	{count} linee
 K45::XTM.vuio[fareGroups.delete.tooltip]	Elimina gruppo tariffario
 K45::XTM.vuio[fareGroups.delete.title]	Elimina gruppo tariffario
 K45::XTM.vuio[fareGroups.delete.message]	Sei sicuro di voler eliminare il gruppo tariffario "{name}"?
@@ -174,14 +175,14 @@ K45::XTM.vuio[fareGroups.field.defaultFare]	Tariffa predefinita
 K45::XTM.vuio[fareGroups.exceptions.title]	Eccezioni orarie
 K45::XTM.vuio[fareGroups.exceptions.empty]	Nessuna eccezione
 K45::XTM.vuio[fareGroups.exceptions.startHour]	Inizio
-K45::XTM.vuio[fareGroups.exceptions.endHour]	FINE
+K45::XTM.vuio[fareGroups.exceptions.endHour]	Fine
 K45::XTM.vuio[fareGroups.exceptions.fare]	Tariffa
 K45::XTM.vuio[fareGroups.exceptions.remove]	Rimuovi eccezione
 K45::XTM.vuio[fareGroups.exceptions.add]	Aggiungi eccezione
 K45::XTM.vuio[fareGroups.exceptions.errorMax]	Massimo di {count} eccezioni
 K45::XTM.vuio[fareGroups.exceptions.errorOverlap]	Gli orari di eccezione non devono sovrapporsi
 K45::XTM.vuio[fareGroups.exceptions.errorInvalid]	Intervallo orario non valido
-K45::XTM.vuio[fareGroups.exceptions.saveBlocked]	Correggi gli orari delle eccezioni prima che le modifiche possano essere salvate
+K45::XTM.vuio[fareGroups.exceptions.saveBlocked]	Correggi gli orari delle eccezioni prima di poter salvare
 K45::XTM.vuio[fareGroups.linkedLines]	Linee in questo gruppo
 K45::XTM.vuio[fareGroups.linkedEmpty]	Nessuna linea collegata
 K45::XTM.vuio[fareGroups.availableLines]	Linee disponibili per il collegamento a questo gruppo
@@ -189,12 +190,12 @@ K45::XTM.vuio[fareGroups.availableEmpty]	Nessuna linea corrispondente
 K45::XTM.vuio[fareGroups.removeLine]	Rimuovi la linea dal gruppo
 K45::XTM.vuio[fareGroups.addLine]	Aggiungi linea al gruppo
 K45::XTM.vuio[fareGroups.otherGroup.unknown]	un altro gruppo
-K45::XTM.vuio[fareGroups.otherGroup.warning]	Appartiene a {group}. Aggiungendolo qui lo rimuoverai da quel gruppo.
+K45::XTM.vuio[fareGroups.otherGroup.warning]	Appartiene a {group}. Aggiungendola qui la rimuoverai da quel gruppo.
 K45::XTM.vuio[fareGroups.exceptions.summary]	La tariffa {fare}¢ verrà applicata dalle {start}:00 alle {end}:59
 K45::XTM.vuio[fareGroups.exceptions.summaryFree]	Il viaggio gratuito verrà applicato dalle {start}:00 alle {end}:59
 K45::XTM.vuio[fareGroups.filterAssigned]	Linee già assegnate a un gruppo
 K45::XTM.vuio[fareGroups.addAllFiltered]	Aggiungi tutte le linee filtrate a questo gruppo
-K45::XTM.vuio[fareGroups.removeAllLines]	Rimuovi tutte le righe da questo gruppo
+K45::XTM.vuio[fareGroups.removeAllLines]	Rimuovi tutte le linee da questo gruppo
 K45::XTM.vuio[fareGroups.ticketPrice.managedBy]	Questa linea appartiene al gruppo tariffario {name}. Tariffa attuale: <{fare}>.\nLa modifica di questa tariffa avrà effetto su <{count}> linee.
 K45::XTM.vuio[fareGroups.ticketPrice.editGroup]	Modifica gruppo tariffario
 K45::XTM.vuio[fareGroups.ticketPrice.andOthers]	... e {count} altri
@@ -211,10 +212,10 @@ K45::XTM.vuio[vehicleModelGroups.addGroup]	Aggiungi gruppo di modelli di veicoli
 K45::XTM.vuio[vehicleModelGroups.loading]	Caricamento…
 K45::XTM.vuio[vehicleModelGroups.typeMenu.empty]	Nessun tipo di trasporto
 K45::XTM.vuio[vehicleModelGroups.typeMenuTitle]	Seleziona il tipo di trasporto da modificare
-K45::XTM.vuio[vehicleModelGroups.emptyList]	Nessun gruppo di modelli di veicoli per questo tipo ancora
+K45::XTM.vuio[vehicleModelGroups.emptyList]	Ancora nessun gruppo di modelli di veicoli per questo tipo
 K45::XTM.vuio[vehicleModelGroups.selectGroup]	Seleziona un gruppo di modelli di veicoli
 K45::XTM.vuio[vehicleModelGroups.modelCount]	{count} modelli
-K45::XTM.vuio[vehicleModelGroups.lineCount]	{count} righe
+K45::XTM.vuio[vehicleModelGroups.lineCount]	{count} linee
 K45::XTM.vuio[vehicleModelGroups.delete.tooltip]	Elimina il gruppo di modelli di veicoli
 K45::XTM.vuio[vehicleModelGroups.delete.title]	Elimina il gruppo di modelli di veicoli
 K45::XTM.vuio[vehicleModelGroups.delete.message]	Sei sicuro di voler eliminare il gruppo di modelli di veicoli "{name}"?
@@ -225,7 +226,7 @@ K45::XTM.vuio[vehicleModelGroups.compositionsEmpty]	Nessuna composizione ancora:
 K45::XTM.vuio[vehicleModelGroups.addComposition]	Aggiungi composizione
 K45::XTM.vuio[vehicleModelGroups.removeComposition]	Rimuovi la composizione
 K45::XTM.vuio[vehicleModelGroups.pickVehicle]	Scegli il veicolo
-K45::XTM.vuio[vehicleModelGroups.pickPrimary]	Scegli motore/primario
+K45::XTM.vuio[vehicleModelGroups.pickPrimary]	Scegli motrice / veicolo principale
 K45::XTM.vuio[vehicleModelGroups.pickCarriage]	Scegli la carrozza
 K45::XTM.vuio[vehicleModelGroups.linkedLines]	Linee in questo gruppo
 K45::XTM.vuio[vehicleModelGroups.linkedEmpty]	Nessuna linea collegata
@@ -235,58 +236,62 @@ K45::XTM.vuio[vehicleModelGroups.filterAssigned]	Linee già assegnate a un grupp
 K45::XTM.vuio[vehicleModelGroups.addAllFiltered]	Aggiungi tutte le linee filtrate a questo gruppo
 K45::XTM.vuio[vehicleModelGroups.addLine]	Aggiungi linea al gruppo
 K45::XTM.vuio[vehicleModelGroups.removeLine]	Rimuovi la linea dal gruppo
-K45::XTM.vuio[vehicleModelGroups.removeAllLines]	Rimuovi tutte le righe da questo gruppo
+K45::XTM.vuio[vehicleModelGroups.removeAllLines]	Rimuovi tutte le linee da questo gruppo
 K45::XTM.vuio[vehicleModelGroups.otherGroup.unknown]	un altro gruppo
-K45::XTM.vuio[vehicleModelGroups.otherGroup.warning]	Appartiene a {group}. Aggiungendolo qui lo rimuoverai da quel gruppo.
-K45::XTM.vuio[vehicleModelGroups.carriage]	Trasporto
+K45::XTM.vuio[vehicleModelGroups.otherGroup.warning]	Appartiene a {group}. Aggiungendola qui la rimuoverai da quel gruppo.
+K45::XTM.vuio[vehicleModelGroups.carriage]	Carrozza
+K45::XTM.vuio[vehicleModelGroups.stat.cap]	CAP
 K45::XTM.vuio[vehicleModelGroups.stat.cap.tooltip]	Capacità passeggeri
-K45::XTM.vuio[vehicleModelGroups.stat.cap.tooltipCargo]	Capacità di carico
+K45::XTM.vuio[vehicleModelGroups.stat.cap.tooltipCargo]	Capacità merci
 K45::XTM.vuio[vehicleModelGroups.stat.units]	UNITÀ
-K45::XTM.vuio[vehicleModelGroups.stat.units.tooltip]	Conteggio delle unità di composizione
+K45::XTM.vuio[vehicleModelGroups.stat.units.tooltip]	Numero di unità della composizione
+K45::XTM.vuio[vehicleModelGroups.stat.len.unit]	LUNG-U
 K45::XTM.vuio[vehicleModelGroups.stat.len.unit.tooltip]	Lunghezza del singolo veicolo
-K45::XTM.vuio[vehicleModelGroups.stat.len]	LUNGHEZZA
+K45::XTM.vuio[vehicleModelGroups.stat.len]	LUNG
 K45::XTM.vuio[vehicleModelGroups.stat.len.tooltip]	Lunghezza totale del veicolo
-K45::XTM.vuio[vehicleModelGroups.stat.len.paired.tooltip]	Lunghezza totale della composizione:\nunità × (motrice + carri × (automobili − 1))
-K45::XTM.vuio[vehicleModelGroups.stat.unit.pax]	pace
-K45::XTM.vuio[vehicleModelGroups.stat.unit.cars]	automobili
+K45::XTM.vuio[vehicleModelGroups.stat.len.paired.tooltip]	Lunghezza totale della composizione:\nunità × (motrice + vagoni × (carrozze − 1))
+K45::XTM.vuio[vehicleModelGroups.stat.unit.pax]	pax
+K45::XTM.vuio[vehicleModelGroups.stat.unit.weight]	kg
+K45::XTM.vuio[vehicleModelGroups.stat.unit.cars]	carrozze
+K45::XTM.vuio[vehicleModelGroups.stat.unit.meters]	m
 K45::XTM.vuio[vehicleModelGroups.selectVehicles.managedBy]	Questa linea appartiene al gruppo di modelli di veicoli <{name}>.\nLa modifica di questi modelli influenzerà <{count}> linee.
 K45::XTM.vuio[vehicleModelGroups.selectVehicles.editGroup]	Modifica il gruppo di modelli di veicoli
 K45::XTM.vuio[vehicleModelGroups.selectVehicles.removeFromGroup]	Rimuovi dal gruppo
-K45::XTM.vuio[vehicleModelGroups.selectVehicles.moveToGroup]	Passare a un altro gruppo
+K45::XTM.vuio[vehicleModelGroups.selectVehicles.moveToGroup]	Sposta in un altro gruppo
 K45::XTM.vuio[vehicleModelGroups.selectVehicles.andOthers]	... e {count} altri
 K45::XTM.vuio[fareGroups.ticketPrice.removeFromGroup]	Rimuovi dal gruppo
-K45::XTM.vuio[fareGroups.ticketPrice.moveToGroup]	Passare a un altro gruppo
+K45::XTM.vuio[fareGroups.ticketPrice.moveToGroup]	Sposta in un altro gruppo
 K45::XTM.vuio[fareGroups.fareTable.title]	Programma tariffario
 K45::XTM.vuio[fareGroups.fareTable.default]	Predefinito
 K45::XTM.vuio[fareGroups.fareTable.hours]	{start}:00 - {end}:59
 K45::XTM.vuio[managedGroups.sip.menuTooltip]	Opzioni gruppi
 K45::XTM.vuio[managedGroups.sip.noGroupsAvailable]	<Nessun gruppo disponibile>
-K45::XTM.vuio[managedGroups.sip.assignFareTitle]	Assegnare al gruppo tariffario
-K45::XTM.vuio[managedGroups.sip.assignModelsTitle]	Assegna al gruppo di modelli di veicolo
+K45::XTM.vuio[managedGroups.sip.assignFareTitle]	Assegna al gruppo tariffario
+K45::XTM.vuio[managedGroups.sip.assignModelsTitle]	Assegna al gruppo di modelli di veicoli
 K45::XTM.vuio[managedGroups.sip.manageFareGroups]	Gestisci i gruppi tariffari
 K45::XTM.vuio[managedGroups.sip.manageModelGroups]	Gestisci gruppi di modelli di veicoli
-K45::XTM.vuio[lineViewerEditor.internalNumber]	Numero del percorso interno
+K45::XTM.vuio[lineViewerEditor.internalNumber]	Numero interno della linea
 K45::XTM.vuio[lineViewerEditor.internalNumber.tooltip]	Utilizzato dalle tavolozze e dai nomi
-K45::XTM.vuio[lineViewerEditor.displayIdentifier]	Identificatore del percorso
-K45::XTM.vuio[lineViewerEditor.displayIdentifier.tooltip]	Sostituisce il numero di percorso quando vengono generati nome e scudo
+K45::XTM.vuio[lineViewerEditor.displayIdentifier]	Identificatore della linea
+K45::XTM.vuio[lineViewerEditor.displayIdentifier.tooltip]	Sostituisce il numero di linea quando vengono generati nome e scudo
 K45::XTM.vuio[lineViewerEditor.ignorePalette]	Usa il colore fisso
-K45::XTM.vuio[lineViewerEditor.ignorePalette.tooltip]	Ignora le impostazioni della tavolozza per questa riga
-K45::XTM.vuio[lineList.editName]	Modifica il nome della riga
+K45::XTM.vuio[lineViewerEditor.ignorePalette.tooltip]	Ignora le impostazioni della tavolozza per questa linea
+K45::XTM.vuio[lineList.editName]	Modifica il nome della linea
 K45::XTM.vuio[lineViewer.advancedData]	Statistiche avanzate
 K45::XTM.vuio[palettes.section.passengers]	Passeggeri
-K45::XTM.vuio[palettes.section.cargo]	Carico
+K45::XTM.vuio[palettes.section.cargo]	Merci
 K45::XTM.vuio[palettes.paletteCount]	{count} tavolozze
 K45::XTM.vuio[paletteEditor.import.invalidFile]	Non è un file di tavolozza valido
-::GEditor	Editore
+::GEditor	Editor
 ::LShowEditorPalettesButton	Mostra il pulsante delle tavolozze nell'editor
 ::DShowEditorPalettesButton	Quando abilitato, un pulsante XTM viene aggiunto alla barra degli strumenti Editor per aprire la libreria delle tavolozze. Ha effetto la prossima volta che si accede alla modalità Editor.
 Editor.TOOL[k45__xtm_MainWindow]	XTM: Impostazioni tavolozza
-K45::XTM.vuio[paletteEditor.appendPalette]	Aggiungi tavolozza
-K45::XTM.vuio[paletteEditor.append.title]	Aggiungi tavolozza
-K45::XTM.vuio[paletteEditor.append.prompt]	Seleziona un file .hex da aggiungere. I suoi colori verranno aggiunti alla fine della tavolozza corrente
+K45::XTM.vuio[paletteEditor.appendPalette]	Accoda tavolozza
+K45::XTM.vuio[paletteEditor.append.title]	Accoda tavolozza
+K45::XTM.vuio[paletteEditor.append.prompt]	Seleziona un file .hex da accodare. I suoi colori verranno aggiunti alla fine della tavolozza corrente
 K45::XTM.vuio[paletteEditor.copyPalette]	Copia tavolozza
 K45::XTM.vuio[paletteEditor.pasteReplacePalette]	Incolla tavolozza (sostituisci)
-K45::XTM.vuio[paletteEditor.pasteAppendPalette]	Incolla tavolozza (aggiungi)
+K45::XTM.vuio[paletteEditor.pasteAppendPalette]	Incolla tavolozza (accoda)
 K45::XTM.vuio[paletteEditor.resetChanges]	Reimposta le modifiche
 K45::XTM.vuio[paletteEditor.clipboard.invalid]	Gli appunti non contengono una tavolozza .hex valida
 K45::XTM.vuio[paletteEditor.clipboard.copyFailed]	Impossibile copiare negli appunti
@@ -296,20 +301,20 @@ K45::XTM.vuio[paletteEditor.reset.title]	Reimposta le modifiche
 K45::XTM.vuio[paletteEditor.reset.message]	Eliminare le modifiche non salvate a questa tavolozza? Questa operazione non può essere annullata.
 K45::XTM.vuio[glossary.toggleXtm]	Glossario XTM
 K45::XTM.vuio[glossary.title]	Enciclopedia XTM
-K45::XTM.vuio[glossary.tab.overview]	Panoramica dell'XTM
+K45::XTM.vuio[glossary.tab.overview]	Panoramica XTM
 K45::XTM.vuio[glossary.index.title]	Gestore dei trasporti esteso
 K45::XTM.vuio[glossary.index.intro]	XTM estende il trasporto pubblico di Cities: Skylines II con una gestione delle linee più ricca, informazioni sull'occupazione, gruppi tariffari, gruppi di modelli di veicoli e tavolozze. Questo glossario documenterà questi strumenti: inizia da qui per una panoramica di ciò che aggiunge la mod.
 K45::XTM.vuio[glossary.index.sectionsHeading]	Documentazione in arrivo
 K45::XTM.vuio[glossary.index.bodyHeading]	Benvenuto
 K45::XTM.vuio[glossary.index.body]	Utilizza il pulsante XTM sulla destra di questo pannello per passare dall'Enciclopedia del gioco all'aiuto di XTM. Le sezioni dettagliate appariranno nell'elenco a sinistra man mano che vengono scritte.
 K45::XTM.vuio[glossary.index.placeholderNote]	Le voci delle sezioni per ora sono segnaposto: i contenuti seguiranno in un aggiornamento successivo.
-K45::XTM.vuio[glossary.index.placeholder.overview]	Panoramica della modalità
-K45::XTM.vuio[glossary.index.placeholder.lines]	Linee e elenco riepilogativo
+K45::XTM.vuio[glossary.index.placeholder.overview]	Panoramica della mod
+K45::XTM.vuio[glossary.index.placeholder.lines]	Linee ed elenco panoramico
 K45::XTM.vuio[glossary.index.placeholder.fares]	Tariffe e prezzi dei biglietti
 K45::XTM.vuio[glossary.index.placeholder.vehicles]	Gruppi di modelli di veicoli
 K45::XTM.vuio[glossary.index.placeholder.palettes]	Tavolozze di colori delle linee
-K45::XTM.vuio[glossary.search.placeholder]	Ricerca…
-K45::XTM.vuio[glossary.packFilter]	Confezioni
+K45::XTM.vuio[glossary.search.placeholder]	Cerca…
+K45::XTM.vuio[glossary.packFilter]	Pacchetti
 K45::XTM.vuio[glossary.packFilter.all]	Tutti i pacchetti
 K45::XTM.vuio[glossary.tableOfContents]	Sommario
 K45::XTM.vuio[glossary.tab.all]	Tutto
@@ -320,12 +325,12 @@ K45::XTM.vuio[glossary.tab.statistics]	Statistiche
 K45::XTM.vuio[glossary.tab.groups]	Tariffe e modelli di veicoli
 K45::XTM.vuio[glossary.tab.appearance]	Tavolozze e integrazioni
 K45::XTM.vuio[glossary.category.start.overview]	Panoramica
-K45::XTM.vuio[glossary.category.start.gettingAround]	Andare in giro
+K45::XTM.vuio[glossary.category.start.gettingAround]	Come orientarsi
 K45::XTM.vuio[glossary.category.start.settings]	Impostazioni e supporto
 K45::XTM.vuio[glossary.category.lines.listing]	Elenco e filtri
 K45::XTM.vuio[glossary.category.lines.identity]	Identità e aspetto
 K45::XTM.vuio[glossary.category.lines.scheduling]	Pianificazione e azioni
-K45::XTM.vuio[glossary.category.lines.stopOrder]	Ferma l'ordine
+K45::XTM.vuio[glossary.category.lines.stopOrder]	Ordine delle fermate
 K45::XTM.vuio[glossary.category.map.linear]	Mappa lineare XTM
 K45::XTM.vuio[glossary.category.map.stops]	Fermate e geografia
 K45::XTM.vuio[glossary.category.map.interchanges]	Interscambi
@@ -333,24 +338,24 @@ K45::XTM.vuio[glossary.category.map.vehicles]	Veicoli
 K45::XTM.vuio[glossary.category.map.advanced]	Dati di linea avanzati
 K45::XTM.vuio[glossary.category.statistics.occupancy]	Occupazione e affollamento
 K45::XTM.vuio[glossary.category.groups.fareBasics]	Gruppi tariffari
-K45::XTM.vuio[glossary.category.groups.fareTime]	Tariffe basate sul tempo
-K45::XTM.vuio[glossary.category.groups.fareMembership]	Abbonamento tariffario
+K45::XTM.vuio[glossary.category.groups.fareTime]	Tariffe basate sull'orario
+K45::XTM.vuio[glossary.category.groups.fareMembership]	Appartenenza ai gruppi tariffari
 K45::XTM.vuio[glossary.category.groups.modelBasics]	Nozioni di base sui gruppi di modelli
 K45::XTM.vuio[glossary.category.groups.compositions]	Composizioni
-K45::XTM.vuio[glossary.category.groups.modelMembership]	Appartenenza modello
+K45::XTM.vuio[glossary.category.groups.modelMembership]	Appartenenza ai gruppi modelli
 K45::XTM.vuio[glossary.category.groups.incompatibilities]	Incompatibilità
 K45::XTM.vuio[glossary.category.appearance.library]	Libreria di tavolozze
 K45::XTM.vuio[glossary.category.appearance.editing]	Modifica della tavolozza
 K45::XTM.vuio[glossary.category.appearance.autoColor]	Colorazione automatica
-K45::XTM.vuio[glossary.category.appearance.we]	Scrivi ovunque
+K45::XTM.vuio[glossary.category.appearance.we]	Write Everywhere
 K45::XTM.vuio[glossary.section.start.overview.whatAdds]	Cosa aggiunge XTM
 K45::XTM.vuio[glossary.section.start.overview.mainScreens]	Schermate principali e interruttore XTM
 K45::XTM.vuio[glossary.section.start.overview.linesVsCargo]	Linee passeggeri e rotte merci
 K45::XTM.vuio[glossary.section.start.gettingAround.overview]	Panoramica dei trasporti
-K45::XTM.vuio[glossary.section.start.gettingAround.sip]	Pannello informazioni selezionato
+K45::XTM.vuio[glossary.section.start.gettingAround.sip]	Pannello informazioni (SIP)
 K45::XTM.vuio[glossary.section.start.gettingAround.linearMap]	Mappa lineare
 K45::XTM.vuio[glossary.section.start.gettingAround.editorPalettes]	Strumento tavolozza dell'editor
-K45::XTM.vuio[glossary.section.start.settings.uiDefaults]	Impostazioni predefinite dell'interfaccia utente
+K45::XTM.vuio[glossary.section.start.settings.uiDefaults]	Predefinite UI
 K45::XTM.vuio[glossary.section.start.settings.logging]	Registrazione e diagnostica
 K45::XTM.vuio[glossary.section.start.settings.localization]	Localizzazione
 K45::XTM.vuio[glossary.section.start.settings.support]	Collegamenti di supporto
@@ -358,24 +363,24 @@ K45::XTM.vuio[glossary.section.lines.listing.modes]	Modalità di trasporto
 K45::XTM.vuio[glossary.section.lines.listing.passengerCargo]	Filtri passeggeri e merci
 K45::XTM.vuio[glossary.section.lines.listing.serviceState]	Filtri dello stato del servizio
 K45::XTM.vuio[glossary.section.lines.listing.sorting]	Ordinamento
-K45::XTM.vuio[glossary.section.lines.listing.cards]	Lettura delle carte di linea
+K45::XTM.vuio[glossary.section.lines.listing.cards]	Lettura delle schede linea
 K45::XTM.vuio[glossary.section.lines.identity.name]	Nome della linea
-K45::XTM.vuio[glossary.section.lines.identity.routeNumber]	Numero del percorso interno
-K45::XTM.vuio[glossary.section.lines.identity.displayId]	Visualizza identificatore
+K45::XTM.vuio[glossary.section.lines.identity.routeNumber]	Numero interno della linea
+K45::XTM.vuio[glossary.section.lines.identity.displayId]	Identificatore visualizzato
 K45::XTM.vuio[glossary.section.lines.identity.shields]	Forme e distintivi di scudi
 K45::XTM.vuio[glossary.section.lines.identity.color]	Colore fisso rispetto al colore della tavolozza
 K45::XTM.vuio[glossary.section.lines.scheduling.dayNight]	Giorno e notte
 K45::XTM.vuio[glossary.section.lines.scheduling.dayOnly]	Solo giorno
 K45::XTM.vuio[glossary.section.lines.scheduling.nightOnly]	Solo notte
 K45::XTM.vuio[glossary.section.lines.scheduling.disabled]	Disabilitato
-K45::XTM.vuio[glossary.section.lines.scheduling.openDetails]	Dettagli della riga di apertura
+K45::XTM.vuio[glossary.section.lines.scheduling.openDetails]	Apertura dei dettagli della linea
 K45::XTM.vuio[glossary.section.lines.stopOrder.firstStop]	Prima fermata
 K45::XTM.vuio[glossary.section.lines.stopOrder.symmetric]	Percorsi simmetrici
-K45::XTM.vuio[glossary.section.lines.stopOrder.opposite]	Piattaforme opposte
-K45::XTM.vuio[glossary.section.map.linear.switch]	Passaggio dalla vaniglia
+K45::XTM.vuio[glossary.section.lines.stopOrder.opposite]	Banchine opposte
+K45::XTM.vuio[glossary.section.map.linear.switch]	Passaggio dalla mappa vanilla
 K45::XTM.vuio[glossary.section.map.linear.whiteBg]	Sfondo bianco
-K45::XTM.vuio[glossary.section.map.linear.halfTrip]	Modalità mezzo viaggio
-K45::XTM.vuio[glossary.section.map.stops.names]	Stop a nomi ed edifici
+K45::XTM.vuio[glossary.section.map.linear.halfTrip]	Modalità mezza corsa
+K45::XTM.vuio[glossary.section.map.stops.names]	Nomi delle fermate ed edifici
 K45::XTM.vuio[glossary.section.map.stops.distances]	Distanze
 K45::XTM.vuio[glossary.section.map.stops.districts]	Confini distrettuali
 K45::XTM.vuio[glossary.section.map.stops.outside]	Connessioni esterne
@@ -383,11 +388,11 @@ K45::XTM.vuio[glossary.section.map.interchanges.connected]	Linee collegate
 K45::XTM.vuio[glossary.section.map.interchanges.select]	Selezione di percorsi collegati
 K45::XTM.vuio[glossary.section.map.vehicles.live]	Posizioni dei veicoli in tempo reale
 K45::XTM.vuio[glossary.section.map.vehicles.nextArrival]	Dati del prossimo arrivo
-K45::XTM.vuio[glossary.section.map.vehicles.odometer]	Contachilometri e manutenzione
-K45::XTM.vuio[glossary.section.map.advanced.demand]	Domanda attesa e carica
+K45::XTM.vuio[glossary.section.map.vehicles.odometer]	Odometro e manutenzione
+K45::XTM.vuio[glossary.section.map.advanced.demand]	Domanda in attesa e caricata
 K45::XTM.vuio[glossary.section.map.advanced.lap]	Stima del giro completo
 K45::XTM.vuio[glossary.section.map.advanced.avgOccupancy]	Occupazione media
-K45::XTM.vuio[glossary.section.statistics.occupancy.concepts]	Occupazione vs affollamento della piattaforma
+K45::XTM.vuio[glossary.section.statistics.occupancy.concepts]	Occupazione rispetto all'affollamento delle banchine
 K45::XTM.vuio[glossary.section.statistics.occupancy.howCalculated]	Come viene calcolata l'occupazione
 K45::XTM.vuio[glossary.section.statistics.occupancy.mapDisplay]	Modalità di visualizzazione della mappa
 K45::XTM.vuio[glossary.section.statistics.occupancy.segmentDetails]	Dettagli del segmento
@@ -399,18 +404,18 @@ K45::XTM.vuio[glossary.section.groups.fareTime.exceptions]	Eccezioni orarie
 K45::XTM.vuio[glossary.section.groups.fareTime.preview]	Anteprima del programma tariffario
 K45::XTM.vuio[glossary.section.groups.fareMembership.assign]	Assegnazione delle linee
 K45::XTM.vuio[glossary.section.groups.fareMembership.shared]	Avviso di modifica condivisa
-K45::XTM.vuio[glossary.section.groups.modelBasics.scope]	Tipo di trasporto e ambito di carico
+K45::XTM.vuio[glossary.section.groups.modelBasics.scope]	Ambito per tipo di trasporto e merci
 K45::XTM.vuio[glossary.section.groups.modelBasics.crud]	Creare, rinominare, eliminare
 K45::XTM.vuio[glossary.section.groups.compositions.primary]	Veicoli primari e secondari
-K45::XTM.vuio[glossary.section.groups.compositions.duplicates]	Prevenzione e limiti duplicati
+K45::XTM.vuio[glossary.section.groups.compositions.duplicates]	Prevenzione dei duplicati e limiti
 K45::XTM.vuio[glossary.section.groups.modelMembership.assign]	Assegnazione da una linea o in blocco
 K45::XTM.vuio[glossary.section.groups.incompatibilities.external]	Politica esterna e conflitti di modello
-K45::XTM.vuio[glossary.section.appearance.library.city]	Tavolozze di città
+K45::XTM.vuio[glossary.section.appearance.library.city]	Tavolozze della città
 K45::XTM.vuio[glossary.section.appearance.library.default]	Libreria predefinita
 K45::XTM.vuio[glossary.section.appearance.library.import]	Importazione di file .hex
 K45::XTM.vuio[glossary.section.appearance.library.editor]	Accesso in modalità editor
 K45::XTM.vuio[glossary.section.appearance.editing.colors]	Aggiungi e riordina i colori
-K45::XTM.vuio[glossary.section.appearance.editing.clipboard]	Copia, incolla, sostituisci, aggiungi
+K45::XTM.vuio[glossary.section.appearance.editing.clipboard]	Copia, incolla, sostituisci, accoda
 K45::XTM.vuio[glossary.section.appearance.autoColor.assign]	Assegna tavolozza per tipo di trasporto
 K45::XTM.vuio[glossary.section.appearance.autoColor.indexing]	Indicizzazione basata sui numeri
 K45::XTM.vuio[glossary.section.appearance.we.availability]	Disponibilità
@@ -418,11 +423,11 @@ K45::XTM.vuio[glossary.section.appearance.we.steps]	Passi e fermate di destinazi
 K45::XTM.vuio[glossary.section.appearance.we.keyframes]	Fotogrammi chiave dinamici e statici
 K45::XTM.vuio[glossary.section.appearance.we.extras]	Prefissi, suffissi e appunti
 K45::XTM.vuio[glossary.imagePreview.title]	Immagine
-K45::XTM.vuio[glossary.imagePreview.tooltip]	Fare clic per vedere l'immagine completa
+K45::XTM.vuio[glossary.imagePreview.tooltip]	Clicca per vedere l'immagine completa
 K45::XTM.vuio[whatsNew.title]	Benvenuto in Extended Transport Manager {version}
 K45::XTM.vuio[whatsNew.ok]	OK
 K45::XTM.vuio[whatsNew.readLater]	Leggi più tardi
 K45::XTM.vuio[whatsNew.showOnFuture]	Mostra la finestra delle novità al primo avvio di una nuova versione
 ::GAlertModals	Finestre modali di avviso
 ::LShowWhatsNewOnNewVersion	Mostra la finestra delle novità al primo avvio di una nuova versione
-::DShowWhatsNewOnNewVersion	Se abilitato, la finestra delle novità si apre una volta quando entri in una città o nell'editor dopo aver installato o aggiornato questo mod. Se disabilitato, non apparirà automaticamente nelle versioni future.
+::DShowWhatsNewOnNewVersion	Se abilitato, la finestra delle novità si apre una volta quando entri in una città o nell'editor dopo aver installato o aggiornato questa mod. Se disabilitato, non apparirà automaticamente nelle versioni future.

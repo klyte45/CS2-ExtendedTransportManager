@@ -1,18 +1,18 @@
 ---
 key: K45::XTM.vuio[glossary.content.lines.identity.shields]
 ---
-Gli scudi XTM combinano il tipo di trasporto di un percorso, il colore corrente, l'identificatore di visualizzazione, la modalità di carico e lo stato del servizio. La maggior parte delle visualizzazioni XTM posizionano l'identificatore del display all'interno dello scudo, ricorrendo al numero di percorso interno. Le carte elenco invece mostrano l'identificatore accanto ad uno scudo contenente l'icona del trasporto.
+Gli scudi XTM combinano il tipo di trasporto di una linea, il colore corrente, l'identificatore visualizzato, la modalità merci e lo stato del servizio. La maggior parte delle viste XTM colloca l'identificatore visualizzato dentro lo scudo, ricorrendo al numero interno della linea. Le schede dell'elenco invece mostrano l'identificatore accanto a uno scudo che contiene l'icona del trasporto.
 
 ## Forme
 
-Gli autobus passeggeri utilizzano un esagono, i tram un trapezio, i traghetti un diamante e le linee della metropolitana un quadrato. I percorsi ferroviari utilizzano un cerchio. Navi e aeroplani utilizzano le proprie forme appuntite. Le rotte dei treni merci, delle navi e degli aerei mantengono la forma di trasporto corrispondente.
+Gli autobus passeggeri usano un esagono, i tram un trapezio, i traghetti un diamante e le linee della metropolitana un quadrato. Le linee ferroviarie usano un cerchio. Navi e aerei usano le proprie forme appuntite. Le rotte di treni, navi e aerei merci mantengono la forma di trasporto corrispondente.
 
-Il riempimento dello scudo utilizza il colore corrente del percorso. Il testo dell'identificatore e il bordo dell'elenco facoltativo utilizzano un colore chiaro o scuro contrastante e il testo lungo viene ridotto per adattarsi a una riga.
+Il riempimento dello scudo usa il colore corrente della linea. Il testo dell'identificatore e il bordo facoltativo dell'elenco usano un colore chiaro o scuro a contrasto e il testo lungo viene ridotto per entrare in una riga.
 
 ![Forme dello scudo per ogni tipo di trasporto passeggeri e merci](coui://xtm.k45/UI/images/xtm-line-shield-shapes.jpg)
 
 ## Distintivi
 
-Il servizio diurno e notturno non ha badge di orario. Le rotte solo diurne ricevono un cerchio giallo, le rotte solo notturne un cerchio viola e le rotte per disabili un cerchio rosso in basso a sinistra. Anche le rotte merci ricevono un cerchio beige in basso a destra. Questi badge sono indicatori di colore senza icone.
+Il servizio giorno e notte non ha distintivo di orario. Le linee solo giorno ricevono un cerchio giallo, le linee solo notte un cerchio viola e le linee disabilitate un cerchio rosso in basso a sinistra. Anche le rotte merci ricevono un cerchio beige in basso a destra. Questi distintivi sono indicatori di colore senza icone.
 
-![Percorsi della stessa modalità che mostrano i badge scudo solo diurno, solo notturno e disabilitato](coui://xtm.k45/UI/images/xtm-shield-lines-different-states.jpg)
+![Linee della stessa modalità che mostrano i distintivi scudo solo giorno, solo notte e disabilitata](coui://xtm.k45/UI/images/xtm-shield-lines-different-states.jpg)

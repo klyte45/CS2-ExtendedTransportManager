@@ -1,26 +1,26 @@
 ---
 key: K45::XTM.vuio[glossary.content.lines.listing.sorting]
 ---
-## Klawisze sortowania
+## Klucze sortowania
 
-Otwórz **Sortuj linie**, aby wybrać wewnętrzny numer linii, akronim linii, długość linii, historyczne wykorzystanie, liczbę pasażerów lub ładunku na miesiąc lub stan harmonogramu.
+Otwórz **Sortuj linie**, aby wybrać wewnętrzny numer linii, akronim linii, długość linii, historyczne wykorzystanie, liczbę pasażerów lub ładunku na miesiąc albo stan harmonogramu.
 
-![Menu sortowania linii otwiera się za pomocą każdego klawisza sortowania i strzałki kierunku](coui://xtm.k45/UI/images/xtm-listing-sort-menu.jpg)
+![Menu sortowania linii z każdym kluczem sortowania i strzałką kierunku](coui://xtm.k45/UI/images/xtm-listing-sort-menu.jpg)
 
-Domyślnie jest to numer linii wewnętrznej, zaczynający się od mniejszych cyfr.
+Domyślnie jest to wewnętrzny numer linii, zaczynając od mniejszych cyfr.
 
-**Akronim wiersza** wykorzystuje naturalną kolejność tekstu, bez rozróżniania wielkości liter. Jeśli linia nie ma akronimu, jako identyfikator umożliwiający sortowanie używany jest jej numer wewnętrzny.
+**Akronim linii** używa naturalnej kolejności tekstu, bez rozróżniania wielkości liter. Jeśli linia nie ma akronimu, jako identyfikator sortowania używany jest jej numer wewnętrzny.
 
-**Wykorzystanie linii** wykorzystuje najwyższe, nieaktualne, historyczne obłożenie zarejestrowane na całej trasie. Jego główny kierunek stawia na pierwszym miejscu najbardziej ruchliwe linie.
+**Wykorzystanie linii** używa najwyższego, nieprzestarzałego, historycznego obłożenia zarejestrowanego na całej trasie. Główny kierunek stawia na pierwszym miejscu najbardziej ruchliwe linie.
 
-**Pasażerowie/ładunek miesięcznie** również zaczyna się od najwyższej wartości. Wartości pasażerów i ładunków nadal pozostają w oddzielnych grupach transportowych.
+**Pasażerowie/ładunek miesięcznie** też zaczyna się od najwyższej wartości. Wartości pasażerów i ładunków nadal pozostają w oddzielnych grupach transportowych.
 
-**Stan harmonogramu** zaczyna się od opcji Dzień i noc, następnie Tylko dzień, Tylko noc i Wyłączony.
+**Stan harmonogramu** zaczyna się od Dzień i noc, potem Tylko dzień, Tylko noc i Wyłączone.
 
 ## Kierunek i grupowanie
 
-Wybranie innego klawisza powoduje zastosowanie głównego kierunku tego klawisza. Ponowne wybranie tego samego klawisza odwraca tę czynność. Strzałka oznacza zatem bieżący kierunek, ale nie każdy klawisz zaczyna się od najmniejszej wartości liczbowej: użytkowanie i sortowanie pasażerów/ładunek celowo zaczyna się od najwyższej wartości.
+Wybranie innego klucza stosuje główny kierunek tego klucza. Ponowne wybranie tego samego klucza odwraca kierunek. Strzałka oznacza bieżący kierunek, ale nie każdy klucz zaczyna się od najmniejszej wartości: wykorzystanie oraz pasażerowie/ładunek celowo zaczynają od najwyższej.
 
-Grupowanie transportu jest zawsze zachowywane. Sortowanie kart zmiany kolejności w każdej sekcji autobusu, tramwaju, pociągu, statku lub innego trybu; nie tworzy jednego, mieszanego rankingu obejmującego całe miasto.
+Grupowanie transportu jest zawsze zachowywane. Sortowanie zmienia kolejność kart w każdej sekcji autobusu, tramwaju, pociągu, statku lub innego trybu; nie tworzy jednego, mieszanego rankingu dla całego miasta.
 
-Jeżeli dane aktualnej trasy ulegną zmianie po sortowaniu, wybierz ponownie klucz sortowania, gdy zajdzie potrzeba odświeżenia dokładnej kolejności.
+Jeśli dane bieżącej trasy zmienią się po sortowaniu, wybierz ponownie klucz sortowania, gdy potrzebujesz odświeżyć dokładną kolejność.

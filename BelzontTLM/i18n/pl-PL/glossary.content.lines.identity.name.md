@@ -1,14 +1,14 @@
 ---
 key: K45::XTM.vuio[glossary.content.lines.identity.name]
 ---
-Oprócz numeru i opcjonalnego identyfikatora wyświetlanego trasa ma **nazwę**. Na liście XTM wybierz wyświetlaną nazwę, aby ją edytować. Opuszczenie pola powoduje zapisanie obciętej, niepustej nazwy; naciśnij Escape, aby anulować. Normalna opcja zmiany nazwy pozostaje dostępna w panelu wybranych informacji o trasie.
+Oprócz numeru i opcjonalnego identyfikatora wyświetlanego trasa ma **nazwę**. Na liście XTM wybierz wyświetlaną nazwę, aby ją edytować. Opuszczenie pola zapisuje przyciętą, niepustą nazwę; naciśnij Escape, aby anulować. Zwykła opcja zmiany nazwy pozostaje dostępna w panelu informacji o zaznaczeniu trasy.
 
-![Karta linii z jej nazwą, paskiem identyfikacyjnym, tarczą i przyciskiem szczegółów](coui://xtm.k45/UI/images/xtm-line-card-anatomy.jpg)
+![Karta linii z nazwą, paskiem identyfikacyjnym, tarczą i przyciskiem szczegółów](coui://xtm.k45/UI/images/xtm-line-card-anatomy.jpg)
 
 ## Nazwy niestandardowe i generowane
 
-Nazwa niestandardowa jest wyświetlana jako wprowadzona i ma pierwszeństwo przed nazwą wygenerowaną przez grę. Wewnętrzny numer trasy i identyfikator wyświetlany nie zastępują nazwy niestandardowej.
+Nazwa niestandardowa jest wyświetlana tak, jak wprowadzono, i ma pierwszeństwo przed nazwą wygenerowaną przez grę. Wewnętrzny numer trasy i identyfikator wyświetlany nie zastępują nazwy niestandardowej.
 
-Bez niestandardowej nazwy gra generuje zlokalizowaną nazwę dla typu transportu. XTM dostarcza identyfikator wyświetlania do tego wzorca nazewnictwa, gdy jest on ustawiony; w przeciwnym razie dostarcza numer trasy wewnętrznej.
+Bez nazwy niestandardowej gra generuje zlokalizowaną nazwę dla rodzaju transportu. XTM przekazuje do tego wzorca nazewnictwa identyfikator wyświetlany, gdy jest ustawiony; w przeciwnym razie przekazuje wewnętrzny numer trasy.
 
-Nazwy pojawiają się na kartach list i raportach oraz jako podpowiedzi dla ekranów tras w widokach połączeń i zarządzania grupami.
+Nazwy pojawiają się na kartach listy i raportach oraz jako podpowiedzi dla tarcz tras w widokach połączeń i zarządzania grupami.

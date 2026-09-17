@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.statistics.occupancy.concepts]
 ---
-XTM affiche deux mesures distinctes : **l'occupation des véhicules** et **l'encombrement de la plate-forme**.
+XTM affiche deux mesures distinctes : **occupation des véhicules** et **affluence des quais**.
 
-L'occupation du véhicule enregistre le niveau de remplissage d'un véhicule lorsqu'il a quitté un arrêt vers l'arrêt suivant. Le nombre de passagers exclut les animaux de compagnie ; les sommes de chargement transportaient des ressources. Les compositions multi-unités combinent la charge et la capacité de chaque unité. Les pourcentages historiques sont plafonnés à 100 %.
+L'occupation des véhicules enregistre à quel point un véhicule était rempli lorsqu'il a quitté un arrêt vers le suivant. La charge passagers exclut les animaux ; la charge fret additionne les ressources transportées. Les compositions multi-unités combinent la charge et la capacité de chaque unité. Les pourcentages historiques sont plafonnés à 100 %.
 
-L'encombrement des quais compare le chargement actuellement en attente à un arrêt avec la plus grande capacité parmi les véhicules positionnés sur l'itinéraire. Il s'agit d'une référence visuelle en direct, et non de la capacité physique de la plateforme. Sans véhicule positionné ni capacité connue, l’encombrement s’affiche comme nul.
+L'affluence des quais compare la charge actuellement en attente à un arrêt avec la plus grande capacité parmi les véhicules positionnés de l'itinéraire. C'est une référence visuelle en direct, pas la capacité physique du quai. Sans véhicule positionné ni capacité connue, l'affluence s'affiche comme zéro.
 
-Sur la carte linéaire, les marqueurs d'arrêt de plus en plus encombrés gagnent en remplissage et en bordure plus épaisse ; ratios de 75 % ou plus du pouls. L'info-bulle peut toujours signaler une charge en attente dépassant la capacité d'un véhicule.
+Sur la carte linéaire, les marqueurs d'arrêt de plus en plus fréquentés gagnent du remplissage et une bordure plus épaisse ; les ratios de 75 % ou plus pulsent. L'info-bulle peut toujours signaler une charge en attente au-delà de la capacité d'un véhicule.
 
-![Carte linéaire avec marqueurs d'arrêt de quai bondés et pourcentages d'occupation des segments](coui://xtm.k45/UI/images/xtm-linear-map-overlays.jpg)
+![Carte linéaire avec marqueurs d'arrêt d'affluence des quais et pourcentages d'occupation des segments](coui://xtm.k45/UI/images/xtm-linear-map-overlays.jpg)

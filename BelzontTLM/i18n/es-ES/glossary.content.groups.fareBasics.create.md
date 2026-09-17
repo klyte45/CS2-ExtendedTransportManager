@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.groups.fareBasics.create]
 ---
-Abra **Resumen de transporte**, elija **Cambiar modo** y luego **Grupos de tarifas**. Seleccione el botón más al lado de Grupos para crear un grupo.
+Abre la **Vista general del transporte**, elige **Cambiar modo** y luego **Grupos de tarifas**. Pulsa el botón más junto a Grupos para crear un grupo.
 
-Se selecciona un nuevo grupo automáticamente, comienza con la tarifa de boleto predeterminada normal del juego y usa **Grupo sin nombre** hasta que se le cambie el nombre. Los nombres se guardan cuando finaliza la edición; un nombre en blanco regresa a la etiqueta sin nombre localizada.
+Un grupo nuevo se selecciona automáticamente, empieza con la tarifa de billete por defecto del juego y usa **Grupo de tarifas sin nombre** hasta que lo renombres. Los nombres se guardan al terminar de editar; un nombre en blanco vuelve a la etiqueta localizada de sin nombre.
 
-Cada tarjeta de grupo muestra su nombre, tarifa predeterminada y número de líneas de miembros. Seleccione una tarjeta para editarla.
+Cada tarjeta de grupo muestra su nombre, tarifa por defecto y número de líneas miembro. Selecciona una tarjeta para editarla.
 
-Utilice el botón de papelera de una tarjeta y confirme para eliminar el grupo. Sus líneas dejan de pertenecer a ese grupo, pero conservan la última tarifa XTM aplicada. Revise los precios de sus entradas después de la eliminación.
+Usa el botón de papelera de una tarjeta y confirma para eliminar el grupo. Sus líneas dejan de pertenecer a ese grupo, pero conservan la última tarifa que aplicó XTM. Revisa los precios de billete tras la eliminación.
 
-![Pantalla de grupos de tarifas con tarjetas de grupo, botón Agregar y editor seleccionado](coui://xtm.k45/UI/images/xtm-fare-groups-editor.jpg)
+![Pantalla de grupos de tarifas con tarjetas, botón añadir y editor seleccionado](coui://xtm.k45/UI/images/xtm-fare-groups-editor.jpg)

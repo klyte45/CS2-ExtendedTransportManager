@@ -1,16 +1,16 @@
 ---
 key: K45::XTM.vuio[glossary.content.start.overview.mainScreens]
 ---
-XTM amplía varias pantallas de juegos existentes, pero cada pantalla mantiene su propio modo.
+XTM amplía varias pantallas existentes del juego, pero cada una mantiene su propio modo.
 
-En **Descripción general del transporte**, el botón XTM cambia el panel entre la descripción general del juego original y la interfaz de administración de XTM. El modo XTM contiene el listado de líneas, grupos de tarifas, grupos de modelos de vehículos, paletas disponibles, informe de ocupación de pasajeros y informe de ocupación de carga. Utilice **Cambiar modo** para moverse entre estas pantallas XTM.
+En la **Vista general del transporte**, el botón XTM cambia el panel entre la vista general original del juego y la interfaz de gestión de XTM. El modo XTM contiene el listado de líneas, Grupos de tarifas, Grupos de modelos de vehículos, Paletas disponibles, Informe de ocupación de pasajeros e Informe de ocupación de carga. Usa **Cambiar modo** para moverte entre estas pantallas XTM.
 
-![Descripción general del transporte en el modo de listado XTM con el menú Cambiar modo que enumera las seis pantallas XTM](coui://xtm.k45/UI/images/xtm-overview-modes.jpg)
+![Vista general del transporte en modo listado XTM con el menú Cambiar modo enumerando las seis pantallas XTM](coui://xtm.k45/UI/images/xtm-overview-modes.jpg)
 
-Descripción general de transporte se abre en modo XTM cuando **Usar listado de líneas XTM de forma predeterminada** está habilitado. Esta opción está habilitada de forma predeterminada. El cambio de modos afecta la sesión actual del panel; Al reabrir el panel se vuelve a utilizar el valor predeterminado configurado.
+La Vista general del transporte se abre en modo XTM cuando **Usar el listado de líneas XTM de forma predeterminada** está activado. Esta opción está activada por defecto. Cambiar de modo afecta solo a la sesión actual del panel; al reabrir el panel se vuelve a usar el valor por defecto configurado.
 
-La **Enciclopedia** tiene un botón XTM separado en el borde derecho. Normalmente se abre en el modo de juego original, aunque un enlace XTM puede abrir un artículo XTM específico directamente.
+La **Enciclopedia** tiene un botón XTM aparte en el borde derecho. Normalmente se abre en el modo original del juego, aunque un enlace XTM puede abrir directamente un artículo XTM concreto.
 
-El **mapa lineal** de una ruta seleccionada tiene otro botón XTM independiente. El modo de mapa XTM está inicialmente habilitado y puede mostrar distancias, distritos, intercambios, vehículos, carga en espera y ocupación histórica del segmento. Al apagarlo se restaura el visualizador de ruta original.
+El **mapa lineal** de una ruta seleccionada tiene otro botón XTM independiente. El modo de mapa XTM está activado inicialmente y puede mostrar distancias, distritos, correspondencias, vehículos, carga en espera y ocupación histórica de segmentos. Desactivarlo restaura el visualizador de ruta original.
 
-XTM también amplía el **Panel de información seleccionada** para rutas, paradas y vehículos. Sus controles de color, grupo de tarifas, grupo de vehículos, identidad y datos permanecen disponibles independientemente de los modos Descripción general del transporte y Enciclopedia.
+XTM también amplía el **panel de información** para rutas, paradas y vehículos. Sus controles de color, grupo de tarifas, grupo de vehículos, identidad y datos siguen disponibles con independencia de los modos de Vista general del transporte y Enciclopedia.

@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.map.linear.halfTrip]
 ---
-**El medio viaje** comienza habilitado, pero se aplica solo cuando XTM detecta una ruta simétrica de ida y vuelta y los vehículos están ocultos. La detección compara las paradas en posiciones de ruta reflejadas según su estación principal o edificio.
+**Medio viaje** empieza activado, pero solo se aplica cuando XTM detecta una ruta simétrica de ida y vuelta y los vehículos están ocultos. La detección compara paradas en posiciones reflejadas de la ruta por su estación o edificio padre.
 
-El mapa abreviado va desde la primera parada de la ruta hasta su punto medio. Las plataformas intermedias de ida y vuelta que comparten un padre aparecen como marcadores de paradas divididas. Pase el cursor sobre un marcador dividido para comparar los pasajeros en espera o la carga y el hacinamiento en la plataforma en ambas direcciones.
+El mapa acortado va desde la primera parada de la ruta hasta su extremo del punto medio. Los andenes intermedios de ida y vuelta que comparten padre aparecen como marcadores de parada divididos. Pasa el cursor sobre un marcador dividido para comparar pasajeros o carga en espera y afluencia de andén en ambas direcciones.
 
-Las distancias describen la dirección mostrada. La ocupación del segmento puede mostrar ambas direcciones con flechas hacia abajo y hacia arriba. Los escudos de línea de conexión siguen estando disponibles, aunque se toman de la plataforma mostrada en lugar de fusionarse desde su plataforma de retorno emparejada.
+Las distancias describen la dirección mostrada. La ocupación de segmento puede mostrar ambas direcciones con flechas hacia abajo y hacia arriba. Los escudos de líneas conectadas siguen disponibles, aunque se toman del andén mostrado y no se fusionan con su andén de vuelta emparejado.
 
-Habilite los vehículos o desactive **Medio viaje** para mostrar el circuito completo. Al habilitar vehículos no se borra la selección de Medio viaje, por lo que la vista abreviada regresa automáticamente cuando los vehículos se vuelven a ocultar. Cambiar la primera parada de la ruta puede cambiar si se detecta su orden de parada reflejada.
+Activa los vehículos o desactiva **Medio viaje** para mostrar el circuito completo. Activar vehículos no borra la selección de Medio viaje, así que la vista acortada vuelve automáticamente al ocultar los vehículos de nuevo. Cambiar la primera parada de la ruta puede cambiar si se detecta su orden de paradas reflejado.
 
-![Mapa lineal de medio viaje con paradas divididas, distancias, intercambios, aglomeración, ocupación direccional y vehículos apagados](coui://xtm.k45/UI/images/xtm-linear-map-overlays.jpg)
+![Mapa lineal de medio viaje con paradas divididas, distancias, correspondencias, afluencia, ocupación direccional y vehículos desactivados](coui://xtm.k45/UI/images/xtm-linear-map-overlays.jpg)

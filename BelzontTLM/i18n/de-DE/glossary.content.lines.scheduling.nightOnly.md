@@ -3,12 +3,12 @@ key: K45::XTM.vuio[glossary.content.lines.scheduling.nightOnly]
 ---
 ## Nachtdienst
 
-**Nur Nacht** hält die Route aktiviert und weist den Nachtplan des Spiels zu. Die Nachtperiode der Simulation steuert, wann der Dienst ausgeführt wird. XTM fügt keinen separaten Fahrplan pro Strecke hinzu.
+**Nur Nacht** hält die Linie aktiviert und weist den Nachtplan des Spiels zu. Die Nachtperiode der Simulation steuert, wann der Dienst ausgeführt wird. XTM fügt keinen separaten Fahrplan pro Linie hinzu.
 
-Wählen Sie die dritte Schaltfläche in der Zeitplanleiste einer Karte aus, um die Route zu aktivieren und den Nur-Nacht-Dienst anzuwenden. Dies ersetzt alle zuvor gespeicherten Tages- oder Tag-Nacht-Zeitpläne.
+Wählen Sie die dritte Schaltfläche im Fahrplanstreifen einer Karte aus, um die Linie zu aktivieren und den Nur-Nacht-Dienst anzuwenden. Dies ersetzt alle zuvor gespeicherten Tages- oder Tag-Nacht-Fahrpläne.
 
 ## Wie es aussieht
 
-Karten nur für die Nacht verwenden hellvioletten Informationstext. Die Schaltfläche „Ausgewählter Zeitplan“ ist lila und XTM-Schilde erhalten oben links ein lila kreisförmiges Abzeichen.
+Nur-Nacht-Karten verwenden hellvioletten Informationstext. Die Schaltfläche für den ausgewählten Fahrplan ist lila und XTM-Schilde erhalten oben links ein lila kreisförmiges Abzeichen.
 
-Mit der Symbolleistenschaltfläche **Nur Nacht** können diese Routen in der Liste isoliert werden. Aktive Nur-Nacht-Routen können auch in Passagier- oder Frachtbelegungsberichten isoliert werden.
+Mit der Symbolleistenschaltfläche **Nur Nacht** können diese Linien in der Liste isoliert werden. Aktive Nur-Nacht-Linien können auch in Fahrgast- oder Frachtbelegungsberichten isoliert werden.

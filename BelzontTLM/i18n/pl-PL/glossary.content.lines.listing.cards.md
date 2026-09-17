@@ -3,32 +3,32 @@ key: K45::XTM.vuio[glossary.content.lines.listing.cards]
 ---
 ## Tożsamość i wygląd
 
-Kolorowy ukośny pasek pokazuje **wyświetlany identyfikator** trasy. Priorytet ma niepusty akronim; w przeciwnym razie wyświetlany jest numer trasy wewnętrznej. Wybierz identyfikator, aby edytować obie wartości.
+Kolorowy ukośny pasek pokazuje **identyfikator wyświetlany** trasy. Priorytet ma niepusty akronim; w przeciwnym razie wyświetlany jest wewnętrzny numer trasy. Wybierz identyfikator, aby edytować obie wartości.
 
 ![Karta linii z paskiem identyfikacyjnym, tarczą, nazwą, typem, statystyką i paskiem harmonogramu](coui://xtm.k45/UI/images/xtm-line-card-anatomy.jpg)
 
-Mała tarcza poniżej pokazuje ikonę transportu. Jego kształt jest zgodny ze środkiem transportu, trasy towarowe otrzymują plakietkę cargo, a usługi działające tylko w dzień, tylko w nocy lub dla osób niepełnosprawnych otrzymują kolorową plakietkę stanu.
+Mała tarcza poniżej pokazuje ikonę transportu. Jej kształt odpowiada środkowi transportu, trasy towarowe otrzymują odznakę towarową, a usługi tylko dzienne, tylko nocne lub wyłączone — kolorową odznakę stanu.
 
-Wybierz tarczę, aby otworzyć próbnik kolorów. Wybranie koloru powoduje nadpisanie stałego koloru. Gdy trasa ma przypisaną paletę, a karta rozpozna stałe zastąpienie, opcja **Przywróć kolor palety** przywraca sterowanie do automatycznego kolorowania.
+Wybierz tarczę, aby otworzyć próbnik kolorów. Wybranie koloru tworzy nadpisanie stałego koloru. Gdy trasa ma przypisaną paletę, a karta rozpoznaje stałe nadpisanie, **Przywróć kolor palety** przywraca sterowanie automatycznemu kolorowaniu.
 
-Wybierz nazwę trasy, aby zmienić jej nazwę. Opuszczenie edytora powoduje zmianę zmienionej, niepustej nazwy; Escape anuluje edycję.
+Wybierz nazwę trasy, aby zmienić ją w miejscu. Opuszczenie edytora zatwierdza zmienioną, niepustą nazwę; Escape anuluje edycję.
 
-![Edycja kart z edytorem identyfikatorów, polem nazwy i próbnikiem kolorów](coui://xtm.k45/UI/images/xtm-line-card-editing.jpg)
+![Edycja karty z edytorem identyfikatorów, polem nazwy i próbnikiem kolorów](coui://xtm.k45/UI/images/xtm-line-card-editing.jpg)
 
 ## Typ i szczegóły
 
-Pod nazwą karta wskazuje zlokalizowaną linię pasażerską lub typ trasy cargo. Wybierz **Szczegóły**, aby skupić się na tej trasie i otworzyć panel wybranych informacji.
+Pod nazwą karta wskazuje zlokalizowany typ linii pasażerskiej lub trasy towarowej. Wybierz **Szczegóły**, aby skupić się na tej trasie i otworzyć panel informacji o zaznaczeniu.
 
 ## Długość, popyt i pojazdy
 
-Włączona karta pokazuje długość trasy oraz jej miesięczne statystyki dotyczące pasażerów lub ładunku. Wartości pasażerów są formatowane jako liczba z etykietą pasażera trybu. Wartości ładunku są formatowane jako zlokalizowana waga.
+Włączona karta pokazuje długość trasy oraz miesięczne statystyki pasażerów lub ładunku. Wartości pasażerów są formatowane jako liczba z etykietą pasażera trybu. Wartości ładunku są formatowane jako zlokalizowana waga.
 
-Następny wiersz pokazuje liczbę pojazdów na aktywnej trasie i historyczny zakres obłożenia. Zakres to minimalne i maksymalne efektywne obłożenie na przystankach trasy oraz w sześciu czterogodzinnych segmentach czasu. Zasobniki starsze niż wczoraj są ignorowane.
+Następny wiersz pokazuje liczbę pojazdów na aktywnej trasie i historyczny zakres obłożenia. Zakres to minimalne i maksymalne efektywne obłożenie na przystankach trasy oraz w sześciu czterogodzinnych przedziałach czasu. Przedziały starsze niż wczoraj są ignorowane.
 
-W zakresie zastosowano wartości procentowe jednodziesiętne. Kolor tła odpowiada wartości maksymalnej, dzięki czemu trasy o dużym natężeniu ruchu są łatwiejsze do zauważenia. Nowa trasa lub trasa bez użytecznej historii może wyświetlać **0,0% ~ 0,0%**.
+W zakresie używane są wartości procentowe z jednym miejscem po przecinku. Kolor tła odpowiada wartości maksymalnej, dzięki czemu trasy o dużym obłożeniu są łatwiejsze do zauważenia. Nowa trasa lub trasa bez użytecznej historii może wyświetlać **0,0% ~ 0,0%**.
 
 Wyłączone karty nadal pokazują długość trasy, ale ukrywają statystyki pasażerów lub ładunku i zastępują dane pojazdu i obłożenia wartością **Linia wyłączona**.
 
 ## Kontrola usług
 
-Pasek na dole zmienia trasę bezpośrednio pomiędzy Dzień i noc, Tylko dzień, Tylko noc i Niepełnosprawni. Podświetlony przycisk oznacza bieżący stan. Zmiana tych elementów sterujących powoduje również aktualizację filtru stanu usługi obejmującego kartę.
+Pasek na dole zmienia trasę bezpośrednio między Dzień i noc, Tylko dzień, Tylko noc i Wyłączone. Podświetlony przycisk oznacza bieżący stan. Zmiana tych elementów sterujących aktualizuje też filtr stanu usługi obejmujący kartę.

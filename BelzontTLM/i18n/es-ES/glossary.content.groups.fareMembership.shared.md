@@ -1,12 +1,12 @@
 ---
 key: K45::XTM.vuio[glossary.content.groups.fareMembership.shared]
 ---
-Para una línea administrada, **Precio del boleto** muestra el nombre del grupo de tarifas, la tarifa efectiva actual y la cantidad de líneas afectadas por cambios compartidos. Su información sobre herramientas enumera los identificadores y nombres de los miembros, acortando los grupos grandes a cinco nombres más un recuento de desbordamiento.
+En una línea gestionada, **Precio del billete** muestra el nombre del grupo de tarifas, la tarifa efectiva actual y el número de líneas afectadas por cambios compartidos. Su información emergente enumera identificadores y nombres de miembros, y en grupos grandes muestra cinco nombres más un contador del resto.
 
-El control deslizante normal por línea se reemplaza por este resumen. Utilice el botón de engranaje para editar el grupo, eliminar esta línea o moverla a otra parte.
+El control deslizante normal por línea se sustituye por este resumen. Usa el botón de engranaje para editar el grupo, quitar esta línea o moverla a otro.
 
-Cambiar la tarifa predeterminada o las excepciones de un grupo afecta a todos los miembros. Las ediciones de membresía y tarifas se guardan automáticamente; no hay ningún cuadro de diálogo de confirmación ni un botón Guardar separado. Revise el recuento, los miembros y el cronograma afectados antes de editar.
+Cambiar la tarifa por defecto o las excepciones de un grupo afecta a todos los miembros. Las ediciones de pertenencia y tarifas se guardan automáticamente; no hay diálogo de confirmación ni botón Guardar aparte. Revisa el recuento afectado, los miembros y la tabla de tarifas antes de editar.
 
-Los rangos de excepción no válidos o superpuestos bloquean la actualización de todo el grupo hasta que se corrijan.
+Los rangos de excepción inválidos o solapados bloquean la actualización de todo el grupo hasta corregirlos.
 
-![Sección Precio de boleto administrado y recuento de líneas afectadas](coui://xtm.k45/UI/images/xtm-sip-route-sections.jpg)
+![Sección de precio del billete gestionado y recuento de líneas afectadas](coui://xtm.k45/UI/images/xtm-sip-route-sections.jpg)

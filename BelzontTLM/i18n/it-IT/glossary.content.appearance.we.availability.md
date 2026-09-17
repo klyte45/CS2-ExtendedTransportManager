@@ -1,10 +1,10 @@
 ---
 key: K45::XTM.vuio[glossary.content.appearance.we.availability]
 ---
-Le tende di destinazione XTM richiedono **Write Everywhere** ("BelzontWE"). Quando questa modalità è presente e XTM può collegare i suoi ganci di integrazione, le tende sono disponibili per ogni linea di trasporto.
+I cartelli di destinazione XTM richiedono **Write Everywhere** (`BelzontWE`). Quando questa mod è presente e XTM può collegare i suoi hook di integrazione, i cartelli sono disponibili per ogni linea di trasporto.
 
-Seleziona un percorso e apri **Dati linea**. Il pulsante Scrivi ovunque apre la finestra trascinabile **Scrivi ovunque - Tende personalizzate**. Il pulsante non viene visualizzato per le selezioni di fermate o veicoli.
+Seleziona una linea e apri **Dati della linea**. Il pulsante Write Everywhere apre la finestra trascinabile **Write Everywhere - Cartelli personalizzati**. Il pulsante non viene mostrato per le selezioni di fermate o veicoli.
 
-Senza Write Everywhere, la modifica del pulsante e della destinazione nascosta non è disponibile. Anche l'intera categoria dell'Enciclopedia **Scrivi ovunque** è stata omessa.
+Senza Write Everywhere, il pulsante e la modifica dei cartelli di destinazione non sono disponibili. Anche l'intera categoria Enciclopedia **Write Everywhere** viene omessa.
 
-![Linea dati con il pulsante Scrivi ovunque](coui://xtm.k45/UI/images/xtm-we-sip-entry.jpg)
+![Dati della linea con il pulsante Write Everywhere](coui://xtm.k45/UI/images/xtm-we-sip-entry.jpg)
