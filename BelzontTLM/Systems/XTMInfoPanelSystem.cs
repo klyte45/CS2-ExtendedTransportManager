@@ -157,8 +157,8 @@ namespace BelzontTLM
 
                 m_TransportVehicleSelectData.PreUpdate(this, m_CityConfigurationSystem, m_TransportVehiclePrefabQuery, Allocator.TempJob, out var job2);
 
-                using var availablePrimaryVehicles = new NativeList<Entity>(20, Allocator.Temp);
-                using var availableSecondaryVehicles = new NativeList<Entity>(20, Allocator.Temp);
+                using var availablePrimaryVehicles = new NativeList<Entity>(20, Allocator.TempJob);
+                using var availableSecondaryVehicles = new NativeList<Entity>(20, Allocator.TempJob);
                 TransportVehiclesListJob jobData3 = default;
                 jobData3.m_Resources = (output[0].isCargo ? Resource.All : Resource.NoResource);
                 jobData3.m_EnergyTypes = (EnergyTypes)results[1];
