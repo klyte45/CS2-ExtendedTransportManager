@@ -427,6 +427,7 @@ namespace BelzontTLM
                     {
                         var destination = destinationBuffer[j];
                         destination.OnLineStopsChanged(m_waypointsLists, m_waypointsComponents, entity);
+                        destinationBuffer[j] = destination;
                     }
                 }
             }
