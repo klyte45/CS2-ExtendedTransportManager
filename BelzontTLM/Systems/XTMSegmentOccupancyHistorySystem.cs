@@ -138,6 +138,7 @@ namespace BelzontTLM
                 m_Entries = entries.AsArray(),
                 m_Ranges = ranges.AsArray(),
                 m_Occupancy = GetComponentLookup<LineSegmentHistoricalOccupancy>(false),
+                m_Waypoints = GetComponentLookup<Waypoint>(true),
                 m_LoadLookups = loadLookups,
                 m_CommandBuffer = applyCommands,
                 m_CurrentDay = currentDay,
@@ -296,6 +297,7 @@ namespace BelzontTLM
             [ReadOnly] public NativeArray<PendingEntry> m_Entries;
             [ReadOnly] public NativeArray<int2> m_Ranges;
             [NativeDisableParallelForRestriction] public ComponentLookup<LineSegmentHistoricalOccupancy> m_Occupancy;
+            [ReadOnly] public ComponentLookup<Waypoint> m_Waypoints;
             [ReadOnly] public XTMVehicleLoadUtils.Lookups m_LoadLookups;
             public EntityCommandBuffer.ParallelWriter m_CommandBuffer;
             public int m_CurrentDay;
@@ -329,7 +331,7 @@ namespace BelzontTLM
                 {
                     m_Occupancy[waypoint] = data;
                 }
-                else
+                else if (m_Waypoints.HasComponent(waypoint)) // the stop may have been removed since boarding
                 {
                     m_CommandBuffer.AddComponent(index, waypoint, data);
                 }
